@@ -432,7 +432,7 @@ ae:RS1_RS1_RS4_RS1_R10_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R10_title a rico:Title ;
     rdfs:label "08 - Il cannone di San Pietro.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R10 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R10 .
 
 ae:RS1_RS1_RS4_RS1_R11_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "7.37 milliseconds"^^xsd:string ;
@@ -449,7 +449,7 @@ ae:RS1_RS1_RS4_RS1_R11_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R11_title a rico:Title ;
     rdfs:label "09 - Transizione.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R11 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R11 .
 
 ae:RS1_RS1_RS4_RS1_R12_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "7.6 milliseconds"^^xsd:string ;
@@ -466,7 +466,7 @@ ae:RS1_RS1_RS4_RS1_R12_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R12_title a rico:Title ;
     rdfs:label "10 - Se ne è andato.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R12 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R12 .
 
 ae:RS1_RS1_RS4_RS1_R13_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "4.51 milliseconds"^^xsd:string ;
@@ -483,7 +483,7 @@ ae:RS1_RS1_RS4_RS1_R13_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R13_title a rico:Title ;
     rdfs:label "11 - L'arrivo dell'eroe.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R13 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R13 .
 
 ae:RS1_RS1_RS4_RS1_R14_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "6.41 milliseconds"^^xsd:string ;
@@ -500,7 +500,7 @@ ae:RS1_RS1_RS4_RS1_R14_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R14_title a rico:Title ;
     rdfs:label "12 - Verso la Costituente.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R14 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R14 .
 
 ae:RS1_RS1_RS4_RS1_R15_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "5.79 milliseconds"^^xsd:string ;
@@ -517,7 +517,7 @@ ae:RS1_RS1_RS4_RS1_R15_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R15_title a rico:Title ;
     rdfs:label "13 - I guerrieri della libertà.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R15 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R15 .
 
 ae:RS1_RS1_RS4_RS1_R16_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "6.23 milliseconds"^^xsd:string ;
@@ -534,7 +534,7 @@ ae:RS1_RS1_RS4_RS1_R16_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R16_title a rico:Title ;
     rdfs:label "14 - Preludio.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R16 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R16 .
 
 ae:RS1_RS1_RS4_RS1_R17_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "5.63 milliseconds"^^xsd:string ;
@@ -551,7 +551,7 @@ ae:RS1_RS1_RS4_RS1_R17_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R17_title a rico:Title ;
     rdfs:label "15 - La scomunica.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R17 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R17 .
 
 ae:RS1_RS1_RS4_RS1_R18_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "4.35 milliseconds"^^xsd:string ;
@@ -568,7 +568,7 @@ ae:RS1_RS1_RS4_RS1_R18_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R18_title a rico:Title ;
     rdfs:label "16 - Colpo di mano.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R18 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R18 .
 
 ae:RS1_RS1_RS4_RS1_R19_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "7.09 milliseconds"^^xsd:string ;
@@ -585,7 +585,7 @@ ae:RS1_RS1_RS4_RS1_R19_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R19_title a rico:Title ;
     rdfs:label "17 - I Costituenti.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R19 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R19 .
 
 ae:RS1_RS1_RS4_RS1_R1_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "5.38 milliseconds"^^xsd:string ;
@@ -602,7 +602,7 @@ ae:RS1_RS1_RS4_RS1_R1_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R1_title a rico:Title ;
     rdfs:label "00 - Indice.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R1 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R1 .
 
 ae:RS1_RS1_RS4_RS1_R20_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "6.83 milliseconds"^^xsd:string ;
@@ -619,7 +619,7 @@ ae:RS1_RS1_RS4_RS1_R20_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R20_title a rico:Title ;
     rdfs:label "18 - Sedute animate.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R20 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R20 .
 
 ae:RS1_RS1_RS4_RS1_R21_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "6.1 milliseconds"^^xsd:string ;
@@ -636,7 +636,7 @@ ae:RS1_RS1_RS4_RS1_R21_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R21_title a rico:Title ;
     rdfs:label "19 - Repubblica di strada.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R21 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R21 .
 
 ae:RS1_RS1_RS4_RS1_R22_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "11.92 milliseconds"^^xsd:string ;
@@ -653,7 +653,7 @@ ae:RS1_RS1_RS4_RS1_R22_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R22_title a rico:Title ;
     rdfs:label "20 - Amori progressisti.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R22 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R22 .
 
 ae:RS1_RS1_RS4_RS1_R23_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "7.99 milliseconds"^^xsd:string ;
@@ -670,7 +670,7 @@ ae:RS1_RS1_RS4_RS1_R23_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R23_title a rico:Title ;
     rdfs:label "21 - Lo Stato sociale.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R23 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R23 .
 
 ae:RS1_RS1_RS4_RS1_R24_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "4.53 milliseconds"^^xsd:string ;
@@ -687,7 +687,7 @@ ae:RS1_RS1_RS4_RS1_R24_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R24_title a rico:Title ;
     rdfs:label "22 - Il Triumvirato.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R24 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R24 .
 
 ae:RS1_RS1_RS4_RS1_R25_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "5.53 milliseconds"^^xsd:string ;
@@ -704,7 +704,7 @@ ae:RS1_RS1_RS4_RS1_R25_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R25_title a rico:Title ;
     rdfs:label "23 - Pericolo dal mare.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R25 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R25 .
 
 ae:RS1_RS1_RS4_RS1_R26_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "4.83 milliseconds"^^xsd:string ;
@@ -721,7 +721,7 @@ ae:RS1_RS1_RS4_RS1_R26_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R26_title a rico:Title ;
     rdfs:label "24 -Il rientro dei guerrieri.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R26 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R26 .
 
 ae:RS1_RS1_RS4_RS1_R27_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "9.33 milliseconds"^^xsd:string ;
@@ -738,7 +738,7 @@ ae:RS1_RS1_RS4_RS1_R27_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R27_title a rico:Title ;
     rdfs:label "25 - Armi! Armi!.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R27 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R27 .
 
 ae:RS1_RS1_RS4_RS1_R28_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "6.1 milliseconds"^^xsd:string ;
@@ -755,7 +755,7 @@ ae:RS1_RS1_RS4_RS1_R28_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R28_title a rico:Title ;
     rdfs:label "26 - Alle barricate.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R28 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R28 .
 
 ae:RS1_RS1_RS4_RS1_R29_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "10.7 milliseconds"^^xsd:string ;
@@ -772,7 +772,7 @@ ae:RS1_RS1_RS4_RS1_R29_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R29_title a rico:Title ;
     rdfs:label "27 - Eccidi.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R29 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R29 .
 
 ae:RS1_RS1_RS4_RS1_R2_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "4.99 milliseconds"^^xsd:string ;
@@ -789,7 +789,7 @@ ae:RS1_RS1_RS4_RS1_R2_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R2_title a rico:Title ;
     rdfs:label "01 - Le Teste d'Argento.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R2 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R2 .
 
 ae:RS1_RS1_RS4_RS1_R30_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "9.18 milliseconds"^^xsd:string ;
@@ -806,7 +806,7 @@ ae:RS1_RS1_RS4_RS1_R30_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R30_title a rico:Title ;
     rdfs:label "28 - San Callisto.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R30 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R30 .
 
 ae:RS1_RS1_RS4_RS1_R31_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "4.47 milliseconds"^^xsd:string ;
@@ -823,7 +823,7 @@ ae:RS1_RS1_RS4_RS1_R31_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R31_title a rico:Title ;
     rdfs:label "29 - Esplode la collera.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R31 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R31 .
 
 ae:RS1_RS1_RS4_RS1_R32_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "6.68 milliseconds"^^xsd:string ;
@@ -840,7 +840,7 @@ ae:RS1_RS1_RS4_RS1_R32_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R32_title a rico:Title ;
     rdfs:label "30 - Rivoluzione sociale.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R32 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R32 .
 
 ae:RS1_RS1_RS4_RS1_R33_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "8.45 milliseconds"^^xsd:string ;
@@ -857,7 +857,7 @@ ae:RS1_RS1_RS4_RS1_R33_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R33_title a rico:Title ;
     rdfs:label "31 - Nemici ovunque.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R33 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R33 .
 
 ae:RS1_RS1_RS4_RS1_R34_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "6.4 milliseconds"^^xsd:string ;
@@ -874,7 +874,7 @@ ae:RS1_RS1_RS4_RS1_R34_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R34_title a rico:Title ;
     rdfs:label "32 - Bandiere rosse.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R34 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R34 .
 
 ae:RS1_RS1_RS4_RS1_R35_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "6.51 milliseconds"^^xsd:string ;
@@ -891,7 +891,7 @@ ae:RS1_RS1_RS4_RS1_R35_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R35_title a rico:Title ;
     rdfs:label "33 - Nell'attesa.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R35 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R35 .
 
 ae:RS1_RS1_RS4_RS1_R36_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "6.49 milliseconds"^^xsd:string ;
@@ -908,7 +908,7 @@ ae:RS1_RS1_RS4_RS1_R36_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R36_title a rico:Title ;
     rdfs:label "34 - Stessa rabbia.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R36 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R36 .
 
 ae:RS1_RS1_RS4_RS1_R37_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "5.85 milliseconds"^^xsd:string ;
@@ -925,7 +925,7 @@ ae:RS1_RS1_RS4_RS1_R37_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R37_title a rico:Title ;
     rdfs:label "35 - Corpo a corpo.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R37 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R37 .
 
 ae:RS1_RS1_RS4_RS1_R38_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "8.47 milliseconds"^^xsd:string ;
@@ -942,7 +942,7 @@ ae:RS1_RS1_RS4_RS1_R38_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R38_title a rico:Title ;
     rdfs:label "36 - Il massacro.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R38 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R38 .
 
 ae:RS1_RS1_RS4_RS1_R39_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "6.23 milliseconds"^^xsd:string ;
@@ -959,7 +959,7 @@ ae:RS1_RS1_RS4_RS1_R39_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R39_title a rico:Title ;
     rdfs:label "37 - Dignità.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R39 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R39 .
 
 ae:RS1_RS1_RS4_RS1_R3_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "4.3 milliseconds"^^xsd:string ;
@@ -976,7 +976,7 @@ ae:RS1_RS1_RS4_RS1_R3_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R3_title a rico:Title ;
     rdfs:label "02 - Gli annerrimenti.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R3 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R3 .
 
 ae:RS1_RS1_RS4_RS1_R40_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "7.01 milliseconds"^^xsd:string ;
@@ -993,7 +993,7 @@ ae:RS1_RS1_RS4_RS1_R40_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R40_title a rico:Title ;
     rdfs:label "38 . Orchestre.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R40 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R40 .
 
 ae:RS1_RS1_RS4_RS1_R41_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "5.16 milliseconds"^^xsd:string ;
@@ -1010,7 +1010,7 @@ ae:RS1_RS1_RS4_RS1_R41_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R41_title a rico:Title ;
     rdfs:label "39 . L'incamiciata.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R41 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R41 .
 
 ae:RS1_RS1_RS4_RS1_R42_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "6.36 milliseconds"^^xsd:string ;
@@ -1027,7 +1027,7 @@ ae:RS1_RS1_RS4_RS1_R42_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R42_title a rico:Title ;
     rdfs:label "40 - Cadere in piedi.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R42 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R42 .
 
 ae:RS1_RS1_RS4_RS1_R43_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "10.31 milliseconds"^^xsd:string ;
@@ -1044,7 +1044,7 @@ ae:RS1_RS1_RS4_RS1_R43_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R43_title a rico:Title ;
     rdfs:label "41 - Conclusione. Il sole nell'avvenire.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R43 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R43 .
 
 ae:RS1_RS1_RS4_RS1_R44_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "6.47 milliseconds"^^xsd:string ;
@@ -1061,7 +1061,7 @@ ae:RS1_RS1_RS4_RS1_R44_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R44_title a rico:Title ;
     rdfs:label "I1849 Progetto.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R44 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R44 .
 
 ae:RS1_RS1_RS4_RS1_R45_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "4.69 milliseconds"^^xsd:string ;
@@ -1078,7 +1078,7 @@ ae:RS1_RS1_RS4_RS1_R45_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R45_title a rico:Title ;
     rdfs:label "Schema 1849.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R45 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R45 .
 
 ae:RS1_RS1_RS4_RS1_R4_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "9.61 milliseconds"^^xsd:string ;
@@ -1095,7 +1095,7 @@ ae:RS1_RS1_RS4_RS1_R4_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R4_title a rico:Title ;
     rdfs:label "03 - Gli eccessivi.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R4 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R4 .
 
 ae:RS1_RS1_RS4_RS1_R5_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "5.83 milliseconds"^^xsd:string ;
@@ -1112,7 +1112,7 @@ ae:RS1_RS1_RS4_RS1_R5_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R5_title a rico:Title ;
     rdfs:label "03 - Gli esagerati.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R5 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R5 .
 
 ae:RS1_RS1_RS4_RS1_R6_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "8.31 milliseconds"^^xsd:string ;
@@ -1129,7 +1129,7 @@ ae:RS1_RS1_RS4_RS1_R6_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R6_title a rico:Title ;
     rdfs:label "04 - Il sapiente dittatore.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R6 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R6 .
 
 ae:RS1_RS1_RS4_RS1_R7_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "11.49 milliseconds"^^xsd:string ;
@@ -1146,7 +1146,7 @@ ae:RS1_RS1_RS4_RS1_R7_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R7_title a rico:Title ;
     rdfs:label "05 - La vigilia.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R7 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R7 .
 
 ae:RS1_RS1_RS4_RS1_R8_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "4.43 milliseconds"^^xsd:string ;
@@ -1163,7 +1163,7 @@ ae:RS1_RS1_RS4_RS1_R8_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R8_title a rico:Title ;
     rdfs:label "06 - Attentato.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R8 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R8 .
 
 ae:RS1_RS1_RS4_RS1_R9_inst_exiftool_pars_ext a rico:Extent ;
     rdf:value "6.45 milliseconds"^^xsd:string ;
@@ -1180,7 +1180,7 @@ ae:RS1_RS1_RS4_RS1_R9_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_R9_title a rico:Title ;
     rdfs:label "07 - L'assalto.rtf"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1_R9 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1_R9 .
 
 ae:RS1_RS1_RS4_RS1_inst_os_pars_ext a rico:Extent ;
     rdf:value "0.01 milliseconds"^^xsd:string ;
@@ -1192,7 +1192,7 @@ ae:RS1_RS1_RS4_RS1_inst_path a prov:Location ;
 
 ae:RS1_RS1_RS4_RS1_title a rico:Title ;
     rdfs:label "1849"^^xsd:string ;
-    rico:isTitleOf ae:RS1_RS1_RS4_RS1 .
+    rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1 .
 
 ae:ai_textgen_activity_1725_001725 a rico:Activity ;
     rdfs:label "Text generation"^^xsd:string ;
@@ -19342,11 +19342,11 @@ ae:extent_type_ExifToolParsingTime a rico:ExtentType ;
 
 <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> a bodi:Algorithm ;
     rdfs:label "SHA-256"^^xsd:string ;
-    rico:hasTechnicalCharacteristic "Secure Hash Algorithm 256-bit (SHA-256)"^^xsd:string .
+    rico:technicalCharacteristics "Secure Hash Algorithm 256-bit (SHA-256)"^^xsd:string .
 
 ae:software_0004 a bodi:Software ;
     rdfs:label "Llama 3.2"^^xsd:string ;
-    bodi:hasDocumentation <https://ollama.com/library/llama3.2> .
+    bodi:hasDocumentation "https://ollama.com/library/llama3.2"^^xsd:anyURI .
 
 ae:software_stack_0003 a bodi:SoftwareStack ;
     rdfs:label "Software Stack: ExifTool"^^xsd:string ;
