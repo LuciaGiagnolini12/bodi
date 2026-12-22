@@ -1,5 +1,5 @@
 
-# BoDi (Born-Digital Module)  
+# BoDi (Born-Digital Ontology)  
 
 ![Status](https://img.shields.io/badge/status-WIP-yellow)  
 This ontology is under active development  
