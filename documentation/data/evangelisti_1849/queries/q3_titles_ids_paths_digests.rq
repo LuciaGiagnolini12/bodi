@@ -1,0 +1,20 @@
+PREFIX rico: <https://www.ica.org/standards/RiC/ontology#>
+PREFIX bodi: <http://w3id.org/bodi#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+
+# Q3. Titles, identifiers, paths, digests
+SELECT DISTINCT ?s ?p ?o WHERE {
+  {
+    <http://ficlit.unibo.it/ArchivioEvangelisti/RS1_RS1_RS4_RS1> rico:includesOrIncluded* ?r .
+  FILTER NOT EXISTS { ?r bodi:redactedInformation "yes" }
+    ?r rico:hasOrHadTitle|rico:hasOrHadIdentifier ?s .
+    ?s ?p ?o .
+  } UNION {
+    <http://ficlit.unibo.it/ArchivioEvangelisti/RS1_RS1_RS4_RS1> rico:includesOrIncluded* ?r .
+  FILTER NOT EXISTS { ?r bodi:redactedInformation "yes" }
+    ?r rico:hasOrHadInstantiation ?i .
+    ?i prov:atLocation|bodi:hasHashCode ?s .
+    ?s ?p ?o .
+  }
+}

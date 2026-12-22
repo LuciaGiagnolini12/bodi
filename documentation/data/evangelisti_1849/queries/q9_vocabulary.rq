@@ -1,0 +1,15 @@
+PREFIX rico: <https://www.ica.org/standards/RiC/ontology#>
+PREFIX bodi: <http://w3id.org/bodi#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+
+# Q9. Extent types and identifier type
+SELECT DISTINCT ?s ?p ?o WHERE {
+  VALUES ?s {
+    <http://ficlit.unibo.it/ArchivioEvangelisti/extent_type_FilesystemParsingTime>
+    <http://ficlit.unibo.it/ArchivioEvangelisti/extent_type_ExifToolParsingTime>
+    <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id>
+  }
+  ?s ?p ?o .
+  FILTER(isLiteral(?o) || ?p = rdf:type)
+}

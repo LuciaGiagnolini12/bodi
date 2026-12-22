@@ -1,0 +1,35 @@
+PREFIX rico: <https://www.ica.org/standards/RiC/ontology#>
+PREFIX bodi: <http://w3id.org/bodi#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+
+# Q6. Works, dates, metadata types, algorithm (descriptive properties only)
+SELECT DISTINCT ?s ?p ?o WHERE {
+  {
+    <http://ficlit.unibo.it/ArchivioEvangelisti/RS1_RS1_RS4_RS1> rico:includesOrIncluded* ?r .
+  FILTER NOT EXISTS { ?r bodi:redactedInformation "yes" }
+    ?r rico:isRelatedTo|rico:hasCreationDate ?s .
+    ?s ?p ?o .
+  } UNION {
+    <http://ficlit.unibo.it/ArchivioEvangelisti/RS1_RS1_RS4_RS1> rico:includesOrIncluded* ?r .
+  FILTER NOT EXISTS { ?r bodi:redactedInformation "yes" }
+    ?r rico:hasOrHadInstantiation ?i .
+    ?i rico:hasModificationDate ?s .
+    ?s ?p ?o .
+  } UNION {
+    <http://ficlit.unibo.it/ArchivioEvangelisti/RS1_RS1_RS4_RS1> rico:includesOrIncluded* ?r .
+  FILTER NOT EXISTS { ?r bodi:redactedInformation "yes" }
+    ?r rico:hasOrHadInstantiation ?i .
+    ?i bodi:hasTechnicalMetadata ?tm .
+    ?tm bodi:hasTechnicalMetadataType ?s .
+    ?s ?p ?o .
+  } UNION {
+    <http://ficlit.unibo.it/ArchivioEvangelisti/RS1_RS1_RS4_RS1> rico:includesOrIncluded* ?r .
+  FILTER NOT EXISTS { ?r bodi:redactedInformation "yes" }
+    ?r rico:hasOrHadInstantiation ?i .
+    ?i bodi:hasHashCode ?h .
+    ?h rico:hasCreator ?s .
+    ?s ?p ?o .
+  }
+  FILTER(isLiteral(?o) || ?p = rdf:type)
+}

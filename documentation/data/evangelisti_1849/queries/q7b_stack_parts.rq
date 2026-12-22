@@ -1,0 +1,16 @@
+PREFIX rico: <https://www.ica.org/standards/RiC/ontology#>
+PREFIX bodi: <http://w3id.org/bodi#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+
+# Q7b. Parts of the software stacks
+SELECT DISTINCT ?s ?p ?o WHERE {
+  VALUES ?stack {
+    <http://ficlit.unibo.it/ArchivioEvangelisti/software_stack_0001>
+    <http://ficlit.unibo.it/ArchivioEvangelisti/software_stack_0003>
+    <http://ficlit.unibo.it/ArchivioEvangelisti/software_stack_0006>
+  }
+  ?stack rico:hasOrHadPart ?s .
+  ?s ?p ?o .
+  FILTER(isLiteral(?o) || ?p IN (rdf:type, rico:hasOrHadPart, bodi:hasDocumentation))
+}
