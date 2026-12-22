@@ -52,14 +52,6 @@ The sample was extracted from the ResearchSpace SPARQL endpoint of the project w
 
 **Missing Apache Tika output.** Two files (`RS1_RS1_RS4_RS1_R17`, `RS1_RS1_RS4_RS1_R23`) have no Apache Tika activity and no Tika values, and their records have no creation date. Processing times are recorded only for the Python `os` and ExifTool activities.
 
-**Known issues in the source graph.** The sample reproduces the source graph as it is, including the following issues:
-- The software components of the Apache Tika stack (`software_comp_0006`, `0009`, `0012`) each carry several labels naming different Tika parsers. The stack label (`Apache Tika, DefaultParser, RTFParser`) gives the parsers actually used.
-- 43 instantiations carry the value `rico:type "FileSconosciuti"`. The format of the files is given by the extracted metadata (`FileType: RTF`, `MIMEType: text/rtf`).
-- The IRIs of identifiers and digests contain a double slash (`ArchivioEvangelisti//…`).
-- `bodi:hasDocumentation` is an IRI for Llama 3.2 and an `xsd:anyURI` literal for the other software.
-
 ## Licence
-
-[TO BE COMPLETED: licence of the data, agreed with the Associazione Valerio Evangelisti – Il Sol dell'Avvenire.]
 
 The BoDi ontology is released under CC BY 4.0.
