@@ -12,7 +12,7 @@ The sample covers a single folder of the main hard disk, `/Documenti/1849`. It h
 
 | File | Content |
 |---|---|
-| `evangelisti_1849.ttl` | The sample graph in Turtle (19,298 triples) |
+| `evangelisti_1849.ttl` | The sample graph in Turtle (19,523 triples) |
 | `queries/*.rq` | The SPARQL queries used to extract it |
 
 ## Contents
@@ -38,7 +38,7 @@ Metadata were extracted on 2025-08-06 with three software stacks: the Python `os
 
 ## How the sample was extracted
 
-The sample was extracted from the ResearchSpace SPARQL endpoint of the project with the queries in `queries/`. Each query starts from the folder IRI `http://ficlit.unibo.it/ArchivioEvangelisti/RS1_RS1_RS4_RS1` and excludes records marked with `bodi:redactedInformation "yes"`; none of the 45 records is marked. For entities shared with the rest of the archive, namely works, dates, metadata types, software and persons, only descriptive properties (labels, types, values) were extracted. Their links to entities outside the folder are not included. The results were merged into a single Turtle file. One value of `bodi:hasDocumentation` given as an IRI in the source graph was rewritten as an `xsd:anyURI` literal, as required by the range of the property. The alignment between the creation-date types of Apache Tika (`dcterms:created`) and ExifTool (`CreateDate`), recorded in the source graph with `owl:sameAs`, was added (1 triple). No other change was made.
+The sample was extracted from the ResearchSpace SPARQL endpoint of the project with the queries in `queries/`. Each query starts from the folder IRI `http://ficlit.unibo.it/ArchivioEvangelisti/RS1_RS1_RS4_RS1` and excludes records marked with `bodi:redactedInformation "yes"`; none of the 45 records is marked. For entities shared with the rest of the archive, namely works, dates, metadata types, software and persons, only descriptive properties (labels, types, values) were extracted. Their links to entities outside the folder are not included. The results were merged into a single Turtle file. One value of `bodi:hasDocumentation` given as an IRI in the source graph was rewritten as an `xsd:anyURI` literal, as required by the range of the property. The alignment between the creation-date types of Apache Tika (`dcterms:created`) and ExifTool (`CreateDate`), recorded in the source graph with `owl:sameAs`, was added (1 triple). In the source graph, each digest is linked to the hash algorithm with `rico:hasCreator`, whose domain (instantiations and record resources) does not include digests. In the sample, each digest is instead generated (`bodi:generatedBy`) by a digest calculation activity performed by the algorithm (`rico:isOrWasPerformedBy`), as described by the model: the 45 `rico:hasCreator` triples were replaced by 45 activities (270 triples). The date of the calculation is not recorded in the source graph. No other change was made.
 
 ## Notes for users
 

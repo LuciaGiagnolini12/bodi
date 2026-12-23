@@ -13,406 +13,181 @@
     rdfs:label "RS1_RS1_RS4_RS1_R10"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
 
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R10_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R10_inst ;
-    rdf:value "ba0d58c63bd0fd137e52ef515f216c7ef5cc7b0a4ac6bbd608eedfb417979ff2"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R11_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R11"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
-
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R11_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R11_inst ;
-    rdf:value "6b82fa32b1c77c87c3bbbf91be0f9f5d71614fdf273e2be4eff405c27ff56507"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R12_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R12"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
 
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R12_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R12_inst ;
-    rdf:value "3ed26bee084a0a7df6280d82d96a94700249514681f3a50ca06db8e8f334f28e"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R13_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R13"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
-
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R13_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R13_inst ;
-    rdf:value "89f7430ae7609b1154f7ca4efa7c813b8c71cfad7afed1fc526fdcb4fc9b7408"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R14_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R14"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
 
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R14_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R14_inst ;
-    rdf:value "70678e7601d784fd14f6348cb54bdc3bff20ed7930f59b6c9bc0c06b599dd80c"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R15_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R15"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
-
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R15_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R15_inst ;
-    rdf:value "2468c7a1a08f5ba014fa7c6775501bf1bd0da4cb764477428705983b11cf0b96"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R16_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R16"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
 
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R16_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R16_inst ;
-    rdf:value "75b2260a03aa1f91517e46b77dceca5ce08d0efaa78cfe30d8535b7ae4e9a7d8"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R17_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R17"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
-
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R17_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R17_inst ;
-    rdf:value "156250e1355ef0b40185ad392cb94598aa53be7ecb6b9fc14036847579d46c9e"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R18_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R18"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
 
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R18_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R18_inst ;
-    rdf:value "9e1b7ae96f144beabc622a14dfa4211a9ab44489998ced64fff0bc0a87bc81d5"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R19_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R19"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
-
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R19_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R19_inst ;
-    rdf:value "46df6537a5e0082be39d753af703b6dec92e47a62df63e9b02154d9e6c7c951a"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R1_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R1"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
 
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R1_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R1_inst ;
-    rdf:value "f6b1349f17ee9f6b326fb0c5e940e1aed4dee0663472b9c0bc8404c7ea26e711"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R20_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R20"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
-
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R20_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R20_inst ;
-    rdf:value "88cf2e2a386e53a8067e8151fffa299a4c9d0211d1281aae47d297a07e0b9185"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R21_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R21"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
 
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R21_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R21_inst ;
-    rdf:value "cc8e3c7540330b2b70a86dcfe99d2eef6f4e7432be6056e8f25d8029618faa38"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R22_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R22"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
-
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R22_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R22_inst ;
-    rdf:value "a3df4735d0ecf1be8c7b1992dc2b1b8e86bcd94f865ffdda93af548a9c40d1f8"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R23_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R23"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
 
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R23_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R23_inst ;
-    rdf:value "9a304442fb8d2c54f97e09c0981af03f1f770a5bc571474c04ea4fb434ed4385"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R24_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R24"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
-
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R24_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R24_inst ;
-    rdf:value "f596e3efc29cd1b0ebf8ccb44b775a2893ea5a5c467f093698a2328ebed0c44d"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R25_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R25"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
 
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R25_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R25_inst ;
-    rdf:value "a1c07bc88e0f9ed8442c932904339d6df4a6e492264bb8d0746b2456f03b05b0"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R26_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R26"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
-
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R26_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R26_inst ;
-    rdf:value "b776dda180b221364442b9085e527d8895f1b35efb3db30de19d4fd52eae9a9c"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R27_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R27"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
 
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R27_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R27_inst ;
-    rdf:value "0a0ea24cdb75e23b4d11f9348bd96dd4acceae47db0f9be39efde495cbc9b02b"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R28_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R28"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
-
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R28_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R28_inst ;
-    rdf:value "6980ae88c2fbb345d09e204296c8b5ed87f23de239b3b99c9ad7e078eb4f8298"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R29_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R29"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
 
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R29_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R29_inst ;
-    rdf:value "a9c8ddb35d5615f49ac4b12ba0dfdaec3e4643ab0d326be5da051c63a8fa7fee"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R2_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R2"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
-
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R2_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R2_inst ;
-    rdf:value "05638cf6b2f3cb03ebe22e0104129ca5ba745b9fcb383f41d69a205b4d5352f9"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R30_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R30"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
 
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R30_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R30_inst ;
-    rdf:value "abca1dd3690b02a467725b8d2031ecbe4a3fa969f2efb481c7be2b86c5b66bff"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R31_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R31"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
-
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R31_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R31_inst ;
-    rdf:value "9db01e699570a211745329dff6cdc2392dfa24f2835c4400cfbb6b607ae2b3eb"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R32_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R32"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
 
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R32_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R32_inst ;
-    rdf:value "8f10543b4a31b96c38927d7250cffbbd99224ddddbd34237fb83d522ebd507d6"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R33_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R33"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
-
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R33_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R33_inst ;
-    rdf:value "638046251b106e6ac40328d52a9eea64edab88434e9411c6609b06635db0e101"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R34_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R34"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
 
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R34_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R34_inst ;
-    rdf:value "74532bc490e6e09a6a7b38d6916e502cc4feb2f6c3cae61d9027169bf9ef5832"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R35_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R35"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
-
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R35_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R35_inst ;
-    rdf:value "0e6521332e98be5436a0737ff95d50d96aa89cce6cab3eefbe4156b5c372eba5"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R36_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R36"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
 
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R36_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R36_inst ;
-    rdf:value "bbf34c6c2f16417d8aa4f6ea75a85627fe392c988eaf30af86a17e9d178ff55d"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R37_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R37"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
-
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R37_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R37_inst ;
-    rdf:value "32bb4070eec8fa0cf8f6fe2235045ce302fbdecc61e10af642f0351fad5e46eb"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R38_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R38"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
 
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R38_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R38_inst ;
-    rdf:value "ce8dd6085f20c067d811348b2f46701fa3154bd4e3f553949272624008b5546e"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R39_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R39"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
-
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R39_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R39_inst ;
-    rdf:value "3b98a6faffe96954d696abc0b39898029965752229520a486114a2bebe988e70"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R3_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R3"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
 
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R3_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R3_inst ;
-    rdf:value "e5e34a628df109de138afb46fb2c22e8d9072aaa1ca4de628cafb1acbf42cb05"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R40_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R40"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
-
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R40_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R40_inst ;
-    rdf:value "afba56743314c11f70360a204f2871e675d376e6d7db72a590333ec7eb84bc6d"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R41_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R41"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
 
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R41_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R41_inst ;
-    rdf:value "307828a39ae7555ac9cc57d88cff001a72d723a2af6de9283f20131c70fbf509"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R42_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R42"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
-
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R42_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R42_inst ;
-    rdf:value "cf885279ef598a5a4fe5e06615cc9c467d3d07a4b2aade0019fbc9ddcadab9ed"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R43_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R43"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
 
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R43_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R43_inst ;
-    rdf:value "b5ab31e90ab202db1769ba2214dbb174511ea5cfc1930a35d2234a220e14a6f0"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R44_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R44"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
-
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R44_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R44_inst ;
-    rdf:value "580899d2cf123ce775b96e1063fabead4bb4fcd5f8d2aebc6dd45242911dad1c"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R45_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R45"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
 
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R45_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R45_inst ;
-    rdf:value "31a1989e49505d441aa787e7e3d2b1463521e29baf82000e45192846d04e767b"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R4_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R4"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
-
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R4_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R4_inst ;
-    rdf:value "f361f8447e7958079b0a627c3846043d9404b8677b75a10474a5277815e1fbc5"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R5_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R5"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
 
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R5_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R5_inst ;
-    rdf:value "2867cef08da6a9efb3641a54d31e1ba45040ddf355a966db9008dcaad85640e5"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R6_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R6"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
-
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R6_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R6_inst ;
-    rdf:value "5b35a440c2011254532b48d32f71033d6ebd8ff85a7b9237e0bede0aa87f9917"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R7_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R7"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
 
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R7_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R7_inst ;
-    rdf:value "8d179b5e55b987b21bc9d7809ed767cee2344946dfc4a664ef815e47a32bd5f8"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R8_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R8"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
 
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R8_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R8_inst ;
-    rdf:value "507caf2d4153537bfa9fb1621ef45d0b6342ee9edd6b4a5b855c237f209fa82b"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R9_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R9"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
-
-<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R9_inst_hash> a premis:Fixity ;
-    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R9_inst ;
-    rdf:value "25119d7c7761aad5e258b574a31e9dd20ee4548335d4cd30c033a644516b295b"^^xsd:string ;
-    rico:hasCreator <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1"^^xsd:string ;
@@ -1742,6 +1517,236 @@ ae:software_comp_0012 a bodi:SoftwareComponent ;
         "org.apache.tika.parser.microsoft.OfficeParser"^^xsd:string,
         "org.apache.tika.parser.microsoft.rtf.RTFParser"^^xsd:string .
 
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R10_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R10_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R10_inst ;
+    rdf:value "ba0d58c63bd0fd137e52ef515f216c7ef5cc7b0a4ac6bbd608eedfb417979ff2"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R11_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R11_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R11_inst ;
+    rdf:value "6b82fa32b1c77c87c3bbbf91be0f9f5d71614fdf273e2be4eff405c27ff56507"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R12_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R12_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R12_inst ;
+    rdf:value "3ed26bee084a0a7df6280d82d96a94700249514681f3a50ca06db8e8f334f28e"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R13_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R13_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R13_inst ;
+    rdf:value "89f7430ae7609b1154f7ca4efa7c813b8c71cfad7afed1fc526fdcb4fc9b7408"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R14_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R14_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R14_inst ;
+    rdf:value "70678e7601d784fd14f6348cb54bdc3bff20ed7930f59b6c9bc0c06b599dd80c"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R15_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R15_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R15_inst ;
+    rdf:value "2468c7a1a08f5ba014fa7c6775501bf1bd0da4cb764477428705983b11cf0b96"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R16_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R16_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R16_inst ;
+    rdf:value "75b2260a03aa1f91517e46b77dceca5ce08d0efaa78cfe30d8535b7ae4e9a7d8"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R17_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R17_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R17_inst ;
+    rdf:value "156250e1355ef0b40185ad392cb94598aa53be7ecb6b9fc14036847579d46c9e"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R18_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R18_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R18_inst ;
+    rdf:value "9e1b7ae96f144beabc622a14dfa4211a9ab44489998ced64fff0bc0a87bc81d5"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R19_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R19_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R19_inst ;
+    rdf:value "46df6537a5e0082be39d753af703b6dec92e47a62df63e9b02154d9e6c7c951a"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R1_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R1_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R1_inst ;
+    rdf:value "f6b1349f17ee9f6b326fb0c5e940e1aed4dee0663472b9c0bc8404c7ea26e711"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R20_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R20_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R20_inst ;
+    rdf:value "88cf2e2a386e53a8067e8151fffa299a4c9d0211d1281aae47d297a07e0b9185"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R21_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R21_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R21_inst ;
+    rdf:value "cc8e3c7540330b2b70a86dcfe99d2eef6f4e7432be6056e8f25d8029618faa38"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R22_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R22_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R22_inst ;
+    rdf:value "a3df4735d0ecf1be8c7b1992dc2b1b8e86bcd94f865ffdda93af548a9c40d1f8"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R23_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R23_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R23_inst ;
+    rdf:value "9a304442fb8d2c54f97e09c0981af03f1f770a5bc571474c04ea4fb434ed4385"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R24_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R24_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R24_inst ;
+    rdf:value "f596e3efc29cd1b0ebf8ccb44b775a2893ea5a5c467f093698a2328ebed0c44d"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R25_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R25_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R25_inst ;
+    rdf:value "a1c07bc88e0f9ed8442c932904339d6df4a6e492264bb8d0746b2456f03b05b0"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R26_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R26_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R26_inst ;
+    rdf:value "b776dda180b221364442b9085e527d8895f1b35efb3db30de19d4fd52eae9a9c"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R27_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R27_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R27_inst ;
+    rdf:value "0a0ea24cdb75e23b4d11f9348bd96dd4acceae47db0f9be39efde495cbc9b02b"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R28_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R28_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R28_inst ;
+    rdf:value "6980ae88c2fbb345d09e204296c8b5ed87f23de239b3b99c9ad7e078eb4f8298"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R29_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R29_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R29_inst ;
+    rdf:value "a9c8ddb35d5615f49ac4b12ba0dfdaec3e4643ab0d326be5da051c63a8fa7fee"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R2_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R2_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R2_inst ;
+    rdf:value "05638cf6b2f3cb03ebe22e0104129ca5ba745b9fcb383f41d69a205b4d5352f9"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R30_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R30_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R30_inst ;
+    rdf:value "abca1dd3690b02a467725b8d2031ecbe4a3fa969f2efb481c7be2b86c5b66bff"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R31_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R31_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R31_inst ;
+    rdf:value "9db01e699570a211745329dff6cdc2392dfa24f2835c4400cfbb6b607ae2b3eb"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R32_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R32_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R32_inst ;
+    rdf:value "8f10543b4a31b96c38927d7250cffbbd99224ddddbd34237fb83d522ebd507d6"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R33_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R33_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R33_inst ;
+    rdf:value "638046251b106e6ac40328d52a9eea64edab88434e9411c6609b06635db0e101"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R34_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R34_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R34_inst ;
+    rdf:value "74532bc490e6e09a6a7b38d6916e502cc4feb2f6c3cae61d9027169bf9ef5832"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R35_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R35_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R35_inst ;
+    rdf:value "0e6521332e98be5436a0737ff95d50d96aa89cce6cab3eefbe4156b5c372eba5"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R36_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R36_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R36_inst ;
+    rdf:value "bbf34c6c2f16417d8aa4f6ea75a85627fe392c988eaf30af86a17e9d178ff55d"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R37_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R37_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R37_inst ;
+    rdf:value "32bb4070eec8fa0cf8f6fe2235045ce302fbdecc61e10af642f0351fad5e46eb"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R38_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R38_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R38_inst ;
+    rdf:value "ce8dd6085f20c067d811348b2f46701fa3154bd4e3f553949272624008b5546e"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R39_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R39_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R39_inst ;
+    rdf:value "3b98a6faffe96954d696abc0b39898029965752229520a486114a2bebe988e70"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R3_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R3_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R3_inst ;
+    rdf:value "e5e34a628df109de138afb46fb2c22e8d9072aaa1ca4de628cafb1acbf42cb05"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R40_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R40_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R40_inst ;
+    rdf:value "afba56743314c11f70360a204f2871e675d376e6d7db72a590333ec7eb84bc6d"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R41_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R41_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R41_inst ;
+    rdf:value "307828a39ae7555ac9cc57d88cff001a72d723a2af6de9283f20131c70fbf509"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R42_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R42_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R42_inst ;
+    rdf:value "cf885279ef598a5a4fe5e06615cc9c467d3d07a4b2aade0019fbc9ddcadab9ed"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R43_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R43_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R43_inst ;
+    rdf:value "b5ab31e90ab202db1769ba2214dbb174511ea5cfc1930a35d2234a220e14a6f0"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R44_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R44_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R44_inst ;
+    rdf:value "580899d2cf123ce775b96e1063fabead4bb4fcd5f8d2aebc6dd45242911dad1c"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R45_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R45_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R45_inst ;
+    rdf:value "31a1989e49505d441aa787e7e3d2b1463521e29baf82000e45192846d04e767b"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R4_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R4_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R4_inst ;
+    rdf:value "f361f8447e7958079b0a627c3846043d9404b8677b75a10474a5277815e1fbc5"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R5_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R5_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R5_inst ;
+    rdf:value "2867cef08da6a9efb3641a54d31e1ba45040ddf355a966db9008dcaad85640e5"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R6_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R6_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R6_inst ;
+    rdf:value "5b35a440c2011254532b48d32f71033d6ebd8ff85a7b9237e0bede0aa87f9917"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R7_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R7_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R7_inst ;
+    rdf:value "8d179b5e55b987b21bc9d7809ed767cee2344946dfc4a664ef815e47a32bd5f8"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R8_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R8_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R8_inst ;
+    rdf:value "507caf2d4153537bfa9fb1621ef45d0b6342ee9edd6b4a5b855c237f209fa82b"^^xsd:string .
+
+<http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R9_inst_hash> a premis:Fixity ;
+    bodi:generatedBy ae:RS1_RS1_RS4_RS1_R9_hash_gen_activity ;
+    bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R9_inst ;
+    rdf:value "25119d7c7761aad5e258b574a31e9dd20ee4548335d4cd30c033a644516b295b"^^xsd:string .
+
+ae:RS1_RS1_RS4_RS1_R10_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R10_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R10_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 89358"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R10_inst_os_metaextr ;
@@ -2049,6 +2054,11 @@ ae:RS1_RS1_RS4_RS1_R10_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R10_inst ;
     rdf:value 87 .
+
+ae:RS1_RS1_RS4_RS1_R11_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R11_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R11_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 85308"^^xsd:string ;
@@ -2358,6 +2368,11 @@ ae:RS1_RS1_RS4_RS1_R11_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R11_inst ;
     rdf:value 87 .
 
+ae:RS1_RS1_RS4_RS1_R12_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R12_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R12_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 86539"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R12_inst_os_metaextr ;
@@ -2665,6 +2680,11 @@ ae:RS1_RS1_RS4_RS1_R12_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R12_inst ;
     rdf:value 87 .
+
+ae:RS1_RS1_RS4_RS1_R13_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R13_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R13_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 90390"^^xsd:string ;
@@ -2974,6 +2994,11 @@ ae:RS1_RS1_RS4_RS1_R13_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R13_inst ;
     rdf:value 87 .
 
+ae:RS1_RS1_RS4_RS1_R14_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R14_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R14_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 90900"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R14_inst_os_metaextr ;
@@ -3281,6 +3306,11 @@ ae:RS1_RS1_RS4_RS1_R14_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R14_inst ;
     rdf:value 87 .
+
+ae:RS1_RS1_RS4_RS1_R15_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R15_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R15_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 91134"^^xsd:string ;
@@ -3590,6 +3620,11 @@ ae:RS1_RS1_RS4_RS1_R15_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R15_inst ;
     rdf:value 87 .
 
+ae:RS1_RS1_RS4_RS1_R16_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R16_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R16_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 94744"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R16_inst_os_metaextr ;
@@ -3898,6 +3933,11 @@ ae:RS1_RS1_RS4_RS1_R16_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R16_inst ;
     rdf:value 87 .
 
+ae:RS1_RS1_RS4_RS1_R17_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R17_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R17_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 94275"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R17_inst_os_metaextr ;
@@ -4142,6 +4182,11 @@ ae:RS1_RS1_RS4_RS1_R17_inst_tm0035 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R17_inst ;
     rdf:value 87 .
+
+ae:RS1_RS1_RS4_RS1_R18_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R18_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R18_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 92624"^^xsd:string ;
@@ -4451,6 +4496,11 @@ ae:RS1_RS1_RS4_RS1_R18_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R18_inst ;
     rdf:value 87 .
 
+ae:RS1_RS1_RS4_RS1_R19_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R19_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R19_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 92141"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R19_inst_os_metaextr ;
@@ -4759,6 +4809,11 @@ ae:RS1_RS1_RS4_RS1_R19_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R19_inst ;
     rdf:value 87 .
 
+ae:RS1_RS1_RS4_RS1_R1_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R1_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R1_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 44894"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R1_inst_os_metaextr ;
@@ -5052,6 +5107,11 @@ ae:RS1_RS1_RS4_RS1_R1_inst_tm0042 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R1_inst ;
     rdf:value 87 .
+
+ae:RS1_RS1_RS4_RS1_R20_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R20_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R20_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 90699"^^xsd:string ;
@@ -5361,6 +5421,11 @@ ae:RS1_RS1_RS4_RS1_R20_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R20_inst ;
     rdf:value 87 .
 
+ae:RS1_RS1_RS4_RS1_R21_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R21_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R21_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 94195"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R21_inst_os_metaextr ;
@@ -5668,6 +5733,11 @@ ae:RS1_RS1_RS4_RS1_R21_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R21_inst ;
     rdf:value 87 .
+
+ae:RS1_RS1_RS4_RS1_R22_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R22_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R22_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 97343"^^xsd:string ;
@@ -5977,6 +6047,11 @@ ae:RS1_RS1_RS4_RS1_R22_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R22_inst ;
     rdf:value 87 .
 
+ae:RS1_RS1_RS4_RS1_R23_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R23_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R23_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 92820"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R23_inst_os_metaextr ;
@@ -6221,6 +6296,11 @@ ae:RS1_RS1_RS4_RS1_R23_inst_tm0035 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R23_inst ;
     rdf:value 87 .
+
+ae:RS1_RS1_RS4_RS1_R24_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R24_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R24_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 96209"^^xsd:string ;
@@ -6530,6 +6610,11 @@ ae:RS1_RS1_RS4_RS1_R24_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R24_inst ;
     rdf:value 87 .
 
+ae:RS1_RS1_RS4_RS1_R25_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R25_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R25_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 99946"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R25_inst_os_metaextr ;
@@ -6837,6 +6922,11 @@ ae:RS1_RS1_RS4_RS1_R25_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R25_inst ;
     rdf:value 87 .
+
+ae:RS1_RS1_RS4_RS1_R26_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R26_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R26_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 99299"^^xsd:string ;
@@ -7146,6 +7236,11 @@ ae:RS1_RS1_RS4_RS1_R26_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R26_inst ;
     rdf:value 87 .
 
+ae:RS1_RS1_RS4_RS1_R27_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R27_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R27_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 99484"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R27_inst_os_metaextr ;
@@ -7453,6 +7548,11 @@ ae:RS1_RS1_RS4_RS1_R27_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R27_inst ;
     rdf:value 87 .
+
+ae:RS1_RS1_RS4_RS1_R28_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R28_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R28_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 97256"^^xsd:string ;
@@ -7762,6 +7862,11 @@ ae:RS1_RS1_RS4_RS1_R28_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R28_inst ;
     rdf:value 87 .
 
+ae:RS1_RS1_RS4_RS1_R29_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R29_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R29_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 100428"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R29_inst_os_metaextr ;
@@ -8069,6 +8174,11 @@ ae:RS1_RS1_RS4_RS1_R29_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R29_inst ;
     rdf:value 87 .
+
+ae:RS1_RS1_RS4_RS1_R2_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R2_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R2_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 95197"^^xsd:string ;
@@ -8378,6 +8488,11 @@ ae:RS1_RS1_RS4_RS1_R2_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R2_inst ;
     rdf:value 87 .
 
+ae:RS1_RS1_RS4_RS1_R30_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R30_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R30_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 100102"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R30_inst_os_metaextr ;
@@ -8685,6 +8800,11 @@ ae:RS1_RS1_RS4_RS1_R30_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R30_inst ;
     rdf:value 87 .
+
+ae:RS1_RS1_RS4_RS1_R31_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R31_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R31_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 102352"^^xsd:string ;
@@ -8994,6 +9114,11 @@ ae:RS1_RS1_RS4_RS1_R31_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R31_inst ;
     rdf:value 87 .
 
+ae:RS1_RS1_RS4_RS1_R32_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R32_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R32_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 104404"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R32_inst_os_metaextr ;
@@ -9301,6 +9426,11 @@ ae:RS1_RS1_RS4_RS1_R32_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R32_inst ;
     rdf:value 87 .
+
+ae:RS1_RS1_RS4_RS1_R33_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R33_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R33_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 104175"^^xsd:string ;
@@ -9610,6 +9740,11 @@ ae:RS1_RS1_RS4_RS1_R33_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R33_inst ;
     rdf:value 87 .
 
+ae:RS1_RS1_RS4_RS1_R34_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R34_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R34_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 105222"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R34_inst_os_metaextr ;
@@ -9917,6 +10052,11 @@ ae:RS1_RS1_RS4_RS1_R34_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R34_inst ;
     rdf:value 87 .
+
+ae:RS1_RS1_RS4_RS1_R35_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R35_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R35_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 105941"^^xsd:string ;
@@ -10226,6 +10366,11 @@ ae:RS1_RS1_RS4_RS1_R35_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R35_inst ;
     rdf:value 87 .
 
+ae:RS1_RS1_RS4_RS1_R36_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R36_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R36_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 105426"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R36_inst_os_metaextr ;
@@ -10533,6 +10678,11 @@ ae:RS1_RS1_RS4_RS1_R36_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R36_inst ;
     rdf:value 87 .
+
+ae:RS1_RS1_RS4_RS1_R37_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R37_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R37_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 111162"^^xsd:string ;
@@ -10842,6 +10992,11 @@ ae:RS1_RS1_RS4_RS1_R37_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R37_inst ;
     rdf:value 87 .
 
+ae:RS1_RS1_RS4_RS1_R38_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R38_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R38_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 117001"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R38_inst_os_metaextr ;
@@ -11149,6 +11304,11 @@ ae:RS1_RS1_RS4_RS1_R38_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R38_inst ;
     rdf:value 87 .
+
+ae:RS1_RS1_RS4_RS1_R39_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R39_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R39_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 117629"^^xsd:string ;
@@ -11458,6 +11618,11 @@ ae:RS1_RS1_RS4_RS1_R39_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R39_inst ;
     rdf:value 87 .
 
+ae:RS1_RS1_RS4_RS1_R3_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R3_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R3_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 85556"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R3_inst_os_metaextr ;
@@ -11765,6 +11930,11 @@ ae:RS1_RS1_RS4_RS1_R3_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R3_inst ;
     rdf:value 87 .
+
+ae:RS1_RS1_RS4_RS1_R40_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R40_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R40_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 119015"^^xsd:string ;
@@ -12074,6 +12244,11 @@ ae:RS1_RS1_RS4_RS1_R40_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R40_inst ;
     rdf:value 87 .
 
+ae:RS1_RS1_RS4_RS1_R41_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R41_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R41_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 121844"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R41_inst_os_metaextr ;
@@ -12381,6 +12556,11 @@ ae:RS1_RS1_RS4_RS1_R41_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R41_inst ;
     rdf:value 87 .
+
+ae:RS1_RS1_RS4_RS1_R42_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R42_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R42_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 120112"^^xsd:string ;
@@ -12690,6 +12870,11 @@ ae:RS1_RS1_RS4_RS1_R42_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R42_inst ;
     rdf:value 87 .
 
+ae:RS1_RS1_RS4_RS1_R43_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R43_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R43_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 117501"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R43_inst_os_metaextr ;
@@ -12998,6 +13183,11 @@ ae:RS1_RS1_RS4_RS1_R43_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R43_inst ;
     rdf:value 87 .
 
+ae:RS1_RS1_RS4_RS1_R44_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R44_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R44_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 44096"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R44_inst_os_metaextr ;
@@ -13292,6 +13482,11 @@ ae:RS1_RS1_RS4_RS1_R44_inst_tm0042 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R44_inst ;
     rdf:value 55 .
 
+ae:RS1_RS1_RS4_RS1_R45_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R45_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R45_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 62245"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R45_inst_os_metaextr ;
@@ -13585,6 +13780,11 @@ ae:RS1_RS1_RS4_RS1_R45_inst_tm0042 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R45_inst ;
     rdf:value 87 .
+
+ae:RS1_RS1_RS4_RS1_R4_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R4_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R4_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 85137"^^xsd:string ;
@@ -13894,6 +14094,11 @@ ae:RS1_RS1_RS4_RS1_R4_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R4_inst ;
     rdf:value 55 .
 
+ae:RS1_RS1_RS4_RS1_R5_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R5_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R5_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 88200"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R5_inst_os_metaextr ;
@@ -14201,6 +14406,11 @@ ae:RS1_RS1_RS4_RS1_R5_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R5_inst ;
     rdf:value 87 .
+
+ae:RS1_RS1_RS4_RS1_R6_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R6_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R6_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 80595"^^xsd:string ;
@@ -14510,6 +14720,11 @@ ae:RS1_RS1_RS4_RS1_R6_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R6_inst ;
     rdf:value 87 .
 
+ae:RS1_RS1_RS4_RS1_R7_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R7_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R7_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 85175"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R7_inst_os_metaextr ;
@@ -14818,6 +15033,11 @@ ae:RS1_RS1_RS4_RS1_R7_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R7_inst ;
     rdf:value 87 .
 
+ae:RS1_RS1_RS4_RS1_R8_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R8_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R8_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 86854"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R8_inst_os_metaextr ;
@@ -15125,6 +15345,11 @@ ae:RS1_RS1_RS4_RS1_R8_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R8_inst ;
     rdf:value 87 .
+
+ae:RS1_RS1_RS4_RS1_R9_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R9_inst_hash> ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R9_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 87739"^^xsd:string ;
@@ -19341,6 +19566,51 @@ ae:extent_type_ExifToolParsingTime a rico:ExtentType ;
 
 <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> a bodi:Algorithm ;
     rdfs:label "SHA-256"^^xsd:string ;
+    rico:performsOrPerformed ae:RS1_RS1_RS4_RS1_R10_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R11_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R12_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R13_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R14_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R15_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R16_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R17_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R18_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R19_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R1_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R20_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R21_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R22_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R23_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R24_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R25_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R26_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R27_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R28_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R29_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R2_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R30_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R31_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R32_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R33_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R34_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R35_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R36_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R37_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R38_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R39_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R3_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R40_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R41_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R42_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R43_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R44_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R45_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R4_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R5_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R6_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R7_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R8_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R9_hash_gen_activity ;
     rico:technicalCharacteristics "Secure Hash Algorithm 256-bit (SHA-256)"^^xsd:string .
 
 ae:software_0004 a bodi:Software ;
