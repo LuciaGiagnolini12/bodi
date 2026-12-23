@@ -1,0 +1,11 @@
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+# Q10. Alignments involving the creation-date types used in the sample
+SELECT ?t1 ?p ?t2 WHERE {
+  VALUES ?t1 {
+    <http://ficlit.unibo.it/ArchivioEvangelisti/exiftool_tmtype_0019>
+    <http://ficlit.unibo.it/ArchivioEvangelisti/apachetika_tmtype_0012>
+  }
+  ?t1 ?p ?t2 . FILTER(?p IN (owl:sameAs, skos:exactMatch, skos:closeMatch))
+}

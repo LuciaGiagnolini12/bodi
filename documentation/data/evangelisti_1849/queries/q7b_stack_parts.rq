@@ -10,7 +10,7 @@ SELECT DISTINCT ?s ?p ?o WHERE {
     <http://ficlit.unibo.it/ArchivioEvangelisti/software_stack_0003>
     <http://ficlit.unibo.it/ArchivioEvangelisti/software_stack_0006>
   }
-  ?stack rico:hasOrHadPart ?s .
+  ?stack bodi:hasStackElement ?s .
   ?s ?p ?o .
-  FILTER(isLiteral(?o) || ?p IN (rdf:type, rico:hasOrHadPart, bodi:hasDocumentation))
+  FILTER(isLiteral(?o) || ?p IN (rdf:type, bodi:hasStackElement, bodi:hasDocumentation))
 }

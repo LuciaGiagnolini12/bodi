@@ -12,7 +12,7 @@ The sample covers a single folder of the main hard disk, `/Documenti/1849`. It h
 
 | File | Content |
 |---|---|
-| `evangelisti_1849.ttl` | The sample graph in Turtle (19,297 triples) |
+| `evangelisti_1849.ttl` | The sample graph in Turtle (19,298 triples) |
 | `queries/*.rq` | The SPARQL queries used to extract it |
 
 ## Contents
@@ -38,7 +38,7 @@ Metadata were extracted on 2025-08-06 with three software stacks: the Python `os
 
 ## How the sample was extracted
 
-The sample was extracted from the ResearchSpace SPARQL endpoint of the project with the queries in `queries/`. Each query starts from the folder IRI `http://ficlit.unibo.it/ArchivioEvangelisti/RS1_RS1_RS4_RS1` and excludes records marked with `bodi:redactedInformation "yes"`; none of the 45 records is marked. For entities shared with the rest of the archive, namely works, dates, metadata types, software and persons, only descriptive properties (labels, types, values) were extracted. Their links to entities outside the folder are not included. The results were merged into a single Turtle file without changes.
+The sample was extracted from the ResearchSpace SPARQL endpoint of the project with the queries in `queries/`. Each query starts from the folder IRI `http://ficlit.unibo.it/ArchivioEvangelisti/RS1_RS1_RS4_RS1` and excludes records marked with `bodi:redactedInformation "yes"`; none of the 45 records is marked. For entities shared with the rest of the archive, namely works, dates, metadata types, software and persons, only descriptive properties (labels, types, values) were extracted. Their links to entities outside the folder are not included. The results were merged into a single Turtle file. One value of `bodi:hasDocumentation` given as an IRI in the source graph was rewritten as an `xsd:anyURI` literal, as required by the range of the property. The alignment between the creation-date types of Apache Tika (`dcterms:created`) and ExifTool (`CreateDate`), recorded in the source graph with `owl:sameAs`, was added (1 triple). No other change was made.
 
 ## Notes for users
 
@@ -51,6 +51,12 @@ The sample was extracted from the ResearchSpace SPARQL endpoint of the project w
 **Paths.** The ExifTool `Directory` values give the absolute path of the working copy on the processing server (`/media/sdb1/…`). The path of each file on the original disk is given by `prov:atLocation`. The values extracted by the Python `os` module (`st_uid`, `st_ino`, `st_dev` and similar) describe the working copy at the time of extraction.
 
 **Missing Apache Tika output.** Two files (`RS1_RS1_RS4_RS1_R17`, `RS1_RS1_RS4_RS1_R23`) have no Apache Tika activity and no Tika values, and their records have no creation date. Processing times are recorded only for the Python `os` and ExifTool activities.
+
+**Known issues in the source graph.** The sample reproduces the source graph as it is, including the following issues:
+- The software components of the Apache Tika stack (`software_comp_0006`, `0009`, `0012`) each carry several labels naming different Tika parsers. The stack label (`Apache Tika, DefaultParser, RTFParser`) gives the parsers actually used.
+- 43 instantiations carry the value `rico:type "FileSconosciuti"`. The format of the files is given by the extracted metadata (`FileType: RTF`, `MIMEType: text/rtf`).
+- The IRIs of identifiers and digests contain a double slash (`ArchivioEvangelisti//…`).
+- Software versions are recorded with `bodi:hasVersion`, which is not defined in BoDi 1.0.1.
 
 ## Licence
 

@@ -1,6 +1,7 @@
 @prefix ae: <http://ficlit.unibo.it/ArchivioEvangelisti/> .
 @prefix bodi: <http://w3id.org/bodi#> .
 @prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix premis: <http://www.loc.gov/premis/rdf/v3/> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
@@ -19251,7 +19252,8 @@ ae:apachetika_tmtype_0010 a bodi:TechnicalMetadataType ;
     rdfs:label "dc:creator"^^xsd:string .
 
 ae:apachetika_tmtype_0012 a bodi:TechnicalMetadataType ;
-    rdfs:label "dcterms:created"^^xsd:string .
+    rdfs:label "dcterms:created"^^xsd:string ;
+    owl:sameAs ae:exiftool_tmtype_0019 .
 
 ae:apachetika_tmtype_0014 a bodi:TechnicalMetadataType ;
     rdfs:label "meta:character-count"^^xsd:string .
@@ -19264,7 +19266,7 @@ ae:apachetika_tmtype_0021 a bodi:TechnicalMetadataType ;
 
 ae:software_stack_0006 a bodi:SoftwareStack ;
     rdfs:label "Software Stack: Apache Tika, org.apache.tika.parser.DefaultParser, org.apache.tika.parser.microsoft.rtf.RTFParser"^^xsd:string ;
-    rico:hasOrHadPart ae:software_0002,
+    bodi:hasStackElement ae:software_0002,
         ae:software_comp_0002,
         ae:software_comp_0006,
         ae:software_comp_0009,
@@ -19310,9 +19312,6 @@ ae:exiftool_tmtype_0017 a bodi:TechnicalMetadataType ;
 ae:exiftool_tmtype_0018 a bodi:TechnicalMetadataType ;
     rdfs:label "LastModifiedBy"^^xsd:string .
 
-ae:exiftool_tmtype_0019 a bodi:TechnicalMetadataType ;
-    rdfs:label "CreateDate"^^xsd:string .
-
 ae:exiftool_tmtype_0021 a bodi:TechnicalMetadataType ;
     rdfs:label "ModifyDate"^^xsd:string .
 
@@ -19350,7 +19349,7 @@ ae:software_0004 a bodi:Software ;
 
 ae:software_stack_0003 a bodi:SoftwareStack ;
     rdfs:label "Software Stack: ExifTool"^^xsd:string ;
-    rico:hasOrHadPart ae:software_0003 .
+    bodi:hasStackElement ae:software_0003 .
 
 ae:RS1_RS1_RS4_RS1_R1_inst a rico:Instantiation ;
     rdfs:label "00 - Indice.rtf"^^xsd:string ;
@@ -19515,6 +19514,9 @@ ae:RS1_RS1_RS4_RS1_R45_inst a rico:Instantiation ;
     rico:isOrWasPartOf ae:RS1_RS1_RS4_RS1_inst ;
     rico:type "FileSconosciuti"^^xsd:string .
 
+ae:exiftool_tmtype_0019 a bodi:TechnicalMetadataType ;
+    rdfs:label "CreateDate"^^xsd:string .
+
 ae:extent_type_FilesystemParsingTime a rico:ExtentType ;
     rdfs:label "Filesystem parsing time"^^xsd:string .
 
@@ -19562,7 +19564,7 @@ ae:os_tmtype_0013 a bodi:TechnicalMetadataType ;
 
 ae:software_stack_0001 a bodi:SoftwareStack ;
     rdfs:label "Software Stack: Python os - Miscellaneous operating system interfaces module"^^xsd:string ;
-    rico:hasOrHadPart ae:software_0001 .
+    bodi:hasStackElement ae:software_0001 .
 
 <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> a lrmoo:F1_Work ;
     rdfs:label "1849. I guerrieri della libertà"^^xsd:string .

@@ -54,16 +54,21 @@
         dd {
             margin-bottom: 10px;
             padding-top: 7px;
+            line-height: 1.6em;
         }
 
-        #metadata ul,
-        #classes ul {
+        ul.pylodelitlist {
             list-style-type: none;
+            margin-left: -40px;
         }
 
         #metadata ul li,
         #classes ul li {
-            margin-left: -40px;
+            margin-bottom: 10px;
+        }
+
+        #metadata dd p {
+          margin: 0 0 1em 0;
         }
 
         ul.hlist {
@@ -73,12 +78,19 @@
             background-color: #F4FFFF;
         }
 
-        ul.hierarchy {
-            border: 1px solid navy;
-            padding: 5px 25px 5px 25px;
+        div.hierarchy {
+            margin-bottom: 30px;
             background-color: #F4FFFF;
+            padding: 10px;
         }
 
+        ul.hierarchy {
+            padding: 5px 25px 5px 25px;
+        }
+
+        ul.hierarchy li {
+            margin-top:5px;
+        }
 
         ul.hlist li {
             display: inline;
@@ -130,7 +142,10 @@
             border-bottom: 1px solid navy;
         }
         h4 { font: bold 100% sans-serif }
-        h5 { font: italic 100% sans-serif }
+        h5 {
+            font: italic 100% sans-serif;
+            margin-bottom: 10px;
+        }
         h6 { font: small-caps 100% sans-serif }
 
         body {
@@ -165,7 +180,9 @@
         .sup-p,
         .sup-ni,
         .sup-con,
-        .sup-col {
+        .sup-col,
+        .sup-ns,
+        .sup-ps {
             cursor:help;
         }
 
@@ -205,6 +222,14 @@
             color:darkred;
         }
 
+        .sup-ns {
+            color:lightgreen;
+        }
+
+        .sup-ps {
+            color:lightblue;
+        }
+
         sup {
             margin-left: -3px;
         }
@@ -219,67 +244,139 @@
             text-decoration: none;
         }
 
-#toc {
-    position: fixed;
-    top: 0;
-    right: 0;
-    z-index: 2;
-    height: 100%;
-    overflow-y: auto;
-    padding: 10px;
-    border: solid 1px navy;
-    font-size: small;
-    width: 180px;
-}
-#toc h3 {
-    margin-top: 5px;
-}
+        #toc {
+            position: fixed;
+            top: 0;
+            right: 0;
+            z-index: 2;
+            height: 100%;
+            overflow-y: auto;
+            padding: 10px;
+            border: solid 1px navy;
+            font-size: small;
+            width: 180px;
+        }
+        #toc h3 {
+            margin-top: 5px;
+        }
 
-#toc ul {
-    list-style: none;
-    padding-left: 0;
-}
+        #toc ul {
+            list-style: none;
+            padding-left: 0;
+        }
 
-#toc .first > li {
-    margin-top: 5px;
-}
+        #toc .first > li {
+            margin-top: 5px;
+        }
 
-#toc .second,
-#toc .third {
-    padding-left: 10px;
-}
+        #toc .second,
+        #toc .third {
+            padding-left: 10px;
+        }
 
-#content {
-    width: calc(100% - 150px);
-}
+        .second li {
+            margin-top: 0.5em;
+        }
 
-.hover_property {
-    cursor: help;
-    text-decoration: none;
-    border-bottom: dashed 1px;
-}
+        #content {
+            width: calc(100% - 150px);
+        }
 
-.setclass {
-    list-style-type: none;
-}
+        .hover_property {
+            cursor: help;
+            text-decoration: none;
+            border-bottom: dashed 1px;
+        }
 
-code{
-    word-wrap: break-word;
-  }
-table {
-    table-layout: fixed;
-    width: 100%;
-}
-td {
-    word-wrap: break-word;
-}
-#legend table.entity {
-    width: 25%;
-}
+        .setclass {
+            list-style-type: none;
+        }
+
+        code{
+            word-wrap: break-word;
+          }
+        table {
+            table-layout: fixed;
+            width: 100%;
+        }
+        td {
+            word-wrap: break-word;
+            line-height: 1.6em ;
+        }
+        #legend table.entity {
+            width: 25%;
+        }
+        @media (max-width: 768px) {
+            /* #toc and #pylode are siblings of #content directly under
+               body; flex ordering pulls the ToC (last in the document)
+               to the top of the page */
+            body {
+                display: flex;
+                flex-direction: column;
+                padding: 1em 16px;
+            }
+
+            dd {
+                margin-left: 20px;
+            }
+
+            #pylode {
+                display: none;
+            }
+
+            #content {
+                width: 100%;
+            }
+
+            #toc {
+                order: -1;
+                position: static;
+                width: auto;
+                height: auto;
+                overflow-y: visible;
+            }
+
+            img {
+                max-width: 100%;
+                height: auto;
+            }
+
+            /* long IRIs in link text must be able to break anywhere */
+            a {
+                overflow-wrap: anywhere;
+            }
+
+            /* stack property tables otherwise columns are squeezed */
+            table,
+            thead,
+            tbody,
+            tr,
+            th,
+            td {
+                display: block;
+                width: 100%;
+                box-sizing: border-box;
+            }
+
+            .entity th,
+            .entity td {
+                padding-bottom: 6px;
+            }
+
+            .entity td {
+                padding-bottom: 16px;
+            }
+
+            #legend table.entity {
+                width: 100%;
+            }
+        }
+
 	</style>
     <link href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABhklEQVQ4jbWPzStEURjG3yQLirlGKUnKFO45Z+SjmXvnnmthQcpCoVhYmD/AwmJiI3OvZuZc2U3UlKU0/gAslMw9JgvhHxAr2fko7r0jHSsl+TgbTz2Lt5731/MASEiJW9ONml2QyX6rsGalmnT74v8BDf12hxJfpV8d1uwNKUBYszabdFv84L8B9X0rESVmmUup2fme0cVhJWaZHw4NWL1SewEAfDe6H3Dy6Ll456WEJsRZS630MwCAOI20ei5OBpxse5zcBZw8eS4uPpfIuDiCainIg9umBCU0GZzgLZ9Hn31OgoATL+CkLDGB5H1OKj4nFd/FBxUXJ0UZNb4edw/6nLyJXaj5FeCVyPLNIVmYK8TG1IwWb16L1gEACAFV90ftoT8bdOX0EeyY99gxBXZMgRz6qGb1KantAACI0UvE6F5XJqEjpsdURouI0Vt5gGOUkUNnPu7ObGIIMfNaGqDmjDRi9FZldF1lRgYzeqUyeoiY4ag5Iy3RgOYRM8+/M2bG8efsO4hGrpmJseyMAAAAAElFTkSuQmCC" rel="icon" sizes="16x16" type="image/png">
     <link href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAC40lEQVRYhe2UT0hUQRzHp6Iss1B3VZKIDbbdfW9mnoi4f3zzjkJQeOgS0SEIb1EWBGGlLLu460zQPQM1unUIIjA6rfpm6ZAhHjoIRVQUFUlEbG+euTsdXG1d3VL3bVD4g+9h+L35fT/8fvN7ADgY9aHY5fpIvK82HO9ysu66wxWOzbkjcekKx0a2ALYA/n2AGi3a6ArFezcidziecQygNhhrcUficjP6PwBqtGijKxy/thnVBePHywYoDsFhl53GV8SEcsTx4usCMLUewTVpc23BNvEzm6Neyf1+KcG2vwqwUjgrOJq2JmHftwmkVBRGTvncFodnbI7vChO/FRznCmHsNM7aHM9Yk7Df5iqsLMw9sMNOK2g+jS4IEz0UJv4iuJZb2RltWnB4UZqH6ioGAgAAGe5vtiZhtzDx7OoRadLmeM7m6IRjhnLMW2Vx1bA5GhAmnhIcz6/xNj4Ujsky8UspwfayjDPjsF2Y6L7N8Vzx/BfP+KPg6LbgSqd8DnfJW2CnbaLhfH5ephpqygJYvQU4Z3P82TLRsDDhUTnmrSq+Y3N0Mg+Xldy/zwEAnLMWZ3pHpNExmfLs/t0dOdVcbT0JeKxUwFP2VljjqiE47Jp53LTXNxhsUZjerTByXWX6VZWRs/4bIQ2ACv+UAomgDzLCISNZxAxZKMhIDjLy1JfsaK+I+eGBUBNk5E2x8RogX/PdcDZUqieWTSh5D6nOVKqfhoycUmlHFFIyu5RXqf7AcQDISCpv/tqbMBqK883RtmpISRoxQyJKPgGn3wNk5NEigDFa6hslqV/Kj+FdBQD0bshIDlKSLlVcoWQo36UhR80BAMB73lulMn0EMpJTqD6qJiOt3mho/8GbkT2BZNgDB/V+RI0fkOrT3kRIVQbaDizJm2hdNbINBxwk5xAj3yEjuV9rZ1iIkgxixkLBA83mz8uCjLwoGwAx0vOnFSy5mtR4VTaAQvVORMnwZgSpzkrV/QmdE2tKe46+MQAAAABJRU5ErkJggg==" rel="icon" sizes="32x32" type="image/png">
     <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
     <script id="schema.org" type="application/ld+json">
 [
   {
@@ -355,7 +452,7 @@ td {
               <a class="hover_property" href="http://purl.org/dc/terms/contributor" title="An entity responsible for making contributions to the resource. Defined in DCMI Metadata Terms">Contributor</a>
             </dt>
             <dd>
-              <ul>
+              <ul class="pylodelitlist">
                 <li><p>Francesca Tomasi</p></li>
                 <li><p>Paolo Bonora</p></li>
               </ul>
@@ -369,7 +466,7 @@ td {
           </div>
           <div>
             <dt>
-              <a class="hover_property" href="http://purl.org/dc/terms/license" title="A legal document giving official permission to do something with the resource. Defined in DCMI Metadata Terms">License</a>
+              <a class="hover_property" href="http://purl.org/dc/terms/license" title="Recommended practice is to identify the license document with a URI. If this is not possible or feasible, a literal value that identifies the license may be provided. Defined in DCMI Metadata Terms">License</a>
             </dt>
             <dd>
               <a href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</a>
@@ -417,10 +514,145 @@ td {
             </dt>
             <dd><p>An extension of RiC-O (Records in Contexts Ontology) designed to represent the complexity of born-digital archival materials, addressing requirements for technical metadata, digital provenance, integrity verification, and contextual relationships.</p></dd>
           </div>
+          <div>
+            <dt>
+              <a class="hover_property" href="http://www.w3.org/2002/07/owl#imports" title="The property that is used for importing other ontologies into a given ontology. Defined in The OWL 2 Schema vocabulary (OWL 2)">Imports</a>
+            </dt>
+            <dd>
+              <a href="https://www.ica.org/standards/RiC/ontology/1.1">https://www.ica.org/standards/RiC/ontology/1.1</a>
+            </dd>
+          </div>
         </dl>
       </div>
       <div class="section" id="classes">
         <h2>Classes</h2>
+        <h3 id="class-hierarchy">Class Hierarchy</h3>
+        <div class="hierarchy">
+          <ul class="hierarchy">
+            <li>
+              <a href="#Entity">Entity</a>
+            </li>
+            <li>
+              <a href="#F1_Work">F1_Work</a>
+            </li>
+            <li>
+              <a href="#Fixity">Fixity</a>
+            </li>
+            <li>
+              <a href="#Group">Group</a>
+            </li>
+            <li>
+              <a href="#Location">Location</a>
+            </li>
+            <li>
+              <a href="#Person">Person</a>
+            </li>
+            <li>
+              <a href="#Position">Position</a>
+            </li>
+            <li>
+              <a href="#SoftwareAgent">Software Agent</a>
+            </li>
+            <li>
+              <a href="#StorageLocation">Storage Location</a>
+            </li>
+            <li>
+              <a href="#StorageMedium">Storage Medium</a>
+            </li>
+            <li>
+              <a href="#Thing">Thing</a>
+              <ul class="hierarchy">
+                <li>
+                  <a href="#Activity">Activity</a>
+                </li>
+                <li>
+                  <a href="#Agent">Agent</a>
+                  <ul class="hierarchy">
+                    <li>
+                      <a href="#Mechanism">Mechanism</a>
+                      <ul class="hierarchy">
+                        <li>
+                          <a href="#Algorithm">Algorithm</a>
+                        </li>
+                        <li>
+                          <a href="#Software">Software</a>
+                        </li>
+                        <li>
+                          <a href="#SoftwareComponent">Software component</a>
+                        </li>
+                        <li>
+                          <a href="#SoftwareStack">Software Stack</a>
+                        </li>
+                      </ul>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="#Concept">Concept</a>
+                  <ul class="hierarchy">
+                    <li>
+                      <a href="#Exception">Exception</a>
+                    </li>
+                    <li>
+                      <a href="#TechnicalDescription">Technical Description</a>
+                    </li>
+                    <li>
+                      <a href="#TechnicalMetadata">Technical metadata</a>
+                    </li>
+                    <li>
+                      <a href="#TechnicalMetadataTypeSet">Technical Metadata Type Set</a>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="#Extent">Extent</a>
+                </li>
+                <li>
+                  <a href="#FileClusterPosition">File cluster position</a>
+                </li>
+                <li>
+                  <a href="#Instantiation">Instantiation</a>
+                </li>
+                <li>
+                  <a href="#RecordResource">Record Resource</a>
+                </li>
+                <li>
+                  <a href="#Type">Type</a>
+                  <ul class="hierarchy">
+                    <li>
+                      <a href="#TechnicalDescriptionType">Technical Description Type</a>
+                    </li>
+                    <li>
+                      <a href="#TechnicalMetadataType">Technical Metadata Type</a>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+        <h3 id="class-definitions">Class Definitions</h3>
+        <div class="property entity" id="F1_Work">
+          <h3>F1_Work
+            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>http://iflastandards.info/ns/lrm/lrmoo/F1_Work</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#isDefinedBy" title="The definition of the subject resource. Defined in The RDF Schema vocabulary (RDFS)">Is Defined By</a>
+              </th>
+              <td>
+                <a href="http://iflastandards.info/ns/lrm/lrmoo/">lrmoo:</a>
+              </td>
+            </tr>
+          </table>
+        </div>
         <div class="property entity" id="Algorithm">
           <h3>Algorithm
             <sup class="sup-c" title="OWL/RDFS Class">c</sup>
@@ -481,7 +713,7 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
               </th>
               <td>
                 <span>
@@ -492,7 +724,7 @@ td {
             </tr>
           </table>
         </div>
-        <div class="property entity" id="Fileclusterposition">
+        <div class="property entity" id="FileClusterPosition">
           <h3>File cluster position
             <sup class="sup-c" title="OWL/RDFS Class">c</sup>
           </h3>
@@ -522,20 +754,20 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
               </th>
               <td>
-                <ul>
-                  <li>
-                    <span>
-                      <a href="#isFileClusterPositionOf">Is file cluster position of</a>
-                      <sup class="sup-op" title="OWL Object Property">op</sup>
-                    </span>
-                  </li>
+                <ul class="pylodelitlist">
                   <li>
                     <span>
                       <a href="#endSector">End sector</a>
                       <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#isFileClusterPositionOf">Is file cluster position of</a>
+                      <sup class="sup-op" title="OWL Object Property">op</sup>
                     </span>
                   </li>
                   <li>
@@ -549,7 +781,7 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
               </th>
               <td>
                 <span>
@@ -582,7 +814,7 @@ td {
                 <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
               </th>
               <td>
-                <ul>
+                <ul class="pylodelitlist">
                   <li>
                     <span>
                       <a href="http://www.loc.gov/premis/rdf/v3/SoftwareAgent">premis:SoftwareAgent</a>
@@ -600,7 +832,7 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
               </th>
               <td>
                 <span>
@@ -611,7 +843,7 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
               </th>
               <td>
                 <span>
@@ -622,7 +854,7 @@ td {
             </tr>
           </table>
         </div>
-        <div class="property entity" id="Softwarecomponent">
+        <div class="property entity" id="SoftwareComponent">
           <h3>Software component
             <sup class="sup-c" title="OWL/RDFS Class">c</sup>
           </h3>
@@ -652,7 +884,7 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
               </th>
               <td>
                 <span>
@@ -663,7 +895,7 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
               </th>
               <td>
                 <span>
@@ -689,7 +921,7 @@ td {
               <th>
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
-              <td><p>A collection of mechanisms that performs an Activity together to provide a solution for a specific task.</p></td>
+              <td><p>A mechanism composed of the mechanisms (software, software components and algorithms) that together performed an Activity. A stack is identified by its elements: a change in any of them, including a new version, makes a new stack.</p></td>
             </tr>
             <tr>
               <th>
@@ -697,14 +929,14 @@ td {
               </th>
               <td>
                 <span>
-                  <a href="https://www.ica.org/standards/RiC/ontology#Agent">rico:Agent</a>
+                  <a href="https://www.ica.org/standards/RiC/ontology#Mechanism">rico:Mechanism</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
               </th>
               <td>
                 <span>
@@ -715,13 +947,58 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
               </th>
               <td>
                 <span>
                   <a href="#isStackElementOf">Is stack element of</a>
                   <sup class="sup-op" title="OWL Object Property">op</sup>
                 </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2002/07/owl#disjointWith" title="The property that determines that two given classes are disjoint. Defined in None">Disjoint With</a>
+              </th>
+              <td>
+                <ul class="pylodelitlist">
+                  <li>
+                    <span>
+                      <a href="#Algorithm">Algorithm</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#Software">Software</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#SoftwareComponent">Software component</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="https://www.ica.org/standards/RiC/ontology#Group">rico:Group</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="https://www.ica.org/standards/RiC/ontology#Person">rico:Person</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="https://www.ica.org/standards/RiC/ontology#Position">rico:Position</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                </ul>
               </td>
             </tr>
           </table>
@@ -756,10 +1033,22 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
               </th>
               <td>
-                <ul>
+                <ul class="pylodelitlist">
+                  <li>
+                    <span>
+                      <a href="#confidenceScore">Confidence score</a>
+                      <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#hasHumanValidation">Has human validation</a>
+                      <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
+                    </span>
+                  </li>
                   <li>
                     <span>
                       <a href="#hasTechnicalDescriptionType">Has Technical Description Type</a>
@@ -778,27 +1067,15 @@ td {
                       <sup class="sup-op" title="OWL Object Property">op</sup>
                     </span>
                   </li>
-                  <li>
-                    <span>
-                      <a href="#confidenceScore">Confidence score</a>
-                      <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#hasHumanValidation">Has human validation</a>
-                      <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
-                    </span>
-                  </li>
                 </ul>
               </td>
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
               </th>
               <td>
-                <ul>
+                <ul class="pylodelitlist">
                   <li>
                     <span>
                       <a href="#hasRevisioned">Has revised</a>
@@ -852,7 +1129,7 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
               </th>
               <td>
                 <span>
@@ -863,7 +1140,7 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
               </th>
               <td>
                 <span>
@@ -874,7 +1151,7 @@ td {
             </tr>
           </table>
         </div>
-        <div class="property entity" id="Technicalmetadata">
+        <div class="property entity" id="TechnicalMetadata">
           <h3>Technical metadata
             <sup class="sup-c" title="OWL/RDFS Class">c</sup>
           </h3>
@@ -904,10 +1181,10 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
               </th>
               <td>
-                <ul>
+                <ul class="pylodelitlist">
                   <li>
                     <span>
                       <a href="#hasTechnicalMetadataType">Has technical metadata type</a>
@@ -925,10 +1202,10 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
               </th>
               <td>
-                <ul>
+                <ul class="pylodelitlist">
                   <li>
                     <span>
                       <a href="#hasTechnicalMetadata">Has Technical Metadata</a>
@@ -976,7 +1253,7 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
               </th>
               <td>
                 <span>
@@ -987,7 +1264,7 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
               </th>
               <td>
                 <span>
@@ -1049,7 +1326,7 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
               </th>
               <td>
                 <span>
@@ -1060,7 +1337,7 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
               </th>
               <td>
                 <span>
@@ -1092,7 +1369,7 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/superClassOf" title="Inverse of RDFS' subClassOf. Defined in Ontology Documentation Profile">Super Class Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/superClassOf" title="Inverse of RDFS' subClassOf. Defined in Ontology Documentation Profile">Super Class Of</a>
               </th>
               <td>
                 <span>
@@ -1124,7 +1401,7 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
               </th>
               <td>
                 <span>
@@ -1135,34 +1412,13 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
               </th>
               <td>
                 <span>
                   <a href="#hasStorageLocation">Has Storage Location</a>
                   <sup class="sup-op" title="OWL Object Property">op</sup>
                 </span>
-              </td>
-            </tr>
-          </table>
-        </div>
-        <div class="property entity" id="F1_Work">
-          <h3>F1_Work
-            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-          </h3>
-          <table>
-            <tr>
-              <th>IRI</th>
-              <td>
-                <code>http://iflastandards.info/ns/lrm/lrmoo/F1_Work</code>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#isDefinedBy" title="The definition of the subject resource. Defined in The RDF Schema vocabulary (RDFS)">Is Defined By</a>
-              </th>
-              <td>
-                <a href="http://iflastandards.info/ns/lrm/lrmoo/">lrmoo:</a>
               </td>
             </tr>
           </table>
@@ -1188,27 +1444,6 @@ td {
             </tr>
           </table>
         </div>
-        <div class="property entity" id="Location">
-          <h3>Location
-            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-          </h3>
-          <table>
-            <tr>
-              <th>IRI</th>
-              <td>
-                <code>http://www.w3.org/ns/prov#Location</code>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#isDefinedBy" title="The definition of the subject resource. Defined in The RDF Schema vocabulary (RDFS)">Is Defined By</a>
-              </th>
-              <td>
-                <a href="http://www.w3.org/ns/prov-o#">W3C PROVenance Interchange Ontology (PROV-O)</a>
-              </td>
-            </tr>
-          </table>
-        </div>
         <div class="property entity" id="Entity">
           <h3>Entity
             <sup class="sup-c" title="OWL/RDFS Class">c</sup>
@@ -1230,10 +1465,10 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/superClassOf" title="Inverse of RDFS' subClassOf. Defined in Ontology Documentation Profile">Super Class Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/superClassOf" title="Inverse of RDFS' subClassOf. Defined in Ontology Documentation Profile">Super Class Of</a>
               </th>
               <td>
-                <ul>
+                <ul class="pylodelitlist">
                   <li>
                     <span>
                       <a href="https://www.ica.org/standards/RiC/ontology#Instantiation">rico:Instantiation</a>
@@ -1247,6 +1482,27 @@ td {
                     </span>
                   </li>
                 </ul>
+              </td>
+            </tr>
+          </table>
+        </div>
+        <div class="property entity" id="Location">
+          <h3>Location
+            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>http://www.w3.org/ns/prov#Location</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#isDefinedBy" title="The definition of the subject resource. Defined in The RDF Schema vocabulary (RDFS)">Is Defined By</a>
+              </th>
+              <td>
+                <a href="http://www.w3.org/ns/prov-o#">W3C PROVenance Interchange Ontology (PROV-O)</a>
               </td>
             </tr>
           </table>
@@ -1275,24 +1531,44 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
               </th>
               <td>
-                <span>
-                  <a href="#hasOrHadSupervisor">Has or had supervisor</a>
-                  <sup class="sup-op" title="OWL Object Property">op</sup>
-                </span>
+                <ul class="pylodelitlist">
+                  <li>
+                    <span>
+                      <a href="#hasGenerated">Has generated</a>
+                      <sup class="sup-op" title="OWL Object Property">op</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#hasOrHadSupervisor">Has or had supervisor</a>
+                      <sup class="sup-op" title="OWL Object Property">op</sup>
+                    </span>
+                  </li>
+                </ul>
               </td>
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
               </th>
               <td>
-                <span>
-                  <a href="#isOrWasSupervisorOf">Is or was supervisor of</a>
-                  <sup class="sup-op" title="OWL Object Property">op</sup>
-                </span>
+                <ul class="pylodelitlist">
+                  <li>
+                    <span>
+                      <a href="#generatedBy">Generated by</a>
+                      <sup class="sup-op" title="OWL Object Property">op</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#isOrWasSupervisorOf">Is or was supervisor of</a>
+                      <sup class="sup-op" title="OWL Object Property">op</sup>
+                    </span>
+                  </li>
+                </ul>
               </td>
             </tr>
           </table>
@@ -1321,10 +1597,10 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
               </th>
               <td>
-                <ul>
+                <ul class="pylodelitlist">
                   <li>
                     <span>
                       <a href="#hasRevisioned">Has revised</a>
@@ -1342,10 +1618,10 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
               </th>
               <td>
-                <ul>
+                <ul class="pylodelitlist">
                   <li>
                     <span>
                       <a href="#hasOrHadSupervisor">Has or had supervisor</a>
@@ -1363,23 +1639,13 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/superClassOf" title="Inverse of RDFS' subClassOf. Defined in Ontology Documentation Profile">Super Class Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/superClassOf" title="Inverse of RDFS' subClassOf. Defined in Ontology Documentation Profile">Super Class Of</a>
               </th>
               <td>
-                <ul>
-                  <li>
-                    <span>
-                      <a href="#SoftwareStack">Software Stack</a>
-                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="https://www.ica.org/standards/RiC/ontology#Mechanism">rico:Mechanism</a>
-                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                    </span>
-                  </li>
-                </ul>
+                <span>
+                  <a href="https://www.ica.org/standards/RiC/ontology#Mechanism">rico:Mechanism</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
               </td>
             </tr>
           </table>
@@ -1408,10 +1674,10 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/superClassOf" title="Inverse of RDFS' subClassOf. Defined in Ontology Documentation Profile">Super Class Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/superClassOf" title="Inverse of RDFS' subClassOf. Defined in Ontology Documentation Profile">Super Class Of</a>
               </th>
               <td>
-                <ul>
+                <ul class="pylodelitlist">
                   <li>
                     <span>
                       <a href="#Exception">Exception</a>
@@ -1426,7 +1692,7 @@ td {
                   </li>
                   <li>
                     <span>
-                      <a href="#Technicalmetadata">Technical metadata</a>
+                      <a href="#TechnicalMetadata">Technical metadata</a>
                       <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                     </span>
                   </li>
@@ -1494,7 +1760,7 @@ td {
                 <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
               </th>
               <td>
-                <ul>
+                <ul class="pylodelitlist">
                   <li>
                     <span>
                       <a href="http://www.w3.org/ns/prov#Entity">Entity</a>
@@ -1512,10 +1778,10 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
               </th>
               <td>
-                <ul>
+                <ul class="pylodelitlist">
                   <li>
                     <span>
                       <a href="#hasFileClusterPosition">Has file cluster position</a>
@@ -1551,10 +1817,10 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
               </th>
               <td>
-                <ul>
+                <ul class="pylodelitlist">
                   <li>
                     <span>
                       <a href="#hasSameHashCodeAs">Has same hash code as</a>
@@ -1608,7 +1874,7 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
               </th>
               <td>
                 <span>
@@ -1619,7 +1885,7 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
               </th>
               <td>
                 <span>
@@ -1630,10 +1896,10 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/superClassOf" title="Inverse of RDFS' subClassOf. Defined in Ontology Documentation Profile">Super Class Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/superClassOf" title="Inverse of RDFS' subClassOf. Defined in Ontology Documentation Profile">Super Class Of</a>
               </th>
               <td>
-                <ul>
+                <ul class="pylodelitlist">
                   <li>
                     <span>
                       <a href="#Algorithm">Algorithm</a>
@@ -1648,7 +1914,13 @@ td {
                   </li>
                   <li>
                     <span>
-                      <a href="#Softwarecomponent">Software component</a>
+                      <a href="#SoftwareComponent">Software component</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#SoftwareStack">Software Stack</a>
                       <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                     </span>
                   </li>
@@ -1699,7 +1971,7 @@ td {
                 <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
               </th>
               <td>
-                <ul>
+                <ul class="pylodelitlist">
                   <li>
                     <span>
                       <a href="http://www.w3.org/ns/prov#Entity">Entity</a>
@@ -1717,7 +1989,7 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
               </th>
               <td>
                 <span>
@@ -1741,7 +2013,7 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
               </th>
               <td>
                 <span>
@@ -1752,13 +2024,13 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/superClassOf" title="Inverse of RDFS' subClassOf. Defined in Ontology Documentation Profile">Super Class Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/superClassOf" title="Inverse of RDFS' subClassOf. Defined in Ontology Documentation Profile">Super Class Of</a>
               </th>
               <td>
-                <ul>
+                <ul class="pylodelitlist">
                   <li>
                     <span>
-                      <a href="#Fileclusterposition">File cluster position</a>
+                      <a href="#FileClusterPosition">File cluster position</a>
                       <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                     </span>
                   </li>
@@ -1833,10 +2105,10 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/superClassOf" title="Inverse of RDFS' subClassOf. Defined in Ontology Documentation Profile">Super Class Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/superClassOf" title="Inverse of RDFS' subClassOf. Defined in Ontology Documentation Profile">Super Class Of</a>
               </th>
               <td>
-                <ul>
+                <ul class="pylodelitlist">
                   <li>
                     <span>
                       <a href="#TechnicalDescriptionType">Technical Description Type</a>
@@ -1857,7 +2129,124 @@ td {
       </div>
       <div class="section" id="objectproperties">
         <h2>Object Properties</h2>
-        <div class="property entity" id="Generatedby">
+        <h3 id="object-property-hierarchy">Object Property Hierarchy</h3>
+        <div class="hierarchy">
+          <ul class="hierarchy">
+            <li>
+              <a href="#atLocation">At Location</a>
+            </li>
+            <li>
+              <a href="#hasOrHadSupervisor">Has or had supervisor</a>
+            </li>
+            <li>
+              <a href="#isOrWasSupervisorOf">Is or was supervisor of</a>
+            </li>
+            <li>
+              <a href="#isRelatedTo">Is Related To</a>
+              <ul class="hierarchy">
+                <li>
+                  <a href="#generatedBy">Generated by</a>
+                </li>
+                <li>
+                  <a href="#hasFileClusterPosition">Has file cluster position</a>
+                </li>
+                <li>
+                  <a href="#hasGenerated">Has generated</a>
+                </li>
+                <li>
+                  <a href="#hasHashCode">Has hash code</a>
+                </li>
+                <li>
+                  <a href="#hasOrHadPart">Has Or Had Part</a>
+                  <ul class="hierarchy">
+                    <li>
+                      <a href="#hasSoftwareComponent">Has Software Component</a>
+                    </li>
+                    <li>
+                      <a href="#hasStackElement">Has stack element</a>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="#hasOrHadType">Has Or Had Type</a>
+                  <ul class="hierarchy">
+                    <li>
+                      <a href="#hasTechnicalDescriptionType">Has Technical Description Type</a>
+                    </li>
+                    <li>
+                      <a href="#hasTechnicalMetadataType">Has technical metadata type</a>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="#hasRevisioned">Has revised</a>
+                </li>
+                <li>
+                  <a href="#hasStorageLocation">Has Storage Location</a>
+                </li>
+                <li>
+                  <a href="#hasTechnicalDescription">Has technical description</a>
+                </li>
+                <li>
+                  <a href="#hasTechnicalMetadata">Has Technical Metadata</a>
+                </li>
+                <li>
+                  <a href="#isFileClusterPositionOf">Is file cluster position of</a>
+                </li>
+                <li>
+                  <a href="#isHashCodeOf">Is Hash Code Of</a>
+                </li>
+                <li>
+                  <a href="#isInstantiationAssociatedWithInstantiation">Is Instantiation Associated With Instantiation</a>
+                  <ul class="hierarchy">
+                    <li>
+                      <a href="#hasSameHashCodeAs">Has same hash code as</a>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="#isOrWasPartOf">Is Or Was Part Of</a>
+                  <ul class="hierarchy">
+                    <li>
+                      <a href="#isSoftwareComponentOf">Is software component of</a>
+                    </li>
+                    <li>
+                      <a href="#isStackElementOf">Is stack element of</a>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="#isOrWasTypeOf">Is Or Was Type Of</a>
+                  <ul class="hierarchy">
+                    <li>
+                      <a href="#isTechnicalDescriptionTypeOf">Is Technical Description Type Of</a>
+                    </li>
+                    <li>
+                      <a href="#isTechnicalMetadataTypeOf">Is Technical Metadata Type Of</a>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="#isStorageLocationOf">is Storage Location Of</a>
+                </li>
+                <li>
+                  <a href="#isTechnicalDescriptionOf">Is Technical Description Of</a>
+                </li>
+                <li>
+                  <a href="#isTechnicalMetadataOf">is Technical Metadata Of</a>
+                </li>
+                <li>
+                  <a href="#revisedBy">Revised by</a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a href="#medium">Medium</a>
+            </li>
+          </ul>
+        </div>
+        <h3 id="object-property-definitions">Object Property Definitions</h3>
+        <div class="property entity" id="generatedBy">
           <h3>Generated by
             <sup class="sup-op" title="OWL Object Property">op</sup>
           </h3>
@@ -1872,7 +2261,7 @@ td {
               <th>
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
-              <td><p>Indicates that a resource was created, produced, or brought into existence by a specific Agent or Activity. This property establishes a creation relationship between any resource and the agent or activity responsible for its generation, whether through automated processes, human intervention, or hybrid approaches.</p></td>
+              <td><p>Links a resource (such as a technical metadata value, a digest, a technical description or an exception) to the Activity that generated it. The agents involved are linked to the activity: the mechanism that performed it and the person who supervised it.</p></td>
             </tr>
             <tr>
               <th>
@@ -1902,13 +2291,19 @@ td {
               </th>
               <td>
                 <span>
-                  <a href="https://www.ica.org/standards/RiC/ontology#Agent">rico:Agent</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-                <span class="cardinality">or</span>
-                <span>
                   <a href="https://www.ica.org/standards/RiC/ontology#Activity">rico:Activity</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2002/07/owl#inverseOf" title="The property that determines that two given properties are inverse. Defined in None">Inverse Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="#hasGenerated">Has generated</a>
+                  <sup class="sup-op" title="OWL Object Property">op</sup>
                 </span>
               </td>
             </tr>
@@ -1959,14 +2354,25 @@ td {
               </th>
               <td>
                 <span>
-                  <a href="#Fileclusterposition">File cluster position</a>
+                  <a href="#FileClusterPosition">File cluster position</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2002/07/owl#inverseOf" title="The property that determines that two given properties are inverse. Defined in None">Inverse Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="#isFileClusterPositionOf">Is file cluster position of</a>
+                  <sup class="sup-op" title="OWL Object Property">op</sup>
                 </span>
               </td>
             </tr>
           </table>
         </div>
-        <div class="property entity" id="Hasgenerated">
+        <div class="property entity" id="hasGenerated">
           <h3>Has generated
             <sup class="sup-op" title="OWL Object Property">op</sup>
           </h3>
@@ -1981,7 +2387,7 @@ td {
               <th>
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
-              <td><p>Indicates that an Agent or Activity has created, produced, or brought into existence a specific resource. This property represents the inverse relationship of 'generatedBy', allowing navigation from agents and activities to their generated outputs.</p></td>
+              <td><p>Links an Activity to a resource it generated. Inverse of 'generatedBy'.</p></td>
             </tr>
             <tr>
               <th>
@@ -2001,11 +2407,6 @@ td {
               <td>
                 <span>
                   <a href="https://www.ica.org/standards/RiC/ontology#Activity">rico:Activity</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-                <span class="cardinality">or</span>
-                <span>
-                  <a href="https://www.ica.org/standards/RiC/ontology#Agent">rico:Agent</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
@@ -2073,6 +2474,17 @@ td {
                 </span>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2002/07/owl#inverseOf" title="The property that determines that two given properties are inverse. Defined in None">Inverse Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="#isHashCodeOf">Is Hash Code Of</a>
+                  <sup class="sup-op" title="OWL Object Property">op</sup>
+                </span>
+              </td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="hasOrHadSupervisor">
@@ -2119,6 +2531,17 @@ td {
                 <span>
                   <a href="https://www.ica.org/standards/RiC/ontology#Agent">rico:Agent</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2002/07/owl#inverseOf" title="The property that determines that two given properties are inverse. Defined in None">Inverse Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="#isOrWasSupervisorOf">Is or was supervisor of</a>
+                  <sup class="sup-op" title="OWL Object Property">op</sup>
                 </span>
               </td>
             </tr>
@@ -2171,6 +2594,17 @@ td {
                 <span>
                   <a href="#TechnicalDescription">Technical Description</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2002/07/owl#inverseOf" title="The property that determines that two given properties are inverse. Defined in None">Inverse Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="#revisedBy">Revised by</a>
+                  <sup class="sup-op" title="OWL Object Property">op</sup>
                 </span>
               </td>
             </tr>
@@ -2273,8 +2707,19 @@ td {
               </th>
               <td>
                 <span>
-                  <a href="#Softwarecomponent">Software component</a>
+                  <a href="#SoftwareComponent">Software component</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2002/07/owl#inverseOf" title="The property that determines that two given properties are inverse. Defined in None">Inverse Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="#isSoftwareComponentOf">Is software component of</a>
+                  <sup class="sup-op" title="OWL Object Property">op</sup>
                 </span>
               </td>
             </tr>
@@ -2330,6 +2775,17 @@ td {
                 </span>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2002/07/owl#inverseOf" title="The property that determines that two given properties are inverse. Defined in None">Inverse Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="#isStackElementOf">Is stack element of</a>
+                  <sup class="sup-op" title="OWL Object Property">op</sup>
+                </span>
+              </td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="hasStorageLocation">
@@ -2379,6 +2835,17 @@ td {
                 <span>
                   <a href="http://www.loc.gov/premis/rdf/v3/StorageLocation">premis:StorageLocation</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2002/07/owl#inverseOf" title="The property that determines that two given properties are inverse. Defined in None">Inverse Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="#isStorageLocationOf">is Storage Location Of</a>
+                  <sup class="sup-op" title="OWL Object Property">op</sup>
                 </span>
               </td>
             </tr>
@@ -2434,6 +2901,17 @@ td {
                 </span>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2002/07/owl#inverseOf" title="The property that determines that two given properties are inverse. Defined in None">Inverse Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="#isTechnicalDescriptionOf">Is Technical Description Of</a>
+                  <sup class="sup-op" title="OWL Object Property">op</sup>
+                </span>
+              </td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="hasTechnicalDescriptionType">
@@ -2486,6 +2964,17 @@ td {
                 </span>
               </td>
             </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2002/07/owl#inverseOf" title="The property that determines that two given properties are inverse. Defined in None">Inverse Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="#isTechnicalDescriptionTypeOf">Is Technical Description Type Of</a>
+                  <sup class="sup-op" title="OWL Object Property">op</sup>
+                </span>
+              </td>
+            </tr>
           </table>
         </div>
         <div class="property entity" id="hasTechnicalMetadata">
@@ -2533,8 +3022,19 @@ td {
               </th>
               <td>
                 <span>
-                  <a href="#Technicalmetadata">Technical metadata</a>
+                  <a href="#TechnicalMetadata">Technical metadata</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2002/07/owl#inverseOf" title="The property that determines that two given properties are inverse. Defined in None">Inverse Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="#isTechnicalMetadataOf">is Technical Metadata Of</a>
+                  <sup class="sup-op" title="OWL Object Property">op</sup>
                 </span>
               </td>
             </tr>
@@ -2574,7 +3074,7 @@ td {
               </th>
               <td>
                 <span>
-                  <a href="#Technicalmetadata">Technical metadata</a>
+                  <a href="#TechnicalMetadata">Technical metadata</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
@@ -2587,6 +3087,17 @@ td {
                 <span>
                   <a href="#TechnicalMetadataType">Technical Metadata Type</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2002/07/owl#inverseOf" title="The property that determines that two given properties are inverse. Defined in None">Inverse Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="#isTechnicalMetadataTypeOf">Is Technical Metadata Type Of</a>
+                  <sup class="sup-op" title="OWL Object Property">op</sup>
                 </span>
               </td>
             </tr>
@@ -2626,7 +3137,7 @@ td {
               </th>
               <td>
                 <span>
-                  <a href="#Fileclusterposition">File cluster position</a>
+                  <a href="#FileClusterPosition">File cluster position</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
@@ -2779,7 +3290,7 @@ td {
               </th>
               <td>
                 <span>
-                  <a href="#Softwarecomponent">Software component</a>
+                  <a href="#SoftwareComponent">Software component</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
@@ -3039,7 +3550,7 @@ td {
               </th>
               <td>
                 <span>
-                  <a href="#Technicalmetadata">Technical metadata</a>
+                  <a href="#TechnicalMetadata">Technical metadata</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
@@ -3102,7 +3613,7 @@ td {
               </th>
               <td>
                 <span>
-                  <a href="#Technicalmetadata">Technical metadata</a>
+                  <a href="#TechnicalMetadata">Technical metadata</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
@@ -3162,7 +3673,7 @@ td {
           </table>
         </div>
         <div class="property entity" id="medium">
-          <h3>medium
+          <h3>Medium
             <sup class="sup-op" title="OWL Object Property">op</sup>
           </h3>
           <table>
@@ -3183,7 +3694,7 @@ td {
           </table>
         </div>
         <div class="property entity" id="atLocation">
-          <h3>at location
+          <h3>At Location
             <sup class="sup-op" title="OWL Object Property">op</sup>
           </h3>
           <table>
@@ -3204,7 +3715,7 @@ td {
           </table>
         </div>
         <div class="property entity" id="hasOrHadPart">
-          <h3>has or had part
+          <h3>Has Or Had Part
             <sup class="sup-op" title="OWL Object Property">op</sup>
           </h3>
           <table>
@@ -3227,10 +3738,10 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/superPropertyOf" title="Inverse of RDFS' subPropertyOf. Defined in Ontology Documentation Profile">Super Property Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/superPropertyOf" title="Inverse of RDFS' subPropertyOf. Defined in Ontology Documentation Profile">Super Property Of</a>
               </th>
               <td>
-                <ul>
+                <ul class="pylodelitlist">
                   <li>
                     <span>
                       <a href="#hasSoftwareComponent">Has Software Component</a>
@@ -3249,7 +3760,7 @@ td {
           </table>
         </div>
         <div class="property entity" id="hasOrHadType">
-          <h3>has or had type
+          <h3>Has Or Had Type
             <sup class="sup-op" title="OWL Object Property">op</sup>
           </h3>
           <table>
@@ -3272,10 +3783,10 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/superPropertyOf" title="Inverse of RDFS' subPropertyOf. Defined in Ontology Documentation Profile">Super Property Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/superPropertyOf" title="Inverse of RDFS' subPropertyOf. Defined in Ontology Documentation Profile">Super Property Of</a>
               </th>
               <td>
-                <ul>
+                <ul class="pylodelitlist">
                   <li>
                     <span>
                       <a href="#hasTechnicalDescriptionType">Has Technical Description Type</a>
@@ -3294,7 +3805,7 @@ td {
           </table>
         </div>
         <div class="property entity" id="isInstantiationAssociatedWithInstantiation">
-          <h3>is instantiation associated with instantiation
+          <h3>Is Instantiation Associated With Instantiation
             <sup class="sup-op" title="OWL Object Property">op</sup>
           </h3>
           <table>
@@ -3317,7 +3828,7 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/superPropertyOf" title="Inverse of RDFS' subPropertyOf. Defined in Ontology Documentation Profile">Super Property Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/superPropertyOf" title="Inverse of RDFS' subPropertyOf. Defined in Ontology Documentation Profile">Super Property Of</a>
               </th>
               <td>
                 <span>
@@ -3329,7 +3840,7 @@ td {
           </table>
         </div>
         <div class="property entity" id="isOrWasPartOf">
-          <h3>is or was part of
+          <h3>Is Or Was Part Of
             <sup class="sup-op" title="OWL Object Property">op</sup>
           </h3>
           <table>
@@ -3352,10 +3863,10 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/superPropertyOf" title="Inverse of RDFS' subPropertyOf. Defined in Ontology Documentation Profile">Super Property Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/superPropertyOf" title="Inverse of RDFS' subPropertyOf. Defined in Ontology Documentation Profile">Super Property Of</a>
               </th>
               <td>
-                <ul>
+                <ul class="pylodelitlist">
                   <li>
                     <span>
                       <a href="#isSoftwareComponentOf">Is software component of</a>
@@ -3374,7 +3885,7 @@ td {
           </table>
         </div>
         <div class="property entity" id="isOrWasTypeOf">
-          <h3>is or was type of
+          <h3>Is Or Was Type Of
             <sup class="sup-op" title="OWL Object Property">op</sup>
           </h3>
           <table>
@@ -3397,10 +3908,10 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/superPropertyOf" title="Inverse of RDFS' subPropertyOf. Defined in Ontology Documentation Profile">Super Property Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/superPropertyOf" title="Inverse of RDFS' subPropertyOf. Defined in Ontology Documentation Profile">Super Property Of</a>
               </th>
               <td>
-                <ul>
+                <ul class="pylodelitlist">
                   <li>
                     <span>
                       <a href="#isTechnicalDescriptionTypeOf">Is Technical Description Type Of</a>
@@ -3419,7 +3930,7 @@ td {
           </table>
         </div>
         <div class="property entity" id="isRelatedTo">
-          <h3>is related to
+          <h3>Is Related To
             <sup class="sup-op" title="OWL Object Property">op</sup>
           </h3>
           <table>
@@ -3431,13 +3942,13 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/superPropertyOf" title="Inverse of RDFS' subPropertyOf. Defined in Ontology Documentation Profile">Super Property Of</a>
+                <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/superPropertyOf" title="Inverse of RDFS' subPropertyOf. Defined in Ontology Documentation Profile">Super Property Of</a>
               </th>
               <td>
-                <ul>
+                <ul class="pylodelitlist">
                   <li>
                     <span>
-                      <a href="#Generatedby">Generated by</a>
+                      <a href="#generatedBy">Generated by</a>
                       <sup class="sup-op" title="OWL Object Property">op</sup>
                     </span>
                   </li>
@@ -3449,7 +3960,7 @@ td {
                   </li>
                   <li>
                     <span>
-                      <a href="#Hasgenerated">Has generated</a>
+                      <a href="#hasGenerated">Has generated</a>
                       <sup class="sup-op" title="OWL Object Property">op</sup>
                     </span>
                   </li>
@@ -3618,7 +4129,7 @@ td {
               </th>
               <td>
                 <span>
-                  <a href="#Fileclusterposition">File cluster position</a>
+                  <a href="#FileClusterPosition">File cluster position</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
@@ -3785,65 +4296,6 @@ td {
             </tr>
           </table>
         </div>
-        <div class="property entity" id="startSector">
-          <h3>Start sector
-            <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
-          </h3>
-          <table>
-            <tr>
-              <th>IRI</th>
-              <td>
-                <code>http://w3id.org/bodi#startSector</code>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
-              </th>
-              <td><p>The number of the first sector of the storage medium occupied by a contiguous allocation of a file's data. A fragmented file has one File Cluster Position for each contiguous run of sectors.</p></td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#domain" title="A domain of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Domain</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#Fileclusterposition">File cluster position</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#range" title="A range of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Range</a>
-              </th>
-              <td>
-                <a href="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">xsd:nonNegativeInteger</a>
-              </td>
-            </tr>
-          </table>
-        </div>
-        <div class="property entity" id="version">
-          <h3>version
-            <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
-          </h3>
-          <table>
-            <tr>
-              <th>IRI</th>
-              <td>
-                <code>http://www.loc.gov/premis/rdf/v3/version</code>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#isDefinedBy" title="The definition of the subject resource. Defined in The RDF Schema vocabulary (RDFS)">Is Defined By</a>
-              </th>
-              <td>
-                <a href="http://www.loc.gov/premis/rdf/v3/">premis:</a>
-              </td>
-            </tr>
-          </table>
-        </div>
         <div class="property entity" id="redactedInformation">
           <h3>Redacted information
             <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
@@ -3867,7 +4319,7 @@ td {
               </th>
               <td>
                 <span>
-                  <a href="http://www.w3.org/2002/07/owl#topDataProperty">topDataProperty</a>
+                  <a href="http://www.w3.org/2002/07/owl#topDataProperty">top data property</a>
                   <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
                 </span>
               </td>
@@ -3893,11 +4345,70 @@ td {
             </tr>
           </table>
         </div>
+        <div class="property entity" id="startSector">
+          <h3>Start sector
+            <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>http://w3id.org/bodi#startSector</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
+              </th>
+              <td><p>The number of the first sector of the storage medium occupied by a contiguous allocation of a file's data. A fragmented file has one File Cluster Position for each contiguous run of sectors.</p></td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#domain" title="A domain of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Domain</a>
+              </th>
+              <td>
+                <span>
+                  <a href="#FileClusterPosition">File cluster position</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#range" title="A range of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Range</a>
+              </th>
+              <td>
+                <a href="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">xsd:nonNegativeInteger</a>
+              </td>
+            </tr>
+          </table>
+        </div>
+        <div class="property entity" id="version">
+          <h3>Version
+            <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>http://www.loc.gov/premis/rdf/v3/version</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#isDefinedBy" title="The definition of the subject resource. Defined in The RDF Schema vocabulary (RDFS)">Is Defined By</a>
+              </th>
+              <td>
+                <a href="http://www.loc.gov/premis/rdf/v3/">premis:</a>
+              </td>
+            </tr>
+          </table>
+        </div>
       </div>
       <div class="section" id="annotationproperties">
         <h2>Annotation Properties</h2>
         <div class="property entity" id="created">
-          <h3>created
+          <h3>Created
             <sup class="sup-ap" title="OWL Annotation Property">ap</sup>
           </h3>
           <table>
@@ -3910,7 +4421,7 @@ td {
           </table>
         </div>
         <div class="property entity" id="license">
-          <h3>license
+          <h3>License
             <sup class="sup-ap" title="OWL Annotation Property">ap</sup>
           </h3>
           <table>
@@ -3942,7 +4453,7 @@ td {
           </table>
         </div>
         <div class="property entity" id="versionIRI">
-          <h3>version iri
+          <h3>Version Iri
             <sup class="sup-ap" title="OWL Annotation Property">ap</sup>
           </h3>
           <table>
@@ -4045,9 +4556,9 @@ td {
           <span id="y">y</span>
           <span>LODE</span>
         </a>
-        <a href="https://github.com/rdflib/pyLODE/release/3.2.1" id="version">3.2.1</a>
+        <a href="https://github.com/rdflib/pyLODE/release/3.6.1" id="version">3.6.1</a>
         <span> with the </span>
-        <a href="https://w3id.org/profile/ontpub" id="profile">OntPub</a>
+        <a href="https://linked.data.gov.au/def/ontpub" id="profile">OntPub</a>
         <span>profile</span>
       </p>
     </div>
@@ -4063,95 +4574,101 @@ td {
           <h4>
             <a href="#classes">Classes</a>
           </h4>
+          <h5>
+            <a href="#class-hierarchy" style="margin-left:10px;">Class Hierarchy</a>
+          </h5>
+          <h5>
+            <a href="#class-definitions" style="margin-left:10px;">Class Definitions</a>
+          </h5>
           <ul class="second">
-            <li>
-              <a href="#Algorithm">Algorithm</a>
-            </li>
-            <li>
-              <a href="#Exception">Exception</a>
-            </li>
-            <li>
-              <a href="#Fileclusterposition">File cluster position</a>
-            </li>
-            <li>
-              <a href="#Software">Software</a>
-            </li>
-            <li>
-              <a href="#Softwarecomponent">Software component</a>
-            </li>
-            <li>
-              <a href="#SoftwareStack">Software Stack</a>
-            </li>
-            <li>
-              <a href="#TechnicalDescription">Technical Description</a>
-            </li>
-            <li>
-              <a href="#TechnicalDescriptionType">Technical Description Type</a>
-            </li>
-            <li>
-              <a href="#Technicalmetadata">Technical metadata</a>
-            </li>
-            <li>
-              <a href="#TechnicalMetadataType">Technical Metadata Type</a>
-            </li>
-            <li>
-              <a href="#TechnicalMetadataTypeSet">Technical Metadata Type Set</a>
-            </li>
-            <li>
-              <a href="#Fixity">Fixity</a>
-            </li>
-            <li>
-              <a href="#SoftwareAgent">Software Agent</a>
-            </li>
-            <li>
-              <a href="#StorageLocation">Storage Location</a>
-            </li>
-            <li>
-              <a href="#F1_Work">F1_Work</a>
-            </li>
-            <li>
-              <a href="#StorageMedium">Storage Medium</a>
-            </li>
-            <li>
-              <a href="#Location">Location</a>
-            </li>
-            <li>
-              <a href="#Entity">Entity</a>
-            </li>
-            <li>
+            <li style="margin-left:10px;">
               <a href="#Activity">Activity</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
               <a href="#Agent">Agent</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
+              <a href="#Algorithm">Algorithm</a>
+            </li>
+            <li style="margin-left:10px;">
               <a href="#Concept">Concept</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
+              <a href="#Entity">Entity</a>
+            </li>
+            <li style="margin-left:10px;">
+              <a href="#Exception">Exception</a>
+            </li>
+            <li style="margin-left:10px;">
               <a href="#Extent">Extent</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
+              <a href="#F1_Work">F1_Work</a>
+            </li>
+            <li style="margin-left:10px;">
+              <a href="#FileClusterPosition">File cluster position</a>
+            </li>
+            <li style="margin-left:10px;">
+              <a href="#Fixity">Fixity</a>
+            </li>
+            <li style="margin-left:10px;">
               <a href="#Group">Group</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
               <a href="#Instantiation">Instantiation</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
+              <a href="#Location">Location</a>
+            </li>
+            <li style="margin-left:10px;">
               <a href="#Mechanism">Mechanism</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
               <a href="#Person">Person</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
               <a href="#Position">Position</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
               <a href="#RecordResource">Record Resource</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
+              <a href="#Software">Software</a>
+            </li>
+            <li style="margin-left:10px;">
+              <a href="#SoftwareAgent">Software Agent</a>
+            </li>
+            <li style="margin-left:10px;">
+              <a href="#SoftwareComponent">Software component</a>
+            </li>
+            <li style="margin-left:10px;">
+              <a href="#SoftwareStack">Software Stack</a>
+            </li>
+            <li style="margin-left:10px;">
+              <a href="#StorageLocation">Storage Location</a>
+            </li>
+            <li style="margin-left:10px;">
+              <a href="#StorageMedium">Storage Medium</a>
+            </li>
+            <li style="margin-left:10px;">
+              <a href="#TechnicalDescription">Technical Description</a>
+            </li>
+            <li style="margin-left:10px;">
+              <a href="#TechnicalDescriptionType">Technical Description Type</a>
+            </li>
+            <li style="margin-left:10px;">
+              <a href="#TechnicalMetadata">Technical metadata</a>
+            </li>
+            <li style="margin-left:10px;">
+              <a href="#TechnicalMetadataType">Technical Metadata Type</a>
+            </li>
+            <li style="margin-left:10px;">
+              <a href="#TechnicalMetadataTypeSet">Technical Metadata Type Set</a>
+            </li>
+            <li style="margin-left:10px;">
               <a href="#Thing">Thing</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
               <a href="#Type">Type</a>
             </li>
           </ul>
@@ -4160,105 +4677,111 @@ td {
           <h4>
             <a href="#objectproperties">Object Properties</a>
           </h4>
+          <h5>
+            <a href="#object-property-hierarchy" style="margin-left:10px;">Object Property Hierarchy</a>
+          </h5>
+          <h5>
+            <a href="#object-property-definitions" style="margin-left:10px;">Object Property Definitions</a>
+          </h5>
           <ul class="second">
-            <li>
-              <a href="#Generatedby">Generated by</a>
+            <li style="margin-left:10px;">
+              <a href="#atLocation">At Location</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
+              <a href="#generatedBy">Generated by</a>
+            </li>
+            <li style="margin-left:10px;">
               <a href="#hasFileClusterPosition">Has file cluster position</a>
             </li>
-            <li>
-              <a href="#Hasgenerated">Has generated</a>
+            <li style="margin-left:10px;">
+              <a href="#hasGenerated">Has generated</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
               <a href="#hasHashCode">Has hash code</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
+              <a href="#hasOrHadPart">Has Or Had Part</a>
+            </li>
+            <li style="margin-left:10px;">
               <a href="#hasOrHadSupervisor">Has or had supervisor</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
+              <a href="#hasOrHadType">Has Or Had Type</a>
+            </li>
+            <li style="margin-left:10px;">
               <a href="#hasRevisioned">Has revised</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
               <a href="#hasSameHashCodeAs">Has same hash code as</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
               <a href="#hasSoftwareComponent">Has Software Component</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
               <a href="#hasStackElement">Has stack element</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
               <a href="#hasStorageLocation">Has Storage Location</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
               <a href="#hasTechnicalDescription">Has technical description</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
               <a href="#hasTechnicalDescriptionType">Has Technical Description Type</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
               <a href="#hasTechnicalMetadata">Has Technical Metadata</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
               <a href="#hasTechnicalMetadataType">Has technical metadata type</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
               <a href="#isFileClusterPositionOf">Is file cluster position of</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
               <a href="#isHashCodeOf">Is Hash Code Of</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
+              <a href="#isInstantiationAssociatedWithInstantiation">Is Instantiation Associated With Instantiation</a>
+            </li>
+            <li style="margin-left:10px;">
+              <a href="#isOrWasPartOf">Is Or Was Part Of</a>
+            </li>
+            <li style="margin-left:10px;">
               <a href="#isOrWasSupervisorOf">Is or was supervisor of</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
+              <a href="#isOrWasTypeOf">Is Or Was Type Of</a>
+            </li>
+            <li style="margin-left:10px;">
+              <a href="#isRelatedTo">Is Related To</a>
+            </li>
+            <li style="margin-left:10px;">
               <a href="#isSoftwareComponentOf">Is software component of</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
               <a href="#isStackElementOf">Is stack element of</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
               <a href="#isStorageLocationOf">is Storage Location Of</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
               <a href="#isTechnicalDescriptionOf">Is Technical Description Of</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
               <a href="#isTechnicalDescriptionTypeOf">Is Technical Description Type Of</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
               <a href="#isTechnicalMetadataOf">is Technical Metadata Of</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
               <a href="#isTechnicalMetadataTypeOf">Is Technical Metadata Type Of</a>
             </li>
-            <li>
+            <li style="margin-left:10px;">
+              <a href="#medium">Medium</a>
+            </li>
+            <li style="margin-left:10px;">
               <a href="#revisedBy">Revised by</a>
-            </li>
-            <li>
-              <a href="#medium">medium</a>
-            </li>
-            <li>
-              <a href="#atLocation">at location</a>
-            </li>
-            <li>
-              <a href="#hasOrHadPart">has or had part</a>
-            </li>
-            <li>
-              <a href="#hasOrHadType">has or had type</a>
-            </li>
-            <li>
-              <a href="#isInstantiationAssociatedWithInstantiation">is instantiation associated with instantiation</a>
-            </li>
-            <li>
-              <a href="#isOrWasPartOf">is or was part of</a>
-            </li>
-            <li>
-              <a href="#isOrWasTypeOf">is or was type of</a>
-            </li>
-            <li>
-              <a href="#isRelatedTo">is related to</a>
             </li>
           </ul>
         </li>
@@ -4286,13 +4809,13 @@ td {
               <a href="#hierarchyDepth">Hierarchy depth</a>
             </li>
             <li>
+              <a href="#redactedInformation">Redacted information</a>
+            </li>
+            <li>
               <a href="#startSector">Start sector</a>
             </li>
             <li>
-              <a href="#version">version</a>
-            </li>
-            <li>
-              <a href="#redactedInformation">Redacted information</a>
+              <a href="#version">Version</a>
             </li>
           </ul>
         </li>
@@ -4302,16 +4825,16 @@ td {
           </h4>
           <ul class="second">
             <li>
-              <a href="#created">created</a>
-            </li>
-            <li>
-              <a href="#license">license</a>
-            </li>
-            <li>
               <a href="#Samecontentcount">Same content count</a>
             </li>
             <li>
-              <a href="#versionIRI">version iri</a>
+              <a href="#created">Created</a>
+            </li>
+            <li>
+              <a href="#license">License</a>
+            </li>
+            <li>
+              <a href="#versionIRI">Version Iri</a>
             </li>
           </ul>
         </li>
