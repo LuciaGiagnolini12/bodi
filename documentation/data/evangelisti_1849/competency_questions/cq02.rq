@@ -1,0 +1,14 @@
+# CQ2. For which files do different extraction activities report different values for the same, or curatorially aligned, metadata types?
+PREFIX rico: <https://www.ica.org/standards/RiC/ontology#>
+PREFIX bodi: <http://w3id.org/bodi#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX premis: <http://www.loc.gov/premis/rdf/v3/>
+SELECT ?inst ?t1l ?v1 ?t2l ?v2 WHERE { ?inst bodi:hasTechnicalMetadata ?a , ?b .
+ ?a bodi:hasTechnicalMetadataType ?t1 ; rdf:value ?v1 ; bodi:generatedBy ?a1 .
+ ?b bodi:hasTechnicalMetadataType ?t2 ; rdf:value ?v2 ; bodi:generatedBy ?a2 .
+ FILTER(?t1 = ?t2 || EXISTS { ?t1 skos:exactMatch|^skos:exactMatch|owl:sameAs|^owl:sameAs ?t2 })
+ ?t1 rdfs:label ?t1l . ?t2 rdfs:label ?t2l . FILTER(?a1 != ?a2 && STR(?v1) < STR(?v2)) }

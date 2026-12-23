@@ -1,0 +1,10 @@
+# CQ9. Which records belong to a record set, at which depth do their instantiations sit in the original tree, and which works do they relate to?
+PREFIX rico: <https://www.ica.org/standards/RiC/ontology#>
+PREFIX bodi: <http://w3id.org/bodi#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX premis: <http://www.loc.gov/premis/rdf/v3/>
+SELECT ?r ?depth ?work WHERE { <http://ficlit.unibo.it/ArchivioEvangelisti/RS1_RS1_RS4_RS1> rico:includesOrIncluded ?r . ?r rico:hasOrHadInstantiation/bodi:hierarchyDepth ?depth . OPTIONAL { ?r rico:isRelatedTo/rdfs:label ?work } }

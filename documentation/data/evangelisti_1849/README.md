@@ -14,6 +14,8 @@ The sample covers a single folder of the main hard disk, `/Documenti/1849`. It h
 |---|---|
 | `evangelisti_1849.ttl` | The sample graph in Turtle (19,523 triples) |
 | `queries/*.rq` | The SPARQL queries used to extract it |
+| `competency_questions/cq01–cq11.rq` | The competency questions of the article, as SPARQL queries |
+| `competency_questions/run_cq.py` | A script that runs them on an RDF file or a SPARQL endpoint (`python run_cq.py ../evangelisti_1849.ttl`) |
 
 ## Contents
 

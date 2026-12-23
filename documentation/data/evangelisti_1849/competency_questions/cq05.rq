@@ -1,0 +1,10 @@
+# CQ5. Which processing activities raised exceptions, with which message and which software?
+PREFIX rico: <https://www.ica.org/standards/RiC/ontology#>
+PREFIX bodi: <http://w3id.org/bodi#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX premis: <http://www.loc.gov/premis/rdf/v3/>
+SELECT ?e ?msg WHERE { ?e a bodi:Exception ; bodi:exceptionMessage ?msg }

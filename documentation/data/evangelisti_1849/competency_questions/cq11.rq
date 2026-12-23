@@ -1,0 +1,10 @@
+# CQ11. How many revisions did the author save in the files related to a given work, according to which tool?
+PREFIX rico: <https://www.ica.org/standards/RiC/ontology#>
+PREFIX bodi: <http://w3id.org/bodi#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX premis: <http://www.loc.gov/premis/rdf/v3/>
+SELECT ?r ?v ?tool WHERE { ?r rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> ; rico:hasOrHadInstantiation/bodi:hasTechnicalMetadata ?m . ?m bodi:hasTechnicalMetadataType/rdfs:label ?tl ; FILTER(STR(?tl)="RevisionNumber") ?m rdf:value ?v ; bodi:generatedBy/rico:isOrWasPerformedBy/rdfs:label ?tool }
