@@ -7,4 +7,7 @@ PREFIX prov: <http://www.w3.org/ns/prov#>
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX premis: <http://www.loc.gov/premis/rdf/v3/>
-SELECT ?x WHERE { ?x a rico:DerivationRelation }
+SELECT ?stage ?loc ?medium ?derivedOn WHERE { <http://ficlit.unibo.it/ArchivioEvangelisti/RS1_RS1_RS4_RS1_R1> rico:hasOrHadInstantiation ?i . ?i rico:isOrWasPartOf* ?carrier . ?carrier bodi:hasStorageLocation ?any .
+ ?carrier (^rico:relationHasTarget/rico:relationHasSource)* ?stage .
+ ?stage bodi:hasStorageLocation ?sl . ?sl rdf:value ?loc ; premis:medium/rdfs:label ?medium .
+ OPTIONAL { ?d rico:relationHasSource ?stage ; rico:relationHasDate/rico:normalizedDateValue ?derivedOn } }

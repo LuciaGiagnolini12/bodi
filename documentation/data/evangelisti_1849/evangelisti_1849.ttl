@@ -9,6 +9,16 @@
 @prefix rico: <https://www.ica.org/standards/RiC/ontology#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+ae:Derivation0003 a rico:DerivationRelation ;
+    rico:relationHasDate ae:date_202408 ;
+    rico:relationHasSource ae:Orig_Inst_RS1_RS1 ;
+    rico:relationHasTarget ae:Der_Inst_RS1_RS1 .
+
+ae:Derivation0004 a rico:DerivationRelation ;
+    rico:relationHasDate ae:date_20250806 ;
+    rico:relationHasSource ae:Der_Inst_RS1_RS1 ;
+    rico:relationHasTarget ae:RS1_RS1_inst .
+
 <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R10_id> a rico:Identifier ;
     rdfs:label "RS1_RS1_RS4_RS1_R10"^^xsd:string ;
     rico:hasIdentifierType <http://ficlit.unibo.it/ArchivioEvangelisti/idType/unique-id> .
@@ -970,6 +980,32 @@ ae:RS1_RS1_RS4_RS1_title a rico:Title ;
     rdfs:label "1849"^^xsd:string ;
     rico:isOrWasTitleOf ae:RS1_RS1_RS4_RS1 .
 
+ae:RS1_RS1_RS4_inst rico:isOrWasPartOf ae:RS1_RS1_inst .
+
+ae:StorageLocation0004 a premis:StorageLocation ;
+    bodi:isStorageLocationOf ae:Orig_Inst_RS1_RS1 ;
+    premis:medium ae:StorageMedium0004 ;
+    rdf:value "House of Valerio Evangelisti's heirs"^^xsd:string .
+
+ae:StorageLocation0005 a premis:StorageLocation ;
+    bodi:isStorageLocationOf ae:Der_Inst_RS1_RS1 ;
+    premis:medium ae:StorageMedium0005 ;
+    rdf:value "ADLab - Analogue Digital Laboratory, Department of Classical Philology and Italian Studies, University of Bologna. Via Zamboni 32, Bologna, Italy. Cabinet 1"^^xsd:string .
+
+ae:StorageLocation0006 a premis:StorageLocation ;
+    bodi:isStorageLocationOf ae:RS1_RS1_inst ;
+    premis:medium ae:StorageMedium0006 ;
+    rdf:value "ADLab - Analogue Digital Laboratory, Department of Classical Philology and Italian Studies, University of Bologna. Via Zamboni 32, Bologna, Italy. Server Room"^^xsd:string .
+
+ae:StorageMedium0004 a premis:StorageMedium ;
+    rdfs:label "Unknown Windows PC"^^xsd:string .
+
+ae:StorageMedium0005 a premis:StorageMedium ;
+    rdfs:label "Samsung Portable SSD T7 1 TB USB Type-C 3.2 Gen 2 hard disk"^^xsd:string .
+
+ae:StorageMedium0006 a premis:StorageMedium ;
+    rdfs:label "Network Attached Storage Ext4"^^xsd:string .
+
 ae:ai_textgen_activity_1725_001725 a rico:Activity ;
     rdfs:label "Text generation"^^xsd:string ;
     bodi:hasGenerated ae:ai_generated_desc_001725 ;
@@ -1484,6 +1520,14 @@ ae:date_20190626 a rico:Date ;
     rico:expressedDate "26 June 2019"^^xsd:string ;
     rico:normalizedDateValue "2019-06-26"^^xsd:string .
 
+ae:date_202408 a rico:Date ;
+    rico:expressedDate "August 2024"^^xsd:string ;
+    rico:normalizedDateValue "2024-08"^^xsd:string .
+
+ae:date_20250806 a rico:Date ;
+    rico:expressedDate "6 August 2025"^^xsd:string ;
+    rico:normalizedDateValue "2025-08-06"^^xsd:string .
+
 ae:software_0001 a bodi:Software ;
     rdfs:label "CPython 3.12.3"^^xsd:string ;
     bodi:hasDocumentation "https://docs.python.org/3/library/os.html"^^xsd:anyURI ;
@@ -1741,6 +1785,9 @@ ae:software_comp_0012 a bodi:SoftwareComponent ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R9_hash_gen_activity ;
     bodi:isHashCodeOf ae:RS1_RS1_RS4_RS1_R9_inst ;
     rdf:value "25119d7c7761aad5e258b574a31e9dd20ee4548335d4cd30c033a644516b295b"^^xsd:string .
+
+ae:Orig_Inst_RS1_RS1 a rico:Instantiation ;
+    bodi:hasStorageLocation ae:StorageLocation0004 .
 
 ae:RS1_RS1_RS4_RS1_R10_hash_gen_activity a rico:Activity ;
     rdfs:label "Hash generation using SHA-256" ;
@@ -16044,6 +16091,9 @@ ae:date_20190629 a rico:Date ;
     rico:expressedDate "29 June 2019"^^xsd:string ;
     rico:normalizedDateValue "2019-06-29"^^xsd:string .
 
+ae:Der_Inst_RS1_RS1 a rico:Instantiation ;
+    bodi:hasStorageLocation ae:StorageLocation0005 .
+
 ae:RS1_RS1_RS4_RS1_R1 a rico:Record ;
     rdfs:label "00 - Indice.rtf"^^xsd:string ;
     bodi:redactedInformation "no"^^xsd:string ;
@@ -16491,6 +16541,9 @@ ae:RS1_RS1_RS4_RS1_R9 a rico:Record ;
     rico:hasOrHadTitle ae:RS1_RS1_RS4_RS1_R9_title ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
+
+ae:RS1_RS1_inst a rico:Instantiation ;
+    bodi:hasStorageLocation ae:StorageLocation0006 .
 
 ae:RS1_RS1_RS4_RS1_R1_inst_apachetika_metaextr a rico:Activity ;
     rdfs:label "Metadata extraction using Apache Tika"^^xsd:string ;
