@@ -378,6 +378,14 @@ bodi:hasHumanValidation rdf:type owl:DatatypeProperty ;
                         rdfs:label "Has human validation" .
 
 
+###  http://w3id.org/bodi#hasVersion
+bodi:hasVersion rdf:type owl:DatatypeProperty ;
+                rdfs:domain bodi:Software ;
+                rdfs:range xsd:string ;
+                rdfs:comment "The version of a software, as stated by the software itself or by its documentation." ;
+                rdfs:label "Has version" .
+
+
 ###  http://w3id.org/bodi#hierarchyDepth
 bodi:hierarchyDepth rdf:type owl:DatatypeProperty ;
                     rdfs:domain rico:Instantiation ;
@@ -392,11 +400,6 @@ bodi:startSector rdf:type owl:DatatypeProperty ;
                  rdfs:range xsd:nonNegativeInteger ;
                  rdfs:comment "The number of the first sector of the storage medium occupied by a contiguous allocation of a file's data. A fragmented file has one File Cluster Position for each contiguous run of sectors." ;
                  rdfs:label "Start sector" .
-
-
-###  http://www.loc.gov/premis/rdf/v3/version
-premis:version rdf:type owl:DatatypeProperty ;
-               rdfs:isDefinedBy <http://www.loc.gov/premis/rdf/v3/> .
 
 
 ###  http://w3id.org/bodi#redactedInformation

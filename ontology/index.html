@@ -835,10 +835,20 @@
                 <a class="hover_property" href="https://linked.data.gov.au/def/ontpub/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
               </th>
               <td>
-                <span>
-                  <a href="#hasSoftwareComponent">Has Software Component</a>
-                  <sup class="sup-op" title="OWL Object Property">op</sup>
-                </span>
+                <ul class="pylodelitlist">
+                  <li>
+                    <span>
+                      <a href="#hasSoftwareComponent">Has Software Component</a>
+                      <sup class="sup-op" title="OWL Object Property">op</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#hasVersion">Has version</a>
+                      <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
+                    </span>
+                  </li>
+                </ul>
               </td>
             </tr>
             <tr>
@@ -4258,6 +4268,44 @@
             </tr>
           </table>
         </div>
+        <div class="property entity" id="hasVersion">
+          <h3>Has version
+            <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>http://w3id.org/bodi#hasVersion</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
+              </th>
+              <td><p>The version of a software, as stated by the software itself or by its documentation.</p></td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#domain" title="A domain of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Domain</a>
+              </th>
+              <td>
+                <span>
+                  <a href="#Software">Software</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#range" title="A range of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Range</a>
+              </th>
+              <td>
+                <a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a>
+              </td>
+            </tr>
+          </table>
+        </div>
         <div class="property entity" id="hierarchyDepth">
           <h3>Hierarchy depth
             <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
@@ -4379,27 +4427,6 @@
               </th>
               <td>
                 <a href="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">xsd:nonNegativeInteger</a>
-              </td>
-            </tr>
-          </table>
-        </div>
-        <div class="property entity" id="version">
-          <h3>Version
-            <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
-          </h3>
-          <table>
-            <tr>
-              <th>IRI</th>
-              <td>
-                <code>http://www.loc.gov/premis/rdf/v3/version</code>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#isDefinedBy" title="The definition of the subject resource. Defined in The RDF Schema vocabulary (RDFS)">Is Defined By</a>
-              </th>
-              <td>
-                <a href="http://www.loc.gov/premis/rdf/v3/">premis:</a>
               </td>
             </tr>
           </table>
@@ -4806,6 +4833,9 @@
               <a href="#hasHumanValidation">Has human validation</a>
             </li>
             <li>
+              <a href="#hasVersion">Has version</a>
+            </li>
+            <li>
               <a href="#hierarchyDepth">Hierarchy depth</a>
             </li>
             <li>
@@ -4813,9 +4843,6 @@
             </li>
             <li>
               <a href="#startSector">Start sector</a>
-            </li>
-            <li>
-              <a href="#version">Version</a>
             </li>
           </ul>
         </li>

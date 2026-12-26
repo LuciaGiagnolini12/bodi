@@ -58,7 +58,6 @@ The sample was extracted from the ResearchSpace SPARQL endpoint of the project w
 - The software components of the Apache Tika stack (`software_comp_0006`, `0009`, `0012`) each carry several labels naming different Tika parsers. The stack label (`Apache Tika, DefaultParser, RTFParser`) gives the parsers actually used.
 - 43 instantiations carry the value `rico:type "FileSconosciuti"`. The format of the files is given by the extracted metadata (`FileType: RTF`, `MIMEType: text/rtf`).
 - The IRIs of identifiers and digests contain a double slash (`ArchivioEvangelisti//…`).
-- Software versions are recorded with `bodi:hasVersion`, which is not defined in BoDi 1.0.1.
 
 ## Licence
 
