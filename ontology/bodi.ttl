@@ -59,7 +59,7 @@ owl:versionIRI rdf:type owl:AnnotationProperty .
 
 ###  http://w3id.org/bodi#generatedBy
 bodi:generatedBy rdf:type owl:ObjectProperty ;
-                 rdfs:subPropertyOf rico:isRelatedTo ,
+                 rdfs:subPropertyOf rico:resultsOrResultedFrom ,
                                     prov:wasGeneratedBy ;
                  owl:inverseOf bodi:hasGenerated ;
                  rdfs:domain owl:Thing ;
@@ -100,7 +100,7 @@ bodi:hasFileClusterPosition rdf:type owl:ObjectProperty ;
 
 ###  http://w3id.org/bodi#hasGenerated
 bodi:hasGenerated rdf:type owl:ObjectProperty ;
-                  rdfs:subPropertyOf rico:isRelatedTo ;
+                  rdfs:subPropertyOf rico:resultsOrResultedIn ;
                   rdfs:domain rico:Activity ;
                   rdfs:range owl:Thing ;
                   rdfs:comment "Links an Activity to a resource it generated. Inverse of 'generatedBy'." ;
@@ -339,6 +339,14 @@ prov:wasGeneratedBy rdf:type owl:ObjectProperty ;
 ###  http://www.w3.org/ns/prov#atLocation
 prov:atLocation rdf:type owl:ObjectProperty ;
                 rdfs:isDefinedBy <http://www.w3.org/ns/prov-o#> .
+
+
+###  https://www.ica.org/standards/RiC/ontology#resultsOrResultedFrom
+rico:resultsOrResultedFrom rdf:type owl:ObjectProperty .
+
+
+###  https://www.ica.org/standards/RiC/ontology#resultsOrResultedIn
+rico:resultsOrResultedIn rdf:type owl:ObjectProperty .
 
 
 ###  https://www.ica.org/standards/RiC/ontology#hasOrHadPart
