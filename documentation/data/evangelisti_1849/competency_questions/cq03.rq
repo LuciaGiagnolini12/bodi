@@ -8,4 +8,4 @@ PREFIX owl: <http://www.w3.org/2002/07/owl#>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX premis: <http://www.loc.gov/premis/rdf/v3/>
 SELECT DISTINCT ?actl ?date ?stackl ?swl ?ver ?sup WHERE { ?act a rico:Activity ; rdfs:label ?actl ; rico:isOrWasPerformedBy ?st ; rico:occurredAtDate/rico:normalizedDateValue ?date ; bodi:hasOrHadSupervisor/rdfs:label ?sup .
- ?st rdfs:label ?stackl . OPTIONAL { ?st bodi:hasStackElement ?sw . ?sw a bodi:Software ; rdfs:label ?swl . OPTIONAL { ?sw bodi:hasVersion ?ver } } }
+ ?st rdfs:label ?stackl . OPTIONAL { ?st bodi:hasStackElement ?sw . ?sw a bodi:Software ; rdfs:label ?swl . OPTIONAL { ?sw premis:version ?ver } } }

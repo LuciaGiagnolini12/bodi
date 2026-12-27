@@ -1006,321 +1006,6 @@ ae:StorageMedium0005 a premis:StorageMedium ;
 ae:StorageMedium0006 a premis:StorageMedium ;
     rdfs:label "Network Attached Storage Ext4"^^xsd:string .
 
-ae:ai_textgen_activity_1725_001725 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001725 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1726_001726 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001726 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1727_001727 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001727 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1728_001728 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001728 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1729_001729 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001729 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1730_001730 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001730 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1731_001731 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001731 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1732_001732 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001732 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1733_001733 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001733 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1734_001734 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001734 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1735_001735 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001735 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1736_001736 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001736 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1737_001737 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001737 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1738_001738 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001738 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1739_001739 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001739 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1740_001740 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001740 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1741_001741 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001741 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1742_001742 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001742 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1743_001743 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001743 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1744_001744 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001744 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1745_001745 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001745 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1746_001746 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001746 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1747_001747 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001747 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1748_001748 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001748 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1749_001749 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001749 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1750_001750 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001750 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1751_001751 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001751 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1752_001752 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001752 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1753_001753 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001753 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1754_001754 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001754 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1755_001755 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001755 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1756_001756 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001756 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1757_001757 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001757 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1758_001758 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001758 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1759_001759 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001759 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1760_001760 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001760 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1761_001761 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001761 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1762_001762 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001762 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1763_001763 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001763 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1764_001764 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001764 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1765_001765 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001765 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1766_001766 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001766 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1767_001767 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001767 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1768_001768 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001768 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
-ae:ai_textgen_activity_1769_001769 a rico:Activity ;
-    rdfs:label "Text generation"^^xsd:string ;
-    bodi:hasGenerated ae:ai_generated_desc_001769 ;
-    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
-    rico:isOrWasPerformedBy ae:software_0004 ;
-    rico:occurredAtDate ae:date_20251019_125034 .
-
 ae:date_20180917 a rico:Date ;
     rico:expressedDate "17 September 2018"^^xsd:string ;
     rico:normalizedDateValue "2018-09-17"^^xsd:string ;
@@ -1531,17 +1216,17 @@ ae:date_20250806 a rico:Date ;
 ae:software_0001 a bodi:Software ;
     rdfs:label "CPython 3.12.3"^^xsd:string ;
     bodi:hasDocumentation "https://docs.python.org/3/library/os.html"^^xsd:anyURI ;
-    bodi:hasVersion "3.12.3"^^xsd:string .
+    premis:version "3.12.3"^^xsd:string .
 
 ae:software_0002 a bodi:Software ;
     rdfs:label "Apache Tika"^^xsd:string ;
     bodi:hasDocumentation "https://tika.apache.org/"^^xsd:anyURI ;
-    bodi:hasVersion "3.2.1"^^xsd:string .
+    premis:version "3.2.1"^^xsd:string .
 
 ae:software_0003 a bodi:Software ;
     rdfs:label "ExifTool"^^xsd:string ;
     bodi:hasDocumentation "https://exiftool.org/"^^xsd:anyURI ;
-    bodi:hasVersion "12.76"^^xsd:string .
+    premis:version "12.76"^^xsd:string .
 
 ae:software_comp_0002 a bodi:SoftwareComponent ;
     rdfs:label "org.apache.tika.parser.DefaultParser"^^xsd:string .
@@ -1788,11 +1473,6 @@ ae:software_comp_0012 a bodi:SoftwareComponent ;
 
 ae:Orig_Inst_RS1_RS1 a rico:Instantiation ;
     bodi:hasStorageLocation ae:StorageLocation0004 .
-
-ae:RS1_RS1_RS4_RS1_R10_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R10_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R10_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 89358"^^xsd:string ;
@@ -2102,11 +1782,6 @@ ae:RS1_RS1_RS4_RS1_R10_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R10_inst ;
     rdf:value 87 .
 
-ae:RS1_RS1_RS4_RS1_R11_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R11_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 ae:RS1_RS1_RS4_RS1_R11_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 85308"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R11_inst_os_metaextr ;
@@ -2414,11 +2089,6 @@ ae:RS1_RS1_RS4_RS1_R11_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R11_inst ;
     rdf:value 87 .
-
-ae:RS1_RS1_RS4_RS1_R12_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R12_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R12_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 86539"^^xsd:string ;
@@ -2728,11 +2398,6 @@ ae:RS1_RS1_RS4_RS1_R12_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R12_inst ;
     rdf:value 87 .
 
-ae:RS1_RS1_RS4_RS1_R13_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R13_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 ae:RS1_RS1_RS4_RS1_R13_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 90390"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R13_inst_os_metaextr ;
@@ -3040,11 +2705,6 @@ ae:RS1_RS1_RS4_RS1_R13_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R13_inst ;
     rdf:value 87 .
-
-ae:RS1_RS1_RS4_RS1_R14_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R14_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R14_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 90900"^^xsd:string ;
@@ -3354,11 +3014,6 @@ ae:RS1_RS1_RS4_RS1_R14_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R14_inst ;
     rdf:value 87 .
 
-ae:RS1_RS1_RS4_RS1_R15_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R15_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 ae:RS1_RS1_RS4_RS1_R15_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 91134"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R15_inst_os_metaextr ;
@@ -3666,11 +3321,6 @@ ae:RS1_RS1_RS4_RS1_R15_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R15_inst ;
     rdf:value 87 .
-
-ae:RS1_RS1_RS4_RS1_R16_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R16_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R16_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 94744"^^xsd:string ;
@@ -3980,11 +3630,6 @@ ae:RS1_RS1_RS4_RS1_R16_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R16_inst ;
     rdf:value 87 .
 
-ae:RS1_RS1_RS4_RS1_R17_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R17_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 ae:RS1_RS1_RS4_RS1_R17_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 94275"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R17_inst_os_metaextr ;
@@ -4229,11 +3874,6 @@ ae:RS1_RS1_RS4_RS1_R17_inst_tm0035 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R17_inst ;
     rdf:value 87 .
-
-ae:RS1_RS1_RS4_RS1_R18_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R18_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R18_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 92624"^^xsd:string ;
@@ -4543,11 +4183,6 @@ ae:RS1_RS1_RS4_RS1_R18_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R18_inst ;
     rdf:value 87 .
 
-ae:RS1_RS1_RS4_RS1_R19_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R19_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 ae:RS1_RS1_RS4_RS1_R19_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 92141"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R19_inst_os_metaextr ;
@@ -4856,11 +4491,6 @@ ae:RS1_RS1_RS4_RS1_R19_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R19_inst ;
     rdf:value 87 .
 
-ae:RS1_RS1_RS4_RS1_R1_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R1_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 ae:RS1_RS1_RS4_RS1_R1_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 44894"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R1_inst_os_metaextr ;
@@ -5154,11 +4784,6 @@ ae:RS1_RS1_RS4_RS1_R1_inst_tm0042 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R1_inst ;
     rdf:value 87 .
-
-ae:RS1_RS1_RS4_RS1_R20_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R20_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R20_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 90699"^^xsd:string ;
@@ -5468,11 +5093,6 @@ ae:RS1_RS1_RS4_RS1_R20_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R20_inst ;
     rdf:value 87 .
 
-ae:RS1_RS1_RS4_RS1_R21_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R21_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 ae:RS1_RS1_RS4_RS1_R21_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 94195"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R21_inst_os_metaextr ;
@@ -5780,11 +5400,6 @@ ae:RS1_RS1_RS4_RS1_R21_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R21_inst ;
     rdf:value 87 .
-
-ae:RS1_RS1_RS4_RS1_R22_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R22_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R22_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 97343"^^xsd:string ;
@@ -6094,11 +5709,6 @@ ae:RS1_RS1_RS4_RS1_R22_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R22_inst ;
     rdf:value 87 .
 
-ae:RS1_RS1_RS4_RS1_R23_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R23_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 ae:RS1_RS1_RS4_RS1_R23_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 92820"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R23_inst_os_metaextr ;
@@ -6343,11 +5953,6 @@ ae:RS1_RS1_RS4_RS1_R23_inst_tm0035 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R23_inst ;
     rdf:value 87 .
-
-ae:RS1_RS1_RS4_RS1_R24_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R24_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R24_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 96209"^^xsd:string ;
@@ -6657,11 +6262,6 @@ ae:RS1_RS1_RS4_RS1_R24_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R24_inst ;
     rdf:value 87 .
 
-ae:RS1_RS1_RS4_RS1_R25_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R25_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 ae:RS1_RS1_RS4_RS1_R25_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 99946"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R25_inst_os_metaextr ;
@@ -6969,11 +6569,6 @@ ae:RS1_RS1_RS4_RS1_R25_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R25_inst ;
     rdf:value 87 .
-
-ae:RS1_RS1_RS4_RS1_R26_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R26_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R26_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 99299"^^xsd:string ;
@@ -7283,11 +6878,6 @@ ae:RS1_RS1_RS4_RS1_R26_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R26_inst ;
     rdf:value 87 .
 
-ae:RS1_RS1_RS4_RS1_R27_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R27_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 ae:RS1_RS1_RS4_RS1_R27_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 99484"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R27_inst_os_metaextr ;
@@ -7595,11 +7185,6 @@ ae:RS1_RS1_RS4_RS1_R27_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R27_inst ;
     rdf:value 87 .
-
-ae:RS1_RS1_RS4_RS1_R28_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R28_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R28_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 97256"^^xsd:string ;
@@ -7909,11 +7494,6 @@ ae:RS1_RS1_RS4_RS1_R28_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R28_inst ;
     rdf:value 87 .
 
-ae:RS1_RS1_RS4_RS1_R29_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R29_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 ae:RS1_RS1_RS4_RS1_R29_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 100428"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R29_inst_os_metaextr ;
@@ -8221,11 +7801,6 @@ ae:RS1_RS1_RS4_RS1_R29_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R29_inst ;
     rdf:value 87 .
-
-ae:RS1_RS1_RS4_RS1_R2_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R2_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R2_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 95197"^^xsd:string ;
@@ -8535,11 +8110,6 @@ ae:RS1_RS1_RS4_RS1_R2_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R2_inst ;
     rdf:value 87 .
 
-ae:RS1_RS1_RS4_RS1_R30_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R30_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 ae:RS1_RS1_RS4_RS1_R30_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 100102"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R30_inst_os_metaextr ;
@@ -8847,11 +8417,6 @@ ae:RS1_RS1_RS4_RS1_R30_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R30_inst ;
     rdf:value 87 .
-
-ae:RS1_RS1_RS4_RS1_R31_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R31_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R31_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 102352"^^xsd:string ;
@@ -9161,11 +8726,6 @@ ae:RS1_RS1_RS4_RS1_R31_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R31_inst ;
     rdf:value 87 .
 
-ae:RS1_RS1_RS4_RS1_R32_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R32_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 ae:RS1_RS1_RS4_RS1_R32_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 104404"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R32_inst_os_metaextr ;
@@ -9473,11 +9033,6 @@ ae:RS1_RS1_RS4_RS1_R32_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R32_inst ;
     rdf:value 87 .
-
-ae:RS1_RS1_RS4_RS1_R33_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R33_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R33_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 104175"^^xsd:string ;
@@ -9787,11 +9342,6 @@ ae:RS1_RS1_RS4_RS1_R33_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R33_inst ;
     rdf:value 87 .
 
-ae:RS1_RS1_RS4_RS1_R34_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R34_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 ae:RS1_RS1_RS4_RS1_R34_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 105222"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R34_inst_os_metaextr ;
@@ -10099,11 +9649,6 @@ ae:RS1_RS1_RS4_RS1_R34_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R34_inst ;
     rdf:value 87 .
-
-ae:RS1_RS1_RS4_RS1_R35_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R35_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R35_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 105941"^^xsd:string ;
@@ -10413,11 +9958,6 @@ ae:RS1_RS1_RS4_RS1_R35_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R35_inst ;
     rdf:value 87 .
 
-ae:RS1_RS1_RS4_RS1_R36_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R36_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 ae:RS1_RS1_RS4_RS1_R36_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 105426"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R36_inst_os_metaextr ;
@@ -10725,11 +10265,6 @@ ae:RS1_RS1_RS4_RS1_R36_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R36_inst ;
     rdf:value 87 .
-
-ae:RS1_RS1_RS4_RS1_R37_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R37_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R37_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 111162"^^xsd:string ;
@@ -11039,11 +10574,6 @@ ae:RS1_RS1_RS4_RS1_R37_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R37_inst ;
     rdf:value 87 .
 
-ae:RS1_RS1_RS4_RS1_R38_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R38_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 ae:RS1_RS1_RS4_RS1_R38_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 117001"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R38_inst_os_metaextr ;
@@ -11351,11 +10881,6 @@ ae:RS1_RS1_RS4_RS1_R38_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R38_inst ;
     rdf:value 87 .
-
-ae:RS1_RS1_RS4_RS1_R39_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R39_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R39_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 117629"^^xsd:string ;
@@ -11665,11 +11190,6 @@ ae:RS1_RS1_RS4_RS1_R39_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R39_inst ;
     rdf:value 87 .
 
-ae:RS1_RS1_RS4_RS1_R3_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R3_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 ae:RS1_RS1_RS4_RS1_R3_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 85556"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R3_inst_os_metaextr ;
@@ -11977,11 +11497,6 @@ ae:RS1_RS1_RS4_RS1_R3_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R3_inst ;
     rdf:value 87 .
-
-ae:RS1_RS1_RS4_RS1_R40_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R40_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R40_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 119015"^^xsd:string ;
@@ -12291,11 +11806,6 @@ ae:RS1_RS1_RS4_RS1_R40_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R40_inst ;
     rdf:value 87 .
 
-ae:RS1_RS1_RS4_RS1_R41_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R41_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 ae:RS1_RS1_RS4_RS1_R41_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 121844"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R41_inst_os_metaextr ;
@@ -12603,11 +12113,6 @@ ae:RS1_RS1_RS4_RS1_R41_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R41_inst ;
     rdf:value 87 .
-
-ae:RS1_RS1_RS4_RS1_R42_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R42_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R42_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 120112"^^xsd:string ;
@@ -12917,11 +12422,6 @@ ae:RS1_RS1_RS4_RS1_R42_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R42_inst ;
     rdf:value 87 .
 
-ae:RS1_RS1_RS4_RS1_R43_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R43_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 ae:RS1_RS1_RS4_RS1_R43_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 117501"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R43_inst_os_metaextr ;
@@ -13230,11 +12730,6 @@ ae:RS1_RS1_RS4_RS1_R43_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R43_inst ;
     rdf:value 87 .
 
-ae:RS1_RS1_RS4_RS1_R44_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R44_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 ae:RS1_RS1_RS4_RS1_R44_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 44096"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R44_inst_os_metaextr ;
@@ -13529,11 +13024,6 @@ ae:RS1_RS1_RS4_RS1_R44_inst_tm0042 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R44_inst ;
     rdf:value 55 .
 
-ae:RS1_RS1_RS4_RS1_R45_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R45_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 ae:RS1_RS1_RS4_RS1_R45_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 62245"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R45_inst_os_metaextr ;
@@ -13827,11 +13317,6 @@ ae:RS1_RS1_RS4_RS1_R45_inst_tm0042 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R45_inst ;
     rdf:value 87 .
-
-ae:RS1_RS1_RS4_RS1_R4_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R4_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R4_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 85137"^^xsd:string ;
@@ -14141,11 +13626,6 @@ ae:RS1_RS1_RS4_RS1_R4_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R4_inst ;
     rdf:value 55 .
 
-ae:RS1_RS1_RS4_RS1_R5_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R5_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 ae:RS1_RS1_RS4_RS1_R5_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 88200"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R5_inst_os_metaextr ;
@@ -14453,11 +13933,6 @@ ae:RS1_RS1_RS4_RS1_R5_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R5_inst ;
     rdf:value 87 .
-
-ae:RS1_RS1_RS4_RS1_R6_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R6_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R6_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 80595"^^xsd:string ;
@@ -14767,11 +14242,6 @@ ae:RS1_RS1_RS4_RS1_R6_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R6_inst ;
     rdf:value 87 .
 
-ae:RS1_RS1_RS4_RS1_R7_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R7_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 ae:RS1_RS1_RS4_RS1_R7_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 85175"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R7_inst_os_metaextr ;
@@ -15080,11 +14550,6 @@ ae:RS1_RS1_RS4_RS1_R7_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R7_inst ;
     rdf:value 87 .
 
-ae:RS1_RS1_RS4_RS1_R8_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R8_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
-
 ae:RS1_RS1_RS4_RS1_R8_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 86854"^^xsd:string ;
     bodi:generatedBy ae:RS1_RS1_RS4_RS1_R8_inst_os_metaextr ;
@@ -15392,11 +14857,6 @@ ae:RS1_RS1_RS4_RS1_R8_inst_tm0044 a bodi:TechnicalMetadata ;
     bodi:hasTechnicalMetadataType ae:exiftool_tmtype_0040 ;
     bodi:isTechnicalMetadataOf ae:RS1_RS1_RS4_RS1_R8_inst ;
     rdf:value 87 .
-
-ae:RS1_RS1_RS4_RS1_R9_hash_gen_activity a rico:Activity ;
-    rdfs:label "Hash generation using SHA-256" ;
-    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R9_inst_hash> ;
-    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R9_inst_tm0001 a bodi:TechnicalMetadata ;
     rdfs:label "st_size: 87739"^^xsd:string ;
@@ -16067,6 +15527,366 @@ ae:ai_generated_desc_001769 a bodi:TechnicalDescription ;
     bodi:isTechnicalDescriptionOf ae:RS1_RS1_RS4_RS1_R9_inst ;
     rdf:value "This digital file is a Rich Text Format (RTF) document with 5 pages and 1440 words. It was created on December 23, 2018, at 04:06:00 UTC and last modified on June 27, 2019, at 03:13:00. The file has a size of 87739 bytes and is owned by user ID 1000."^^xsd:string .
 
+ae:ai_textgen_activity_1725_001725 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001725 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R10_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1726_001726 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001726 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R11_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1727_001727 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001727 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R12_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1728_001728 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001728 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R13_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1729_001729 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001729 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R14_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1730_001730 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001730 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R15_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1731_001731 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001731 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R16_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1732_001732 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001732 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R17_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1733_001733 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001733 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R18_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1734_001734 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001734 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R19_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1735_001735 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001735 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R1_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1736_001736 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001736 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R20_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1737_001737 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001737 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R21_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1738_001738 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001738 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R22_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1739_001739 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001739 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R23_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1740_001740 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001740 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R24_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1741_001741 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001741 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R25_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1742_001742 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001742 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R26_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1743_001743 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001743 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R27_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1744_001744 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001744 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R28_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1745_001745 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001745 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R29_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1746_001746 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001746 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R2_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1747_001747 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001747 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R30_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1748_001748 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001748 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R31_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1749_001749 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001749 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R32_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1750_001750 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001750 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R33_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1751_001751 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001751 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R34_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1752_001752 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001752 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R35_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1753_001753 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001753 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R36_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1754_001754 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001754 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R37_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1755_001755 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001755 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R38_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1756_001756 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001756 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R39_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1757_001757 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001757 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R3_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1758_001758 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001758 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R40_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1759_001759 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001759 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R41_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1760_001760 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001760 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R42_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1761_001761 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001761 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R43_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1762_001762 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001762 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R44_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1763_001763 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001763 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R45_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1764_001764 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001764 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R4_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1765_001765 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001765 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R5_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1766_001766 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001766 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R6_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1767_001767 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001767 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R7_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1768_001768 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001768 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R8_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
+ae:ai_textgen_activity_1769_001769 a rico:Activity ;
+    rdfs:label "Text generation"^^xsd:string ;
+    bodi:hasGenerated ae:ai_generated_desc_001769 ;
+    bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R9_inst ;
+    rico:isOrWasPerformedBy ae:software_0004 ;
+    rico:occurredAtDate ae:date_20251019_125034 .
+
 ae:date_20180904 a rico:Date ;
     rico:expressedDate "04 September 2018"^^xsd:string ;
     rico:normalizedDateValue "2018-09-04"^^xsd:string ;
@@ -16114,6 +15934,12 @@ ae:RS1_RS1_RS4_RS1_R10 a rico:Record ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
 
+ae:RS1_RS1_RS4_RS1_R10_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R10_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R10_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R11 a rico:Record ;
     rdfs:label "09 - Transizione.rtf"^^xsd:string ;
     bodi:redactedInformation "no"^^xsd:string ;
@@ -16123,6 +15949,12 @@ ae:RS1_RS1_RS4_RS1_R11 a rico:Record ;
     rico:hasOrHadTitle ae:RS1_RS1_RS4_RS1_R11_title ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
+
+ae:RS1_RS1_RS4_RS1_R11_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R11_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R11_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R12 a rico:Record ;
     rdfs:label "10 - Se ne è andato.rtf"^^xsd:string ;
@@ -16134,6 +15966,12 @@ ae:RS1_RS1_RS4_RS1_R12 a rico:Record ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
 
+ae:RS1_RS1_RS4_RS1_R12_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R12_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R12_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R13 a rico:Record ;
     rdfs:label "11 - L'arrivo dell'eroe.rtf"^^xsd:string ;
     bodi:redactedInformation "no"^^xsd:string ;
@@ -16143,6 +15981,12 @@ ae:RS1_RS1_RS4_RS1_R13 a rico:Record ;
     rico:hasOrHadTitle ae:RS1_RS1_RS4_RS1_R13_title ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
+
+ae:RS1_RS1_RS4_RS1_R13_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R13_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R13_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R14 a rico:Record ;
     rdfs:label "12 - Verso la Costituente.rtf"^^xsd:string ;
@@ -16154,6 +15998,12 @@ ae:RS1_RS1_RS4_RS1_R14 a rico:Record ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
 
+ae:RS1_RS1_RS4_RS1_R14_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R14_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R14_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R15 a rico:Record ;
     rdfs:label "13 - I guerrieri della libertà.rtf"^^xsd:string ;
     bodi:redactedInformation "no"^^xsd:string ;
@@ -16163,6 +16013,12 @@ ae:RS1_RS1_RS4_RS1_R15 a rico:Record ;
     rico:hasOrHadTitle ae:RS1_RS1_RS4_RS1_R15_title ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
+
+ae:RS1_RS1_RS4_RS1_R15_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R15_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R15_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R16 a rico:Record ;
     rdfs:label "14 - Preludio.rtf"^^xsd:string ;
@@ -16174,6 +16030,12 @@ ae:RS1_RS1_RS4_RS1_R16 a rico:Record ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
 
+ae:RS1_RS1_RS4_RS1_R16_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R16_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R16_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R17 a rico:Record ;
     rdfs:label "15 - La scomunica.rtf"^^xsd:string ;
     bodi:redactedInformation "no"^^xsd:string ;
@@ -16182,6 +16044,12 @@ ae:RS1_RS1_RS4_RS1_R17 a rico:Record ;
     rico:hasOrHadTitle ae:RS1_RS1_RS4_RS1_R17_title ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
+
+ae:RS1_RS1_RS4_RS1_R17_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R17_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R17_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R18 a rico:Record ;
     rdfs:label "16 - Colpo di mano.rtf"^^xsd:string ;
@@ -16193,6 +16061,12 @@ ae:RS1_RS1_RS4_RS1_R18 a rico:Record ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
 
+ae:RS1_RS1_RS4_RS1_R18_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R18_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R18_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R19 a rico:Record ;
     rdfs:label "17 - I Costituenti.rtf"^^xsd:string ;
     bodi:redactedInformation "no"^^xsd:string ;
@@ -16202,6 +16076,18 @@ ae:RS1_RS1_RS4_RS1_R19 a rico:Record ;
     rico:hasOrHadTitle ae:RS1_RS1_RS4_RS1_R19_title ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
+
+ae:RS1_RS1_RS4_RS1_R19_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R19_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R19_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
+ae:RS1_RS1_RS4_RS1_R1_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R1_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R1_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R2 a rico:Record ;
     rdfs:label "01 - Le Teste d'Argento.rtf"^^xsd:string ;
@@ -16223,6 +16109,12 @@ ae:RS1_RS1_RS4_RS1_R20 a rico:Record ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
 
+ae:RS1_RS1_RS4_RS1_R20_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R20_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R20_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R21 a rico:Record ;
     rdfs:label "19 - Repubblica di strada.rtf"^^xsd:string ;
     bodi:redactedInformation "no"^^xsd:string ;
@@ -16232,6 +16124,12 @@ ae:RS1_RS1_RS4_RS1_R21 a rico:Record ;
     rico:hasOrHadTitle ae:RS1_RS1_RS4_RS1_R21_title ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
+
+ae:RS1_RS1_RS4_RS1_R21_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R21_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R21_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R22 a rico:Record ;
     rdfs:label "20 - Amori progressisti.rtf"^^xsd:string ;
@@ -16243,6 +16141,12 @@ ae:RS1_RS1_RS4_RS1_R22 a rico:Record ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
 
+ae:RS1_RS1_RS4_RS1_R22_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R22_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R22_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R23 a rico:Record ;
     rdfs:label "21 - Lo Stato sociale.rtf"^^xsd:string ;
     bodi:redactedInformation "no"^^xsd:string ;
@@ -16251,6 +16155,12 @@ ae:RS1_RS1_RS4_RS1_R23 a rico:Record ;
     rico:hasOrHadTitle ae:RS1_RS1_RS4_RS1_R23_title ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
+
+ae:RS1_RS1_RS4_RS1_R23_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R23_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R23_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R24 a rico:Record ;
     rdfs:label "22 - Il Triumvirato.rtf"^^xsd:string ;
@@ -16262,6 +16172,12 @@ ae:RS1_RS1_RS4_RS1_R24 a rico:Record ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
 
+ae:RS1_RS1_RS4_RS1_R24_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R24_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R24_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R25 a rico:Record ;
     rdfs:label "23 - Pericolo dal mare.rtf"^^xsd:string ;
     bodi:redactedInformation "no"^^xsd:string ;
@@ -16271,6 +16187,12 @@ ae:RS1_RS1_RS4_RS1_R25 a rico:Record ;
     rico:hasOrHadTitle ae:RS1_RS1_RS4_RS1_R25_title ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
+
+ae:RS1_RS1_RS4_RS1_R25_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R25_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R25_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R26 a rico:Record ;
     rdfs:label "24 -Il rientro dei guerrieri.rtf"^^xsd:string ;
@@ -16282,6 +16204,12 @@ ae:RS1_RS1_RS4_RS1_R26 a rico:Record ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
 
+ae:RS1_RS1_RS4_RS1_R26_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R26_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R26_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R27 a rico:Record ;
     rdfs:label "25 - Armi! Armi!.rtf"^^xsd:string ;
     bodi:redactedInformation "no"^^xsd:string ;
@@ -16291,6 +16219,12 @@ ae:RS1_RS1_RS4_RS1_R27 a rico:Record ;
     rico:hasOrHadTitle ae:RS1_RS1_RS4_RS1_R27_title ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
+
+ae:RS1_RS1_RS4_RS1_R27_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R27_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R27_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R28 a rico:Record ;
     rdfs:label "26 - Alle barricate.rtf"^^xsd:string ;
@@ -16302,6 +16236,12 @@ ae:RS1_RS1_RS4_RS1_R28 a rico:Record ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
 
+ae:RS1_RS1_RS4_RS1_R28_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R28_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R28_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R29 a rico:Record ;
     rdfs:label "27 - Eccidi.rtf"^^xsd:string ;
     bodi:redactedInformation "no"^^xsd:string ;
@@ -16311,6 +16251,18 @@ ae:RS1_RS1_RS4_RS1_R29 a rico:Record ;
     rico:hasOrHadTitle ae:RS1_RS1_RS4_RS1_R29_title ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
+
+ae:RS1_RS1_RS4_RS1_R29_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R29_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R29_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
+ae:RS1_RS1_RS4_RS1_R2_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R2_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R2_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R3 a rico:Record ;
     rdfs:label "02 - Gli annerrimenti.rtf"^^xsd:string ;
@@ -16332,6 +16284,12 @@ ae:RS1_RS1_RS4_RS1_R30 a rico:Record ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
 
+ae:RS1_RS1_RS4_RS1_R30_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R30_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R30_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R31 a rico:Record ;
     rdfs:label "29 - Esplode la collera.rtf"^^xsd:string ;
     bodi:redactedInformation "no"^^xsd:string ;
@@ -16341,6 +16299,12 @@ ae:RS1_RS1_RS4_RS1_R31 a rico:Record ;
     rico:hasOrHadTitle ae:RS1_RS1_RS4_RS1_R31_title ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
+
+ae:RS1_RS1_RS4_RS1_R31_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R31_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R31_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R32 a rico:Record ;
     rdfs:label "30 - Rivoluzione sociale.rtf"^^xsd:string ;
@@ -16352,6 +16316,12 @@ ae:RS1_RS1_RS4_RS1_R32 a rico:Record ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
 
+ae:RS1_RS1_RS4_RS1_R32_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R32_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R32_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R33 a rico:Record ;
     rdfs:label "31 - Nemici ovunque.rtf"^^xsd:string ;
     bodi:redactedInformation "no"^^xsd:string ;
@@ -16361,6 +16331,12 @@ ae:RS1_RS1_RS4_RS1_R33 a rico:Record ;
     rico:hasOrHadTitle ae:RS1_RS1_RS4_RS1_R33_title ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
+
+ae:RS1_RS1_RS4_RS1_R33_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R33_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R33_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R34 a rico:Record ;
     rdfs:label "32 - Bandiere rosse.rtf"^^xsd:string ;
@@ -16372,6 +16348,12 @@ ae:RS1_RS1_RS4_RS1_R34 a rico:Record ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
 
+ae:RS1_RS1_RS4_RS1_R34_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R34_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R34_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R35 a rico:Record ;
     rdfs:label "33 - Nell'attesa.rtf"^^xsd:string ;
     bodi:redactedInformation "no"^^xsd:string ;
@@ -16381,6 +16363,12 @@ ae:RS1_RS1_RS4_RS1_R35 a rico:Record ;
     rico:hasOrHadTitle ae:RS1_RS1_RS4_RS1_R35_title ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
+
+ae:RS1_RS1_RS4_RS1_R35_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R35_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R35_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R36 a rico:Record ;
     rdfs:label "34 - Stessa rabbia.rtf"^^xsd:string ;
@@ -16392,6 +16380,12 @@ ae:RS1_RS1_RS4_RS1_R36 a rico:Record ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
 
+ae:RS1_RS1_RS4_RS1_R36_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R36_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R36_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R37 a rico:Record ;
     rdfs:label "35 - Corpo a corpo.rtf"^^xsd:string ;
     bodi:redactedInformation "no"^^xsd:string ;
@@ -16401,6 +16395,12 @@ ae:RS1_RS1_RS4_RS1_R37 a rico:Record ;
     rico:hasOrHadTitle ae:RS1_RS1_RS4_RS1_R37_title ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
+
+ae:RS1_RS1_RS4_RS1_R37_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R37_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R37_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R38 a rico:Record ;
     rdfs:label "36 - Il massacro.rtf"^^xsd:string ;
@@ -16412,6 +16412,12 @@ ae:RS1_RS1_RS4_RS1_R38 a rico:Record ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
 
+ae:RS1_RS1_RS4_RS1_R38_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R38_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R38_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R39 a rico:Record ;
     rdfs:label "37 - Dignità.rtf"^^xsd:string ;
     bodi:redactedInformation "no"^^xsd:string ;
@@ -16421,6 +16427,18 @@ ae:RS1_RS1_RS4_RS1_R39 a rico:Record ;
     rico:hasOrHadTitle ae:RS1_RS1_RS4_RS1_R39_title ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
+
+ae:RS1_RS1_RS4_RS1_R39_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R39_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R39_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
+ae:RS1_RS1_RS4_RS1_R3_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R3_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R3_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R4 a rico:Record ;
     rdfs:label "03 - Gli eccessivi.rtf"^^xsd:string ;
@@ -16442,6 +16460,12 @@ ae:RS1_RS1_RS4_RS1_R40 a rico:Record ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
 
+ae:RS1_RS1_RS4_RS1_R40_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R40_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R40_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R41 a rico:Record ;
     rdfs:label "39 . L'incamiciata.rtf"^^xsd:string ;
     bodi:redactedInformation "no"^^xsd:string ;
@@ -16451,6 +16475,12 @@ ae:RS1_RS1_RS4_RS1_R41 a rico:Record ;
     rico:hasOrHadTitle ae:RS1_RS1_RS4_RS1_R41_title ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
+
+ae:RS1_RS1_RS4_RS1_R41_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R41_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R41_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R42 a rico:Record ;
     rdfs:label "40 - Cadere in piedi.rtf"^^xsd:string ;
@@ -16462,6 +16492,12 @@ ae:RS1_RS1_RS4_RS1_R42 a rico:Record ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
 
+ae:RS1_RS1_RS4_RS1_R42_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R42_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R42_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R43 a rico:Record ;
     rdfs:label "41 - Conclusione. Il sole nell'avvenire.rtf"^^xsd:string ;
     bodi:redactedInformation "no"^^xsd:string ;
@@ -16471,6 +16507,12 @@ ae:RS1_RS1_RS4_RS1_R43 a rico:Record ;
     rico:hasOrHadTitle ae:RS1_RS1_RS4_RS1_R43_title ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
+
+ae:RS1_RS1_RS4_RS1_R43_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R43_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R43_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R44 a rico:Record ;
     rdfs:label "I1849 Progetto.rtf"^^xsd:string ;
@@ -16482,6 +16524,12 @@ ae:RS1_RS1_RS4_RS1_R44 a rico:Record ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
 
+ae:RS1_RS1_RS4_RS1_R44_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R44_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R44_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R45 a rico:Record ;
     rdfs:label "Schema 1849.rtf"^^xsd:string ;
     bodi:redactedInformation "no"^^xsd:string ;
@@ -16491,6 +16539,18 @@ ae:RS1_RS1_RS4_RS1_R45 a rico:Record ;
     rico:hasOrHadTitle ae:RS1_RS1_RS4_RS1_R45_title ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
+
+ae:RS1_RS1_RS4_RS1_R45_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R45_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R45_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
+ae:RS1_RS1_RS4_RS1_R4_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R4_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R4_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R5 a rico:Record ;
     rdfs:label "03 - Gli esagerati.rtf"^^xsd:string ;
@@ -16502,6 +16562,12 @@ ae:RS1_RS1_RS4_RS1_R5 a rico:Record ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
 
+ae:RS1_RS1_RS4_RS1_R5_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R5_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R5_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R6 a rico:Record ;
     rdfs:label "04 - Il sapiente dittatore.rtf"^^xsd:string ;
     bodi:redactedInformation "no"^^xsd:string ;
@@ -16511,6 +16577,12 @@ ae:RS1_RS1_RS4_RS1_R6 a rico:Record ;
     rico:hasOrHadTitle ae:RS1_RS1_RS4_RS1_R6_title ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
+
+ae:RS1_RS1_RS4_RS1_R6_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R6_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R6_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_RS4_RS1_R7 a rico:Record ;
     rdfs:label "05 - La vigilia.rtf"^^xsd:string ;
@@ -16522,6 +16594,12 @@ ae:RS1_RS1_RS4_RS1_R7 a rico:Record ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
 
+ae:RS1_RS1_RS4_RS1_R7_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R7_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R7_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R8 a rico:Record ;
     rdfs:label "06 - Attentato.rtf"^^xsd:string ;
     bodi:redactedInformation "no"^^xsd:string ;
@@ -16532,6 +16610,12 @@ ae:RS1_RS1_RS4_RS1_R8 a rico:Record ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
 
+ae:RS1_RS1_RS4_RS1_R8_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R8_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R8_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
+
 ae:RS1_RS1_RS4_RS1_R9 a rico:Record ;
     rdfs:label "07 - L'assalto.rtf"^^xsd:string ;
     bodi:redactedInformation "no"^^xsd:string ;
@@ -16541,6 +16625,12 @@ ae:RS1_RS1_RS4_RS1_R9 a rico:Record ;
     rico:hasOrHadTitle ae:RS1_RS1_RS4_RS1_R9_title ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4_RS1 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
+
+ae:RS1_RS1_RS4_RS1_R9_hash_gen_activity a rico:Activity ;
+    rdfs:label "Hash generation using SHA-256" ;
+    bodi:hasGenerated <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R9_inst_hash> ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R9_inst ;
+    rico:isOrWasPerformedBy <http://ficlit.unibo.it/ArchivioEvangelisti/mechanism/sha256> .
 
 ae:RS1_RS1_inst a rico:Instantiation ;
     bodi:hasStorageLocation ae:StorageLocation0006 .
@@ -16556,6 +16646,7 @@ ae:RS1_RS1_RS4_RS1_R1_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R1_inst_tm0020,
         ae:RS1_RS1_RS4_RS1_R1_inst_tm0021 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R1_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -16570,6 +16661,7 @@ ae:RS1_RS1_RS4_RS1_R44_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R44_inst_tm0020,
         ae:RS1_RS1_RS4_RS1_R44_inst_tm0021 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R44_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -16584,6 +16676,7 @@ ae:RS1_RS1_RS4_RS1_R45_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R45_inst_tm0020,
         ae:RS1_RS1_RS4_RS1_R45_inst_tm0021 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R45_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -16599,6 +16692,7 @@ ae:RS1_RS1_RS4_RS1_R10_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R10_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R10_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R10_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -16614,6 +16708,7 @@ ae:RS1_RS1_RS4_RS1_R11_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R11_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R11_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R11_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -16629,6 +16724,7 @@ ae:RS1_RS1_RS4_RS1_R12_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R12_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R12_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R12_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -16644,6 +16740,7 @@ ae:RS1_RS1_RS4_RS1_R13_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R13_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R13_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R13_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -16659,6 +16756,7 @@ ae:RS1_RS1_RS4_RS1_R14_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R14_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R14_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R14_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -16674,6 +16772,7 @@ ae:RS1_RS1_RS4_RS1_R15_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R15_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R15_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R15_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -16689,6 +16788,7 @@ ae:RS1_RS1_RS4_RS1_R16_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R16_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R16_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R16_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -16704,6 +16804,7 @@ ae:RS1_RS1_RS4_RS1_R18_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R18_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R18_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R18_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -16719,6 +16820,7 @@ ae:RS1_RS1_RS4_RS1_R19_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R19_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R19_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R19_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -16734,6 +16836,7 @@ ae:RS1_RS1_RS4_RS1_R20_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R20_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R20_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R20_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -16749,6 +16852,7 @@ ae:RS1_RS1_RS4_RS1_R21_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R21_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R21_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R21_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -16764,6 +16868,7 @@ ae:RS1_RS1_RS4_RS1_R22_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R22_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R22_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R22_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -16779,6 +16884,7 @@ ae:RS1_RS1_RS4_RS1_R24_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R24_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R24_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R24_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -16794,6 +16900,7 @@ ae:RS1_RS1_RS4_RS1_R25_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R25_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R25_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R25_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -16809,6 +16916,7 @@ ae:RS1_RS1_RS4_RS1_R26_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R26_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R26_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R26_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -16824,6 +16932,7 @@ ae:RS1_RS1_RS4_RS1_R27_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R27_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R27_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R27_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -16839,6 +16948,7 @@ ae:RS1_RS1_RS4_RS1_R28_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R28_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R28_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R28_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -16854,6 +16964,7 @@ ae:RS1_RS1_RS4_RS1_R29_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R29_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R29_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R29_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -16869,6 +16980,7 @@ ae:RS1_RS1_RS4_RS1_R2_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R2_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R2_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R2_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -16884,6 +16996,7 @@ ae:RS1_RS1_RS4_RS1_R30_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R30_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R30_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R30_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -16899,6 +17012,7 @@ ae:RS1_RS1_RS4_RS1_R31_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R31_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R31_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R31_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -16914,6 +17028,7 @@ ae:RS1_RS1_RS4_RS1_R32_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R32_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R32_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R32_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -16929,6 +17044,7 @@ ae:RS1_RS1_RS4_RS1_R33_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R33_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R33_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R33_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -16944,6 +17060,7 @@ ae:RS1_RS1_RS4_RS1_R34_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R34_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R34_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R34_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -16959,6 +17076,7 @@ ae:RS1_RS1_RS4_RS1_R35_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R35_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R35_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R35_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -16974,6 +17092,7 @@ ae:RS1_RS1_RS4_RS1_R36_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R36_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R36_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R36_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -16989,6 +17108,7 @@ ae:RS1_RS1_RS4_RS1_R37_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R37_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R37_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R37_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -17004,6 +17124,7 @@ ae:RS1_RS1_RS4_RS1_R38_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R38_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R38_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R38_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -17019,6 +17140,7 @@ ae:RS1_RS1_RS4_RS1_R39_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R39_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R39_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R39_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -17034,6 +17156,7 @@ ae:RS1_RS1_RS4_RS1_R3_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R3_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R3_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R3_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -17049,6 +17172,7 @@ ae:RS1_RS1_RS4_RS1_R40_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R40_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R40_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R40_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -17064,6 +17188,7 @@ ae:RS1_RS1_RS4_RS1_R41_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R41_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R41_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R41_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -17079,6 +17204,7 @@ ae:RS1_RS1_RS4_RS1_R42_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R42_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R42_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R42_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -17094,6 +17220,7 @@ ae:RS1_RS1_RS4_RS1_R43_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R43_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R43_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R43_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -17109,6 +17236,7 @@ ae:RS1_RS1_RS4_RS1_R4_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R4_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R4_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R4_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -17124,6 +17252,7 @@ ae:RS1_RS1_RS4_RS1_R5_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R5_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R5_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R5_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -17139,6 +17268,7 @@ ae:RS1_RS1_RS4_RS1_R6_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R6_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R6_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R6_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -17154,6 +17284,7 @@ ae:RS1_RS1_RS4_RS1_R7_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R7_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R7_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R7_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -17169,6 +17300,7 @@ ae:RS1_RS1_RS4_RS1_R8_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R8_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R8_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R8_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -17184,6 +17316,7 @@ ae:RS1_RS1_RS4_RS1_R9_inst_apachetika_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R9_inst_tm0021,
         ae:RS1_RS1_RS4_RS1_R9_inst_tm0022 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R9_inst ;
     rico:isOrWasPerformedBy ae:software_stack_0006 ;
     rico:occurredAtDate ae:date_20250806_124517 .
 
@@ -17203,6 +17336,7 @@ ae:RS1_RS1_RS4_RS1_R10_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R10_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R10_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R10_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R10_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17223,6 +17357,7 @@ ae:RS1_RS1_RS4_RS1_R11_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R11_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R11_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R11_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R11_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17243,6 +17378,7 @@ ae:RS1_RS1_RS4_RS1_R12_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R12_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R12_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R12_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R12_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17263,6 +17399,7 @@ ae:RS1_RS1_RS4_RS1_R13_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R13_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R13_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R13_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R13_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17283,6 +17420,7 @@ ae:RS1_RS1_RS4_RS1_R14_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R14_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R14_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R14_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R14_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17303,6 +17441,7 @@ ae:RS1_RS1_RS4_RS1_R15_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R15_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R15_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R15_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R15_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17323,6 +17462,7 @@ ae:RS1_RS1_RS4_RS1_R16_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R16_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R16_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R16_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R16_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17343,6 +17483,7 @@ ae:RS1_RS1_RS4_RS1_R17_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R17_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R17_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R17_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R17_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17363,6 +17504,7 @@ ae:RS1_RS1_RS4_RS1_R18_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R18_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R18_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R18_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R18_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17383,6 +17525,7 @@ ae:RS1_RS1_RS4_RS1_R19_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R19_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R19_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R19_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R19_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17403,6 +17546,7 @@ ae:RS1_RS1_RS4_RS1_R1_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R1_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R1_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R1_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R1_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17423,6 +17567,7 @@ ae:RS1_RS1_RS4_RS1_R20_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R20_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R20_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R20_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R20_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17443,6 +17588,7 @@ ae:RS1_RS1_RS4_RS1_R21_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R21_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R21_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R21_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R21_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17463,6 +17609,7 @@ ae:RS1_RS1_RS4_RS1_R22_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R22_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R22_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R22_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R22_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17483,6 +17630,7 @@ ae:RS1_RS1_RS4_RS1_R23_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R23_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R23_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R23_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R23_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17503,6 +17651,7 @@ ae:RS1_RS1_RS4_RS1_R24_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R24_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R24_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R24_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R24_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17523,6 +17672,7 @@ ae:RS1_RS1_RS4_RS1_R25_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R25_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R25_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R25_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R25_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17543,6 +17693,7 @@ ae:RS1_RS1_RS4_RS1_R26_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R26_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R26_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R26_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R26_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17563,6 +17714,7 @@ ae:RS1_RS1_RS4_RS1_R27_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R27_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R27_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R27_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R27_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17583,6 +17735,7 @@ ae:RS1_RS1_RS4_RS1_R28_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R28_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R28_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R28_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R28_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17603,6 +17756,7 @@ ae:RS1_RS1_RS4_RS1_R29_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R29_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R29_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R29_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R29_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17623,6 +17777,7 @@ ae:RS1_RS1_RS4_RS1_R2_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R2_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R2_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R2_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R2_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17643,6 +17798,7 @@ ae:RS1_RS1_RS4_RS1_R30_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R30_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R30_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R30_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R30_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17663,6 +17819,7 @@ ae:RS1_RS1_RS4_RS1_R31_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R31_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R31_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R31_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R31_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17683,6 +17840,7 @@ ae:RS1_RS1_RS4_RS1_R32_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R32_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R32_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R32_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R32_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17703,6 +17861,7 @@ ae:RS1_RS1_RS4_RS1_R33_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R33_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R33_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R33_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R33_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17723,6 +17882,7 @@ ae:RS1_RS1_RS4_RS1_R34_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R34_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R34_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R34_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R34_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17743,6 +17903,7 @@ ae:RS1_RS1_RS4_RS1_R35_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R35_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R35_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R35_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R35_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17763,6 +17924,7 @@ ae:RS1_RS1_RS4_RS1_R36_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R36_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R36_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R36_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R36_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17783,6 +17945,7 @@ ae:RS1_RS1_RS4_RS1_R37_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R37_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R37_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R37_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R37_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17803,6 +17966,7 @@ ae:RS1_RS1_RS4_RS1_R38_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R38_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R38_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R38_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R38_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17823,6 +17987,7 @@ ae:RS1_RS1_RS4_RS1_R39_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R39_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R39_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R39_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R39_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17843,6 +18008,7 @@ ae:RS1_RS1_RS4_RS1_R3_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R3_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R3_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R3_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R3_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17863,6 +18029,7 @@ ae:RS1_RS1_RS4_RS1_R40_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R40_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R40_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R40_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R40_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17883,6 +18050,7 @@ ae:RS1_RS1_RS4_RS1_R41_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R41_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R41_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R41_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R41_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17903,6 +18071,7 @@ ae:RS1_RS1_RS4_RS1_R42_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R42_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R42_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R42_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R42_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17923,6 +18092,7 @@ ae:RS1_RS1_RS4_RS1_R43_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R43_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R43_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R43_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R43_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17943,6 +18113,7 @@ ae:RS1_RS1_RS4_RS1_R44_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R44_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R44_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R44_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R44_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17963,6 +18134,7 @@ ae:RS1_RS1_RS4_RS1_R45_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R45_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R45_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R45_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R45_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -17983,6 +18155,7 @@ ae:RS1_RS1_RS4_RS1_R4_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R4_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R4_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R4_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R4_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18003,6 +18176,7 @@ ae:RS1_RS1_RS4_RS1_R5_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R5_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R5_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R5_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R5_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18023,6 +18197,7 @@ ae:RS1_RS1_RS4_RS1_R6_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R6_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R6_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R6_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R6_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18043,6 +18218,7 @@ ae:RS1_RS1_RS4_RS1_R7_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R7_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R7_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R7_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R7_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18063,6 +18239,7 @@ ae:RS1_RS1_RS4_RS1_R8_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R8_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R8_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R8_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R8_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18083,6 +18260,7 @@ ae:RS1_RS1_RS4_RS1_R9_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R9_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_R9_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R9_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R9_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18103,6 +18281,7 @@ ae:RS1_RS1_RS4_RS1_inst_os_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_inst_tm0013 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_inst_os_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0001 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18135,6 +18314,7 @@ ae:RS1_RS1_RS4_RS1_R1_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R1_inst_tm0041,
         ae:RS1_RS1_RS4_RS1_R1_inst_tm0042 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R1_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R1_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18163,6 +18343,7 @@ ae:RS1_RS1_RS4_RS1_R44_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R44_inst_tm0041,
         ae:RS1_RS1_RS4_RS1_R44_inst_tm0042 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R44_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R44_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18191,6 +18372,7 @@ ae:RS1_RS1_RS4_RS1_R45_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R45_inst_tm0041,
         ae:RS1_RS1_RS4_RS1_R45_inst_tm0042 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R45_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R45_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18220,6 +18402,7 @@ ae:RS1_RS1_RS4_RS1_R10_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R10_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R10_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R10_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R10_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18249,6 +18432,7 @@ ae:RS1_RS1_RS4_RS1_R11_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R11_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R11_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R11_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R11_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18278,6 +18462,7 @@ ae:RS1_RS1_RS4_RS1_R12_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R12_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R12_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R12_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R12_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18307,6 +18492,7 @@ ae:RS1_RS1_RS4_RS1_R13_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R13_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R13_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R13_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R13_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18336,6 +18522,7 @@ ae:RS1_RS1_RS4_RS1_R14_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R14_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R14_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R14_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R14_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18365,6 +18552,7 @@ ae:RS1_RS1_RS4_RS1_R15_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R15_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R15_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R15_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R15_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18394,6 +18582,7 @@ ae:RS1_RS1_RS4_RS1_R16_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R16_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R16_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R16_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R16_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18423,6 +18612,7 @@ ae:RS1_RS1_RS4_RS1_R17_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R17_inst_tm0034,
         ae:RS1_RS1_RS4_RS1_R17_inst_tm0035 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R17_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R17_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18452,6 +18642,7 @@ ae:RS1_RS1_RS4_RS1_R18_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R18_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R18_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R18_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R18_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18481,6 +18672,7 @@ ae:RS1_RS1_RS4_RS1_R19_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R19_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R19_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R19_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R19_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18510,6 +18702,7 @@ ae:RS1_RS1_RS4_RS1_R20_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R20_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R20_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R20_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R20_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18539,6 +18732,7 @@ ae:RS1_RS1_RS4_RS1_R21_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R21_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R21_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R21_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R21_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18568,6 +18762,7 @@ ae:RS1_RS1_RS4_RS1_R22_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R22_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R22_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R22_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R22_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18597,6 +18792,7 @@ ae:RS1_RS1_RS4_RS1_R23_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R23_inst_tm0034,
         ae:RS1_RS1_RS4_RS1_R23_inst_tm0035 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R23_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R23_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18626,6 +18822,7 @@ ae:RS1_RS1_RS4_RS1_R24_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R24_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R24_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R24_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R24_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18655,6 +18852,7 @@ ae:RS1_RS1_RS4_RS1_R25_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R25_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R25_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R25_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R25_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18684,6 +18882,7 @@ ae:RS1_RS1_RS4_RS1_R26_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R26_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R26_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R26_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R26_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18713,6 +18912,7 @@ ae:RS1_RS1_RS4_RS1_R27_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R27_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R27_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R27_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R27_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18742,6 +18942,7 @@ ae:RS1_RS1_RS4_RS1_R28_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R28_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R28_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R28_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R28_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18771,6 +18972,7 @@ ae:RS1_RS1_RS4_RS1_R29_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R29_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R29_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R29_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R29_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18800,6 +19002,7 @@ ae:RS1_RS1_RS4_RS1_R2_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R2_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R2_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R2_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R2_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18829,6 +19032,7 @@ ae:RS1_RS1_RS4_RS1_R30_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R30_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R30_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R30_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R30_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18858,6 +19062,7 @@ ae:RS1_RS1_RS4_RS1_R31_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R31_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R31_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R31_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R31_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18887,6 +19092,7 @@ ae:RS1_RS1_RS4_RS1_R32_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R32_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R32_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R32_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R32_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18916,6 +19122,7 @@ ae:RS1_RS1_RS4_RS1_R33_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R33_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R33_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R33_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R33_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18945,6 +19152,7 @@ ae:RS1_RS1_RS4_RS1_R34_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R34_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R34_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R34_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R34_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -18974,6 +19182,7 @@ ae:RS1_RS1_RS4_RS1_R35_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R35_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R35_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R35_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R35_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -19003,6 +19212,7 @@ ae:RS1_RS1_RS4_RS1_R36_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R36_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R36_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R36_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R36_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -19032,6 +19242,7 @@ ae:RS1_RS1_RS4_RS1_R37_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R37_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R37_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R37_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R37_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -19061,6 +19272,7 @@ ae:RS1_RS1_RS4_RS1_R38_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R38_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R38_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R38_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R38_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -19090,6 +19302,7 @@ ae:RS1_RS1_RS4_RS1_R39_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R39_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R39_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R39_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R39_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -19119,6 +19332,7 @@ ae:RS1_RS1_RS4_RS1_R3_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R3_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R3_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R3_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R3_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -19148,6 +19362,7 @@ ae:RS1_RS1_RS4_RS1_R40_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R40_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R40_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R40_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R40_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -19177,6 +19392,7 @@ ae:RS1_RS1_RS4_RS1_R41_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R41_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R41_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R41_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R41_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -19206,6 +19422,7 @@ ae:RS1_RS1_RS4_RS1_R42_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R42_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R42_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R42_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R42_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -19235,6 +19452,7 @@ ae:RS1_RS1_RS4_RS1_R43_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R43_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R43_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R43_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R43_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -19264,6 +19482,7 @@ ae:RS1_RS1_RS4_RS1_R4_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R4_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R4_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R4_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R4_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -19293,6 +19512,7 @@ ae:RS1_RS1_RS4_RS1_R5_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R5_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R5_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R5_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R5_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -19322,6 +19542,7 @@ ae:RS1_RS1_RS4_RS1_R6_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R6_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R6_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R6_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R6_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -19351,6 +19572,7 @@ ae:RS1_RS1_RS4_RS1_R7_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R7_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R7_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R7_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R7_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -19380,6 +19602,7 @@ ae:RS1_RS1_RS4_RS1_R8_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R8_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R8_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R8_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R8_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -19409,6 +19632,7 @@ ae:RS1_RS1_RS4_RS1_R9_inst_exiftool_metaextr a rico:Activity ;
         ae:RS1_RS1_RS4_RS1_R9_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R9_inst_tm0044 ;
     bodi:hasOrHadSupervisor ae:person_LuciaGiagnolini ;
+    bodi:processed ae:RS1_RS1_RS4_RS1_R9_inst ;
     rico:hasExtent ae:RS1_RS1_RS4_RS1_R9_inst_exiftool_pars_ext ;
     rico:isOrWasPerformedBy ae:software_stack_0003 ;
     rico:occurredAtDate ae:date_20250806_124517 .
@@ -19416,6 +19640,12 @@ ae:RS1_RS1_RS4_RS1_R9_inst_exiftool_metaextr a rico:Activity ;
 ae:date_20190628 a rico:Date ;
     rico:expressedDate "28 June 2019"^^xsd:string ;
     rico:normalizedDateValue "2019-06-28"^^xsd:string .
+
+ae:apachetika_tmtype_0019 a bodi:TechnicalMetadataType ;
+    rdfs:label "extended-properties:Company"^^xsd:string .
+
+ae:exiftool_tmtype_0031 a bodi:TechnicalMetadataType ;
+    rdfs:label "Company"^^xsd:string .
 
 ae:RS1_RS1_RS4_RS1_R17_inst a rico:Instantiation ;
     rdfs:label "15 - La scomunica.rtf"^^xsd:string ;
@@ -19459,6 +19689,10 @@ ae:RS1_RS1_RS4_RS1_R17_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R17_inst_tm0034,
         ae:RS1_RS1_RS4_RS1_R17_inst_tm0035 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R17_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R17_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R17_inst_os_metaextr,
+        ae:ai_textgen_activity_1732_001732 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R17_inst_path ;
     rico:hasModificationDate ae:date_20190627 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R17 ;
@@ -19506,16 +19740,14 @@ ae:RS1_RS1_RS4_RS1_R23_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R23_inst_tm0034,
         ae:RS1_RS1_RS4_RS1_R23_inst_tm0035 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R23_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R23_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R23_inst_os_metaextr,
+        ae:ai_textgen_activity_1739_001739 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R23_inst_path ;
     rico:hasModificationDate ae:date_20190628 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R23 ;
     rico:isOrWasPartOf ae:RS1_RS1_RS4_RS1_inst .
-
-ae:apachetika_tmtype_0019 a bodi:TechnicalMetadataType ;
-    rdfs:label "extended-properties:Company"^^xsd:string .
-
-ae:exiftool_tmtype_0031 a bodi:TechnicalMetadataType ;
-    rdfs:label "Company"^^xsd:string .
 
 ae:apachetika_tmtype_0003 a bodi:TechnicalMetadataType ;
     rdfs:label "language"^^xsd:string .
@@ -19674,169 +19906,6 @@ ae:software_stack_0003 a bodi:SoftwareStack ;
     rdfs:label "Software Stack: ExifTool"^^xsd:string ;
     bodi:hasStackElement ae:software_0003 .
 
-ae:RS1_RS1_RS4_RS1_R1_inst a rico:Instantiation ;
-    rdfs:label "00 - Indice.rtf"^^xsd:string ;
-    bodi:hasHashCode <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R1_inst_hash> ;
-    bodi:hasSameHashCodeAs ae:RS1_RS1_RS1_RS1_RS5_RS6_RS1_R1_inst,
-        ae:RS1_RS1_RS5_RS1_RS1_RS2_RS2_RS1_RS2_RS4_RS1_R1_inst ;
-    bodi:hasTechnicalDescription ae:ai_generated_desc_001735 ;
-    bodi:hasTechnicalMetadata ae:RS1_RS1_RS4_RS1_R1_inst_tm0001,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0002,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0003,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0004,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0005,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0006,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0007,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0008,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0009,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0010,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0011,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0012,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0013,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0014,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0015,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0016,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0017,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0018,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0019,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0020,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0021,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0022,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0023,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0024,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0025,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0026,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0027,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0028,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0029,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0030,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0031,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0032,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0033,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0034,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0035,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0036,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0037,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0038,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0039,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0040,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0041,
-        ae:RS1_RS1_RS4_RS1_R1_inst_tm0042 ;
-    bodi:hierarchyDepth 3 ;
-    prov:atLocation ae:RS1_RS1_RS4_RS1_R1_inst_path ;
-    rico:hasModificationDate ae:date_20190620 ;
-    rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R1 ;
-    rico:isOrWasPartOf ae:RS1_RS1_RS4_RS1_inst ;
-    rico:type "FileSconosciuti"^^xsd:string .
-
-ae:RS1_RS1_RS4_RS1_R44_inst a rico:Instantiation ;
-    rdfs:label "I1849 Progetto.rtf"^^xsd:string ;
-    bodi:hasHashCode <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R44_inst_hash> ;
-    bodi:hasSameHashCodeAs ae:RS1_RS1_RS1_RS1_RS5_RS6_RS1_R46_inst,
-        ae:RS1_RS1_RS5_RS1_RS1_RS2_RS2_RS1_RS2_RS4_RS1_R45_inst ;
-    bodi:hasTechnicalDescription ae:ai_generated_desc_001762 ;
-    bodi:hasTechnicalMetadata ae:RS1_RS1_RS4_RS1_R44_inst_tm0001,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0002,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0003,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0004,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0005,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0006,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0007,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0008,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0009,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0010,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0011,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0012,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0013,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0014,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0015,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0016,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0017,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0018,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0019,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0020,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0021,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0022,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0023,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0024,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0025,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0026,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0027,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0028,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0029,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0030,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0031,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0032,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0033,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0034,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0035,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0036,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0037,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0038,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0039,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0040,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0041,
-        ae:RS1_RS1_RS4_RS1_R44_inst_tm0042 ;
-    bodi:hierarchyDepth 3 ;
-    prov:atLocation ae:RS1_RS1_RS4_RS1_R44_inst_path ;
-    rico:hasModificationDate ae:date_20180904 ;
-    rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R44 ;
-    rico:isOrWasPartOf ae:RS1_RS1_RS4_RS1_inst ;
-    rico:type "FileSconosciuti"^^xsd:string .
-
-ae:RS1_RS1_RS4_RS1_R45_inst a rico:Instantiation ;
-    rdfs:label "Schema 1849.rtf"^^xsd:string ;
-    bodi:hasHashCode <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R45_inst_hash> ;
-    bodi:hasTechnicalDescription ae:ai_generated_desc_001763 ;
-    bodi:hasTechnicalMetadata ae:RS1_RS1_RS4_RS1_R45_inst_tm0001,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0002,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0003,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0004,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0005,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0006,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0007,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0008,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0009,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0010,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0011,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0012,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0013,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0014,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0015,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0016,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0017,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0018,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0019,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0020,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0021,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0022,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0023,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0024,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0025,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0026,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0027,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0028,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0029,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0030,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0031,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0032,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0033,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0034,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0035,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0036,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0037,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0038,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0039,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0040,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0041,
-        ae:RS1_RS1_RS4_RS1_R45_inst_tm0042 ;
-    bodi:hierarchyDepth 3 ;
-    prov:atLocation ae:RS1_RS1_RS4_RS1_R45_inst_path ;
-    rico:hasModificationDate ae:date_20190605 ;
-    rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R45 ;
-    rico:isOrWasPartOf ae:RS1_RS1_RS4_RS1_inst ;
-    rico:type "FileSconosciuti"^^xsd:string .
-
 ae:exiftool_tmtype_0019 a bodi:TechnicalMetadataType ;
     rdfs:label "CreateDate"^^xsd:string .
 
@@ -19947,6 +20016,184 @@ ae:RS1_RS1_RS4_RS1 a rico:RecordSet ;
     rico:isOrWasIncludedIn ae:RS1_RS1_RS4 ;
     rico:isRelatedTo <http://ficlit.unibo.it/ArchivioEvangelisti/works/1849_i_guerrieri_della_liberta> .
 
+ae:RS1_RS1_RS4_RS1_R1_inst a rico:Instantiation ;
+    rdfs:label "00 - Indice.rtf"^^xsd:string ;
+    bodi:hasHashCode <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R1_inst_hash> ;
+    bodi:hasSameHashCodeAs ae:RS1_RS1_RS1_RS1_RS5_RS6_RS1_R1_inst,
+        ae:RS1_RS1_RS5_RS1_RS1_RS2_RS2_RS1_RS2_RS4_RS1_R1_inst ;
+    bodi:hasTechnicalDescription ae:ai_generated_desc_001735 ;
+    bodi:hasTechnicalMetadata ae:RS1_RS1_RS4_RS1_R1_inst_tm0001,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0002,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0003,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0004,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0005,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0006,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0007,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0008,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0009,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0010,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0011,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0012,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0013,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0014,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0015,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0016,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0017,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0018,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0019,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0020,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0021,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0022,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0023,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0024,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0025,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0026,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0027,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0028,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0029,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0030,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0031,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0032,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0033,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0034,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0035,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0036,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0037,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0038,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0039,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0040,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0041,
+        ae:RS1_RS1_RS4_RS1_R1_inst_tm0042 ;
+    bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R1_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R1_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R1_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R1_inst_os_metaextr,
+        ae:ai_textgen_activity_1735_001735 ;
+    prov:atLocation ae:RS1_RS1_RS4_RS1_R1_inst_path ;
+    rico:hasModificationDate ae:date_20190620 ;
+    rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R1 ;
+    rico:isOrWasPartOf ae:RS1_RS1_RS4_RS1_inst ;
+    rico:type "FileSconosciuti"^^xsd:string .
+
+ae:RS1_RS1_RS4_RS1_R44_inst a rico:Instantiation ;
+    rdfs:label "I1849 Progetto.rtf"^^xsd:string ;
+    bodi:hasHashCode <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R44_inst_hash> ;
+    bodi:hasSameHashCodeAs ae:RS1_RS1_RS1_RS1_RS5_RS6_RS1_R46_inst,
+        ae:RS1_RS1_RS5_RS1_RS1_RS2_RS2_RS1_RS2_RS4_RS1_R45_inst ;
+    bodi:hasTechnicalDescription ae:ai_generated_desc_001762 ;
+    bodi:hasTechnicalMetadata ae:RS1_RS1_RS4_RS1_R44_inst_tm0001,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0002,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0003,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0004,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0005,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0006,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0007,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0008,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0009,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0010,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0011,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0012,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0013,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0014,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0015,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0016,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0017,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0018,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0019,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0020,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0021,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0022,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0023,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0024,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0025,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0026,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0027,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0028,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0029,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0030,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0031,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0032,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0033,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0034,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0035,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0036,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0037,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0038,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0039,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0040,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0041,
+        ae:RS1_RS1_RS4_RS1_R44_inst_tm0042 ;
+    bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R44_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R44_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R44_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R44_inst_os_metaextr,
+        ae:ai_textgen_activity_1762_001762 ;
+    prov:atLocation ae:RS1_RS1_RS4_RS1_R44_inst_path ;
+    rico:hasModificationDate ae:date_20180904 ;
+    rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R44 ;
+    rico:isOrWasPartOf ae:RS1_RS1_RS4_RS1_inst ;
+    rico:type "FileSconosciuti"^^xsd:string .
+
+ae:RS1_RS1_RS4_RS1_R45_inst a rico:Instantiation ;
+    rdfs:label "Schema 1849.rtf"^^xsd:string ;
+    bodi:hasHashCode <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R45_inst_hash> ;
+    bodi:hasTechnicalDescription ae:ai_generated_desc_001763 ;
+    bodi:hasTechnicalMetadata ae:RS1_RS1_RS4_RS1_R45_inst_tm0001,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0002,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0003,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0004,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0005,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0006,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0007,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0008,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0009,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0010,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0011,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0012,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0013,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0014,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0015,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0016,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0017,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0018,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0019,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0020,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0021,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0022,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0023,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0024,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0025,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0026,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0027,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0028,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0029,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0030,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0031,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0032,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0033,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0034,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0035,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0036,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0037,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0038,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0039,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0040,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0041,
+        ae:RS1_RS1_RS4_RS1_R45_inst_tm0042 ;
+    bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R45_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R45_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R45_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R45_inst_os_metaextr,
+        ae:ai_textgen_activity_1763_001763 ;
+    prov:atLocation ae:RS1_RS1_RS4_RS1_R45_inst_path ;
+    rico:hasModificationDate ae:date_20190605 ;
+    rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R45 ;
+    rico:isOrWasPartOf ae:RS1_RS1_RS4_RS1_inst ;
+    rico:type "FileSconosciuti"^^xsd:string .
+
 ae:RS1_RS1_RS4_RS1_R10_inst a rico:Instantiation ;
     rdfs:label "08 - Il cannone di San Pietro.rtf"^^xsd:string ;
     bodi:hasHashCode <http://ficlit.unibo.it/ArchivioEvangelisti//RS1_RS1_RS4_RS1_R10_inst_hash> ;
@@ -19998,6 +20245,11 @@ ae:RS1_RS1_RS4_RS1_R10_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R10_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R10_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R10_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R10_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R10_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R10_inst_os_metaextr,
+        ae:ai_textgen_activity_1725_001725 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R10_inst_path ;
     rico:hasModificationDate ae:date_20190627 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R10 ;
@@ -20055,6 +20307,11 @@ ae:RS1_RS1_RS4_RS1_R11_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R11_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R11_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R11_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R11_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R11_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R11_inst_os_metaextr,
+        ae:ai_textgen_activity_1726_001726 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R11_inst_path ;
     rico:hasModificationDate ae:date_20190627 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R11 ;
@@ -20112,6 +20369,11 @@ ae:RS1_RS1_RS4_RS1_R12_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R12_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R12_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R12_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R12_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R12_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R12_inst_os_metaextr,
+        ae:ai_textgen_activity_1727_001727 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R12_inst_path ;
     rico:hasModificationDate ae:date_20190627 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R12 ;
@@ -20169,6 +20431,11 @@ ae:RS1_RS1_RS4_RS1_R13_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R13_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R13_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R13_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R13_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R13_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R13_inst_os_metaextr,
+        ae:ai_textgen_activity_1728_001728 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R13_inst_path ;
     rico:hasModificationDate ae:date_20190627 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R13 ;
@@ -20226,6 +20493,11 @@ ae:RS1_RS1_RS4_RS1_R14_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R14_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R14_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R14_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R14_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R14_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R14_inst_os_metaextr,
+        ae:ai_textgen_activity_1729_001729 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R14_inst_path ;
     rico:hasModificationDate ae:date_20190627 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R14 ;
@@ -20283,6 +20555,11 @@ ae:RS1_RS1_RS4_RS1_R15_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R15_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R15_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R15_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R15_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R15_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R15_inst_os_metaextr,
+        ae:ai_textgen_activity_1730_001730 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R15_inst_path ;
     rico:hasModificationDate ae:date_20190627 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R15 ;
@@ -20340,6 +20617,11 @@ ae:RS1_RS1_RS4_RS1_R16_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R16_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R16_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R16_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R16_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R16_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R16_inst_os_metaextr,
+        ae:ai_textgen_activity_1731_001731 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R16_inst_path ;
     rico:hasModificationDate ae:date_20190627 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R16 ;
@@ -20397,6 +20679,11 @@ ae:RS1_RS1_RS4_RS1_R18_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R18_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R18_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R18_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R18_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R18_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R18_inst_os_metaextr,
+        ae:ai_textgen_activity_1733_001733 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R18_inst_path ;
     rico:hasModificationDate ae:date_20190627 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R18 ;
@@ -20454,6 +20741,11 @@ ae:RS1_RS1_RS4_RS1_R19_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R19_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R19_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R19_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R19_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R19_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R19_inst_os_metaextr,
+        ae:ai_textgen_activity_1734_001734 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R19_inst_path ;
     rico:hasModificationDate ae:date_20190627 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R19 ;
@@ -20511,6 +20803,11 @@ ae:RS1_RS1_RS4_RS1_R20_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R20_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R20_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R20_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R20_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R20_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R20_inst_os_metaextr,
+        ae:ai_textgen_activity_1736_001736 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R20_inst_path ;
     rico:hasModificationDate ae:date_20190628 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R20 ;
@@ -20568,6 +20865,11 @@ ae:RS1_RS1_RS4_RS1_R21_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R21_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R21_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R21_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R21_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R21_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R21_inst_os_metaextr,
+        ae:ai_textgen_activity_1737_001737 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R21_inst_path ;
     rico:hasModificationDate ae:date_20190628 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R21 ;
@@ -20625,6 +20927,11 @@ ae:RS1_RS1_RS4_RS1_R22_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R22_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R22_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R22_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R22_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R22_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R22_inst_os_metaextr,
+        ae:ai_textgen_activity_1738_001738 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R22_inst_path ;
     rico:hasModificationDate ae:date_20190628 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R22 ;
@@ -20682,6 +20989,11 @@ ae:RS1_RS1_RS4_RS1_R24_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R24_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R24_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R24_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R24_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R24_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R24_inst_os_metaextr,
+        ae:ai_textgen_activity_1740_001740 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R24_inst_path ;
     rico:hasModificationDate ae:date_20190628 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R24 ;
@@ -20739,6 +21051,11 @@ ae:RS1_RS1_RS4_RS1_R25_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R25_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R25_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R25_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R25_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R25_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R25_inst_os_metaextr,
+        ae:ai_textgen_activity_1741_001741 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R25_inst_path ;
     rico:hasModificationDate ae:date_20190628 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R25 ;
@@ -20796,6 +21113,11 @@ ae:RS1_RS1_RS4_RS1_R26_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R26_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R26_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R26_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R26_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R26_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R26_inst_os_metaextr,
+        ae:ai_textgen_activity_1742_001742 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R26_inst_path ;
     rico:hasModificationDate ae:date_20190628 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R26 ;
@@ -20853,6 +21175,11 @@ ae:RS1_RS1_RS4_RS1_R27_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R27_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R27_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R27_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R27_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R27_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R27_inst_os_metaextr,
+        ae:ai_textgen_activity_1743_001743 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R27_inst_path ;
     rico:hasModificationDate ae:date_20190628 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R27 ;
@@ -20910,6 +21237,11 @@ ae:RS1_RS1_RS4_RS1_R28_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R28_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R28_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R28_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R28_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R28_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R28_inst_os_metaextr,
+        ae:ai_textgen_activity_1744_001744 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R28_inst_path ;
     rico:hasModificationDate ae:date_20190628 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R28 ;
@@ -20967,6 +21299,11 @@ ae:RS1_RS1_RS4_RS1_R29_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R29_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R29_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R29_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R29_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R29_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R29_inst_os_metaextr,
+        ae:ai_textgen_activity_1745_001745 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R29_inst_path ;
     rico:hasModificationDate ae:date_20190628 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R29 ;
@@ -21024,6 +21361,11 @@ ae:RS1_RS1_RS4_RS1_R2_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R2_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R2_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R2_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R2_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R2_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R2_inst_os_metaextr,
+        ae:ai_textgen_activity_1746_001746 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R2_inst_path ;
     rico:hasModificationDate ae:date_20190626 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R2 ;
@@ -21081,6 +21423,11 @@ ae:RS1_RS1_RS4_RS1_R30_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R30_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R30_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R30_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R30_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R30_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R30_inst_os_metaextr,
+        ae:ai_textgen_activity_1747_001747 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R30_inst_path ;
     rico:hasModificationDate ae:date_20190628 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R30 ;
@@ -21138,6 +21485,11 @@ ae:RS1_RS1_RS4_RS1_R31_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R31_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R31_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R31_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R31_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R31_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R31_inst_os_metaextr,
+        ae:ai_textgen_activity_1748_001748 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R31_inst_path ;
     rico:hasModificationDate ae:date_20190628 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R31 ;
@@ -21195,6 +21547,11 @@ ae:RS1_RS1_RS4_RS1_R32_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R32_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R32_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R32_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R32_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R32_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R32_inst_os_metaextr,
+        ae:ai_textgen_activity_1749_001749 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R32_inst_path ;
     rico:hasModificationDate ae:date_20190628 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R32 ;
@@ -21252,6 +21609,11 @@ ae:RS1_RS1_RS4_RS1_R33_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R33_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R33_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R33_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R33_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R33_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R33_inst_os_metaextr,
+        ae:ai_textgen_activity_1750_001750 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R33_inst_path ;
     rico:hasModificationDate ae:date_20190628 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R33 ;
@@ -21309,6 +21671,11 @@ ae:RS1_RS1_RS4_RS1_R34_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R34_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R34_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R34_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R34_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R34_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R34_inst_os_metaextr,
+        ae:ai_textgen_activity_1751_001751 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R34_inst_path ;
     rico:hasModificationDate ae:date_20190628 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R34 ;
@@ -21366,6 +21733,11 @@ ae:RS1_RS1_RS4_RS1_R35_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R35_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R35_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R35_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R35_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R35_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R35_inst_os_metaextr,
+        ae:ai_textgen_activity_1752_001752 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R35_inst_path ;
     rico:hasModificationDate ae:date_20190628 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R35 ;
@@ -21423,6 +21795,11 @@ ae:RS1_RS1_RS4_RS1_R36_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R36_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R36_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R36_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R36_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R36_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R36_inst_os_metaextr,
+        ae:ai_textgen_activity_1753_001753 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R36_inst_path ;
     rico:hasModificationDate ae:date_20190628 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R36 ;
@@ -21480,6 +21857,11 @@ ae:RS1_RS1_RS4_RS1_R37_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R37_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R37_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R37_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R37_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R37_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R37_inst_os_metaextr,
+        ae:ai_textgen_activity_1754_001754 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R37_inst_path ;
     rico:hasModificationDate ae:date_20190628 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R37 ;
@@ -21537,6 +21919,11 @@ ae:RS1_RS1_RS4_RS1_R38_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R38_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R38_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R38_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R38_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R38_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R38_inst_os_metaextr,
+        ae:ai_textgen_activity_1755_001755 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R38_inst_path ;
     rico:hasModificationDate ae:date_20190628 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R38 ;
@@ -21594,6 +21981,11 @@ ae:RS1_RS1_RS4_RS1_R39_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R39_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R39_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R39_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R39_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R39_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R39_inst_os_metaextr,
+        ae:ai_textgen_activity_1756_001756 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R39_inst_path ;
     rico:hasModificationDate ae:date_20190628 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R39 ;
@@ -21651,6 +22043,11 @@ ae:RS1_RS1_RS4_RS1_R3_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R3_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R3_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R3_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R3_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R3_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R3_inst_os_metaextr,
+        ae:ai_textgen_activity_1757_001757 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R3_inst_path ;
     rico:hasModificationDate ae:date_20190627 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R3 ;
@@ -21708,6 +22105,11 @@ ae:RS1_RS1_RS4_RS1_R40_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R40_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R40_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R40_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R40_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R40_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R40_inst_os_metaextr,
+        ae:ai_textgen_activity_1758_001758 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R40_inst_path ;
     rico:hasModificationDate ae:date_20190628 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R40 ;
@@ -21765,6 +22167,11 @@ ae:RS1_RS1_RS4_RS1_R41_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R41_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R41_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R41_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R41_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R41_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R41_inst_os_metaextr,
+        ae:ai_textgen_activity_1759_001759 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R41_inst_path ;
     rico:hasModificationDate ae:date_20190628 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R41 ;
@@ -21822,6 +22229,11 @@ ae:RS1_RS1_RS4_RS1_R42_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R42_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R42_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R42_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R42_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R42_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R42_inst_os_metaextr,
+        ae:ai_textgen_activity_1760_001760 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R42_inst_path ;
     rico:hasModificationDate ae:date_20190628 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R42 ;
@@ -21879,6 +22291,11 @@ ae:RS1_RS1_RS4_RS1_R43_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R43_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R43_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R43_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R43_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R43_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R43_inst_os_metaextr,
+        ae:ai_textgen_activity_1761_001761 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R43_inst_path ;
     rico:hasModificationDate ae:date_20190628 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R43 ;
@@ -21935,6 +22352,11 @@ ae:RS1_RS1_RS4_RS1_R4_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R4_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R4_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R4_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R4_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R4_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R4_inst_os_metaextr,
+        ae:ai_textgen_activity_1764_001764 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R4_inst_path ;
     rico:hasModificationDate ae:date_20181219 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R4 ;
@@ -21992,6 +22414,11 @@ ae:RS1_RS1_RS4_RS1_R5_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R5_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R5_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R5_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R5_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R5_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R5_inst_os_metaextr,
+        ae:ai_textgen_activity_1765_001765 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R5_inst_path ;
     rico:hasModificationDate ae:date_20190627 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R5 ;
@@ -22049,6 +22476,11 @@ ae:RS1_RS1_RS4_RS1_R6_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R6_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R6_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R6_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R6_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R6_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R6_inst_os_metaextr,
+        ae:ai_textgen_activity_1766_001766 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R6_inst_path ;
     rico:hasModificationDate ae:date_20190627 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R6 ;
@@ -22106,6 +22538,11 @@ ae:RS1_RS1_RS4_RS1_R7_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R7_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R7_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R7_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R7_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R7_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R7_inst_os_metaextr,
+        ae:ai_textgen_activity_1767_001767 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R7_inst_path ;
     rico:hasModificationDate ae:date_20190627 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R7 ;
@@ -22163,6 +22600,11 @@ ae:RS1_RS1_RS4_RS1_R8_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R8_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R8_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R8_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R8_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R8_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R8_inst_os_metaextr,
+        ae:ai_textgen_activity_1768_001768 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R8_inst_path ;
     rico:hasModificationDate ae:date_20190627 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R8 ;
@@ -22220,6 +22662,11 @@ ae:RS1_RS1_RS4_RS1_R9_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_R9_inst_tm0043,
         ae:RS1_RS1_RS4_RS1_R9_inst_tm0044 ;
     bodi:hierarchyDepth 3 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_R9_hash_gen_activity,
+        ae:RS1_RS1_RS4_RS1_R9_inst_apachetika_metaextr,
+        ae:RS1_RS1_RS4_RS1_R9_inst_exiftool_metaextr,
+        ae:RS1_RS1_RS4_RS1_R9_inst_os_metaextr,
+        ae:ai_textgen_activity_1769_001769 ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_R9_inst_path ;
     rico:hasModificationDate ae:date_20190627 ;
     rico:isOrWasInstantiationOf ae:RS1_RS1_RS4_RS1_R9 ;
@@ -22242,6 +22689,7 @@ ae:RS1_RS1_RS4_RS1_inst a rico:Instantiation ;
         ae:RS1_RS1_RS4_RS1_inst_tm0012,
         ae:RS1_RS1_RS4_RS1_inst_tm0013 ;
     bodi:hierarchyDepth 2 ;
+    bodi:processedBy ae:RS1_RS1_RS4_RS1_inst_os_metaextr ;
     prov:atLocation ae:RS1_RS1_RS4_RS1_inst_path ;
     rico:hasModificationDate ae:date_20190629 ;
     rico:hasOrHadPart ae:RS1_RS1_RS4_RS1_R10_inst,
