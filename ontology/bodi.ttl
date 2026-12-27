@@ -240,7 +240,7 @@ bodi:isOrWasSupervisorOf rdf:type owl:ObjectProperty ;
                          rdfs:subPropertyOf rico:hasOrHadAuthorityOver ;
                          rdfs:domain rico:Agent ;
                          rdfs:range rico:Activity ;
-                         rdfs:comment "Indicates that an Agent supervises, manages, or oversees a specific Activity. This property reflects the Agent’s role in providing oversight and guidance, and it is essential for documenting responsibility, authority, and governance within digital preservation workflows." ;
+                         rdfs:comment "Indicates that an Agent supervises, manages, or oversees a specific Activity. This property reflects the Agent's role in providing oversight and guidance, and it is essential for documenting responsibility, authority, and governance within digital preservation workflows." ;
                          rdfs:label "Is or was supervisor of" .
 
 
@@ -465,7 +465,7 @@ bodi:Exception rdf:type owl:Class ;
 ###  http://w3id.org/bodi#FileClusterPosition
 bodi:FileClusterPosition rdf:type owl:Class ;
                          rdfs:subClassOf rico:Thing ;
-                         rdfs:comment "Represents the physical allocation of a digital file’s data on a storage medium. It captures the material trace of a digital document at the level of bit distribution across clusters or sectors of the device." ;
+                         rdfs:comment "Represents the physical allocation of a digital file's data on a storage medium. It captures the material trace of a digital document at the level of bit distribution across clusters or sectors of the device." ;
                          rdfs:label "File cluster position" .
 
 
